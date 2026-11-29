@@ -1,9 +1,33 @@
 {
   "featured": [
-    "2026-11-27-lg-world-juniors-week1-review",
-    "2026-11-27-season55-round2-review"
+    "2026-11-29-lg-world-juniors-week2-preview",
+    "2026-11-29-season55-round3-preview"
   ],
   "episodes": [
+    {
+      "id": "2026-11-29-lg-world-juniors-week2-preview",
+      "date": "2026-11-29",
+      "type": "preview",
+      "label": "Double Header · Nov 29 · LG World Juniors Week 2 Preview",
+      "title": "EliteChel Media: LG World Juniors Week 2 Preview",
+      "headline": "Nine More Games Each: Finland Is Perfect, and Seven Nations Want That to Change",
+      "description": "Graham and David preview Week 2 of the LG World Juniors: every nation plays nine more games, Finland sits at 9-0, and five teams are one good weekend apart in the middle of the table. Puck drops Sunday at 9 PM ET.",
+      "duration": "9:28",
+      "video": "assets/hitman-radio/nightly/2026-11-29-lg-world-juniors-week2-preview.mp4?v=20261129",
+      "poster": "assets/hitman-radio/nightly/2026-11-29-lg-world-juniors-week2-preview-poster.jpg?v=20261129"
+    },
+    {
+      "id": "2026-11-29-season55-round3-preview",
+      "date": "2026-11-29",
+      "type": "preview",
+      "label": "Double Header · Nov 29 · LGCHL Season 55 Round 3 Preview",
+      "title": "Hitmen Radio: LGCHL Playoffs Round 3 Preview",
+      "headline": "The Conference Finals Rundown: Twelve Teams, Six Series, One Tuesday",
+      "description": "Graham and David preview all six LGCHL Season 55 conference finals across the WHL, OHL and QMJHL. Nine of the twelve teams left had a Round 1 bye, three survivors broke through, and nobody's safe. Round 3 opens Sunday at 9 PM ET.",
+      "duration": "9:53",
+      "video": "assets/hitman-radio/nightly/2026-11-29-season55-round3-preview.mp4?v=20261129",
+      "poster": "assets/hitman-radio/nightly/2026-11-29-season55-round3-preview-poster.jpg?v=20261129"
+    },
     {
       "id": "2026-11-27-lg-world-juniors-week1-review",
       "date": "2026-11-27",
