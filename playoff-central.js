@@ -130,7 +130,31 @@
     }
     state.series = data || [];
     state.dbReady = true;
+    selectCurrentRound();
     renderBallot();
+  }
+
+  // Open the ballot and scoreboard on the round people can act on, unless the visitor
+  // already picked a round themselves. Prefer a round still taking ballots; otherwise
+  // show the latest published round.
+  const SCORE_ROUND = { 1:'R1', 2:'R2', 3:'R3', 4:'FINAL', 5:'CUP', 6:'CUP' };
+  let roundChosenByUser = false;
+  function currentRound() {
+    const rounds = [...new Set(state.series.map(s => s.round_no))].sort((a,b) => a-b);
+    const taking = rounds.find(r => {
+      const items = state.series.filter(s => s.round_no === r);
+      return items.every(s => s.is_open && Date.parse(s.lock_at) > Date.now() && !s.confirmed_winner_id);
+    });
+    return taking ?? rounds[rounds.length-1] ?? null;
+  }
+  function selectCurrentRound() {
+    if (roundChosenByUser) return;
+    const r = currentRound();
+    if (!r) return;
+    const pick = $('pcPickRound');
+    if (pick && pick.value !== String(r)) { pick.value = String(r); state.picks.clear(); }
+    const score = $('pcScoreRound');
+    if (score && SCORE_ROUND[r]) { score.value = SCORE_ROUND[r]; state.round = SCORE_ROUND[r]; renderScoreboard(); }
   }
 
   async function loadSaved() {
@@ -201,7 +225,7 @@
     const savedAll=items.every(s => state.saved.has(seriesKey(s.id))) && !state.picks.size;
     const savedCount=items.filter(s => state.saved.has(seriesKey(s.id))).length;
     $('pcBallotStatus').textContent = !user() ? 'Sign into your EliteChel account to join the challenge.' :
-      frozen ? 'Your original on-time picks are frozen to protect their leaderboard eligibility. Round 2 opens when the new matchups are announced.' :
+      frozen ? 'Your original on-time picks are frozen to protect their leaderboard eligibility. The next round opens when its matchups are announced.' :
       ready && savedAll ? (late ? 'Late-entry ballot saved. Round 1 is community-only, and you can edit these picks until the posted lock. You can compete for full points starting Round 2.' :
         'Your complete ballot is saved. It stays editable until its original lock time.') :
       ready ? (late ? 'LATE-ENTRY WINDOW: Pick one matchup or all twelve. Save and return to finish later. Community picks do not earn Round 1 points or grand-prize eligibility; new entrants can score normally from Round 2. ' + savedCount + ' of ' + items.length + ' picks saved. ' :
@@ -257,8 +281,8 @@
     document.querySelectorAll('#scoreboard [data-league]').forEach(b=>b.classList.toggle('is-on',b===button));
     renderScoreboard();
   }));
-  $('pcScoreRound')?.addEventListener('change',e=>{state.round=e.target.value;renderScoreboard();});
-  $('pcPickRound').addEventListener('change',()=>{state.picks.clear();renderBallot();});
+  $('pcScoreRound')?.addEventListener('change',e=>{roundChosenByUser=true;state.round=e.target.value;renderScoreboard();});
+  $('pcPickRound').addEventListener('change',()=>{roundChosenByUser=true;state.picks.clear();renderBallot();});
   $('pcLeaderRound').addEventListener('change',loadLeaderboard);
   $('pcSubmit').addEventListener('click',submitBallot);
   $('pcBallot').addEventListener('click',e=>{
