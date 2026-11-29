@@ -477,8 +477,71 @@
       "opponent": "Canada",
       "opponentId": 341,
       "source": "https://www.leaguegaming.com/forums/index.php?leaguegaming/league&action=league&page=game&gameid=923956",
-      "czech": [],
-      "away": []
+      "czech": [
+        {
+          "position": "LW",
+          "gamertag": "MrNoOvO",
+          "lgUserId": 61564
+        },
+        {
+          "position": "C",
+          "gamertag": "Kxprizovvv",
+          "lgUserId": 77256
+        },
+        {
+          "position": "RW",
+          "gamertag": "Gullyrr",
+          "lgUserId": 79521
+        },
+        {
+          "position": "LD",
+          "gamertag": "VYX1627",
+          "lgUserId": 70598
+        },
+        {
+          "position": "RD",
+          "gamertag": "Koldex Bands",
+          "lgUserId": 79440
+        },
+        {
+          "position": "G",
+          "gamertag": "Borat_Sagdiyev94",
+          "lgUserId": 78792
+        }
+      ],
+      "away": [
+        {
+          "position": "LW",
+          "gamertag": "BigSchmant",
+          "lgUserId": 76473
+        },
+        {
+          "position": "C",
+          "gamertag": "Obama Lamb",
+          "lgUserId": 16535
+        },
+        {
+          "position": "RW",
+          "gamertag": "xRisty 29",
+          "lgUserId": 68223
+        },
+        {
+          "position": "LD",
+          "gamertag": "micleross",
+          "lgUserId": 77621
+        },
+        {
+          "position": "RD",
+          "gamertag": "pulse4k",
+          "lgUserId": 80377
+        },
+        {
+          "position": "G",
+          "gamertag": "RAMER5440",
+          "lgUserId": 76522
+        }
+      ],
+      "lineupDate": "2026-11-29"
     },
     {
       "id": 923960,
@@ -487,8 +550,40 @@
       "opponent": "Slovakia",
       "opponentId": 1079,
       "source": "https://www.leaguegaming.com/forums/index.php?leaguegaming/league&action=league&page=game&gameid=923960",
-      "czech": [],
-      "away": []
+      "away": [],
+      "czech": [
+        {
+          "position": "LW",
+          "gamertag": "MrNoOvO",
+          "lgUserId": 61564
+        },
+        {
+          "position": "C",
+          "gamertag": "Kxprizovvv",
+          "lgUserId": 77256
+        },
+        {
+          "position": "RW",
+          "gamertag": "Gullyrr",
+          "lgUserId": 79521
+        },
+        {
+          "position": "LD",
+          "gamertag": "VYX1627",
+          "lgUserId": 70598
+        },
+        {
+          "position": "RD",
+          "gamertag": "Koldex Bands",
+          "lgUserId": 79440
+        },
+        {
+          "position": "G",
+          "gamertag": "Borat_Sagdiyev94",
+          "lgUserId": 78792
+        }
+      ],
+      "lineupDate": "2026-11-29"
     },
     {
       "id": 923962,
@@ -497,8 +592,40 @@
       "opponent": "Finland",
       "opponentId": 344,
       "source": "https://www.leaguegaming.com/forums/index.php?leaguegaming/league&action=league&page=game&gameid=923962",
-      "czech": [],
-      "away": []
+      "czech": [
+        {
+          "position": "LW",
+          "gamertag": "MrNoOvO",
+          "lgUserId": 61564
+        },
+        {
+          "position": "C",
+          "gamertag": "Kxprizovvv",
+          "lgUserId": 77256
+        },
+        {
+          "position": "RW",
+          "gamertag": "Gullyrr",
+          "lgUserId": 79521
+        },
+        {
+          "position": "LD",
+          "gamertag": "VYX1627",
+          "lgUserId": 70598
+        },
+        {
+          "position": "RD",
+          "gamertag": "Koldex Bands",
+          "lgUserId": 79440
+        },
+        {
+          "position": "G",
+          "gamertag": "Borat_Sagdiyev94",
+          "lgUserId": 78792
+        }
+      ],
+      "away": [],
+      "lineupDate": "2026-11-29"
     },
     {
       "id": 923967,
