@@ -1,0 +1,28 @@
+{
+ "league": "LG World Junior Championships",
+ "league_id": 77,
+ "season": 33,
+ "game_night": "2026-11-29",
+ "games_scheduled": 12,
+ "games_included": 12,
+ "complete": true,
+ "converted_at": "2026-11-30T04:33:50.202852+00:00",
+ "source": "Public LG game pages, read one at a time with 20-25 second gaps in the user's own Chrome; LG game-page data only (no EA part detail)",
+ "flags": [
+  {
+   "lg_game_id": 923964,
+   "side": "away",
+   "note": "period goals on the LG page do not add up to the final score"
+  },
+  {
+   "lg_game_id": 923964,
+   "side": "home",
+   "note": "period goals on the LG page do not add up to the final score"
+  },
+  {
+   "lg_game_id": 923964,
+   "side": "both",
+   "note": "Germany 2, Slovakia 5 final stands; the per-period split on the LG page does not add up, so use only the final score"
+  }
+ ]
+}
