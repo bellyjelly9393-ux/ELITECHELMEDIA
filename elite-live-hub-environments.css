@@ -1,0 +1,22 @@
+/* ECM broadcast environments: confined to the gallery row, cards remain above. */
+.elh-cards-row[data-ecm-env]{--env-left:#406b9f;--env-right:#406b9f;--env-accent:#9ed9ff;position:relative;isolation:isolate;overflow:hidden;border:1px solid #64788855;border-radius:12px;min-height:400px;padding:86px 24px 36px;gap:clamp(24px,10vw,160px);background:#080d15}
+.elh-cards-row[data-ecm-env="playoff"]{--env-accent:#e8c478;border-color:#b68b4a66}
+.elh-cards-row[data-ecm-env="lg3s"]{--env-accent:#76dfed}
+.elh-match-env{position:absolute;inset:0;z-index:-1;pointer-events:none;overflow:hidden;background:linear-gradient(180deg,#080b1299,transparent 42%,#070b12 100%),radial-gradient(ellipse at 50% 12%,#b6d4ee29,transparent 49%),url('assets/broadcast/arena-blur.webp') center/cover}
+.elh-env-side{position:absolute;top:0;bottom:0;width:55%;display:grid;align-content:center;justify-items:center;overflow:hidden;background:radial-gradient(ellipse at 22% 48%,var(--env-left),transparent 70%);opacity:.85}
+.elh-env-left{left:0;mask-image:linear-gradient(90deg,#000 65%,transparent)}
+.elh-env-right{right:0;background:radial-gradient(ellipse at 78% 48%,var(--env-right),transparent 70%);mask-image:linear-gradient(270deg,#000 65%,transparent)}
+.elh-env-team-logo{position:absolute;top:24%;width:clamp(130px,29vw,390px);height:59%;object-fit:contain;opacity:.28;filter:drop-shadow(0 0 22px #000);z-index:0}
+.elh-env-left .elh-env-team-logo{left:0;transform:rotate(-8deg)}
+.elh-env-right .elh-env-team-logo{right:0;transform:rotate(8deg)}
+.elh-env-team-name{position:absolute;bottom:8px;max-width:100%;white-space:nowrap;font:900 clamp(18px,3vw,48px)/1 var(--f-3d,Impact,sans-serif);text-transform:uppercase;color:#fff;opacity:.13;letter-spacing:.04em}
+.elh-env-left .elh-env-team-name{left:12px}.elh-env-right .elh-env-team-name{right:12px}
+.elh-match-env:after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 25%,#d6ecff12 26%,transparent 36%,transparent 66%,#d6ecff10 74%,transparent 75%),linear-gradient(0deg,#06090f 0%,transparent 32%),linear-gradient(90deg,transparent 20%,#04070c99 46%,#04070c99 54%,transparent 80%);pointer-events:none}
+.elh-env-mast{position:absolute;z-index:1;left:50%;top:10px;transform:translateX(-50%);display:flex;align-items:center;justify-content:center;gap:10px;max-width:95%;width:max-content;color:var(--env-accent);font:800 11px/1.3 var(--f-body,Arial,sans-serif);letter-spacing:.13em;text-shadow:0 2px 5px #000}
+.elh-env-mast img{width:48px;height:48px;object-fit:contain;filter:drop-shadow(0 3px 8px #000)}
+.elh-env-mast img[hidden],.elh-env-team-logo[hidden]{display:none}
+.elh-env-vs{position:absolute;z-index:1;left:50%;top:51%;transform:translate(-50%,-50%);color:var(--env-accent);font:400 clamp(20px,3vw,34px)/1 var(--f-3d,Impact,sans-serif);text-shadow:0 0 20px #000,0 2px 6px #000}
+.elh-cards-row[data-ecm-env="playoff"] .elh-match-env{background:linear-gradient(180deg,#08090ed9,transparent 60%,#06080c),radial-gradient(ellipse at 50% 5%,#e8c47844,transparent 58%),url('assets/broadcast/playoff-bracket-bg.webp') center/cover}
+.elh-cards-row[data-ecm-env="lg3s"] .elh-match-env:after{background:repeating-linear-gradient(125deg,transparent 0 70px,#9bdff50b 71px 72px,transparent 73px 120px),linear-gradient(90deg,transparent 10%,#080c15aa 48%,transparent 88%)}
+.elh-cards-row[data-ecm-env] .elh-pcard-slot{position:relative;z-index:1}
+@media(max-width:600px){.elh-cards-row[data-ecm-env]{padding:76px 10px 24px;gap:12px;min-height:0;flex-wrap:nowrap}.elh-cards-row[data-ecm-env] .elh-pcard-slot{min-width:0;flex:1}.elh-cards-row[data-ecm-env] .elh-pcard{width:min(100%,180px)}.elh-env-mast{gap:6px;font-size:9px;letter-spacing:.05em}.elh-env-mast img{width:38px;height:38px}.elh-env-vs{display:none}.elh-env-team-logo{width:44vw}.elh-cards-row[data-ecm-env] figcaption{font-size:15px;overflow-wrap:anywhere}.elh-cards-row[data-ecm-env] .elh-pcard-pips{gap:3px}.elh-cards-row[data-ecm-env] .elh-pcard-pips button{width:14px}}
