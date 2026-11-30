@@ -1,0 +1,25 @@
+lg_game_id,lg_user_id,player,build,shots,s_pct,ga,save,gaa,poke_check_saves,desperate_saves,ba_sv,break_away_pct,pen_shot_pct,shutout_periods,side,side_basis,team
+923953,81308,Bumpregion,HYB,15,0.867,2,13,1.6,0,1,0,0,0,2,away,goals_allowed_matches_opponent_score,Switzerland
+923953,40257,Butcher73_Qc,HYB,20,0.95,1,19,0.8,0,0,1,100.0,0,2,home,goals_allowed_matches_opponent_score,Slovakia
+923954,33400,blackbelt5693,HYB,26,0.962,1,25,0.75,0,0,0,0,0,2,away,goals_allowed_matches_opponent_score,USA
+923954,79505,nothargi4200,HYB,17,0.882,2,15,1.5,0,0,0,0,0,2,home,goals_allowed_matches_opponent_score,Sweden
+923955,32449,Lett m3 c00k,HYB,16,0.813,3,13,3.0,0,1,0,0,0,1,away,goals_allowed_matches_opponent_score,Finland
+923955,79342,mrslicerx,HYB,12,0.833,2,10,2.0,0,0,0,0,0,2,home,goals_allowed_matches_opponent_score,Germany
+923956,78792,Borat_Sagdiyev94,HYB,10,0.8,2,8,2.0,0,1,1,100.0,0,2,away,goals_allowed_matches_opponent_score,Czechia
+923956,76522,RAMER5440,HYB,12,0.75,3,9,3.0,0,0,0,0,0,1,home,goals_allowed_matches_opponent_score,Canada
+923957,33400,blackbelt5693,HYB,21,0.571,9,12,9.0,0,1,1,100.0,0,0,away,goals_allowed_matches_opponent_score,USA
+923957,32449,Lett m3 c00k,HYB,16,0.938,1,15,1.0,0,1,0,0,0,2,home,goals_allowed_matches_opponent_score,Finland
+923958,76522,RAMER5440,HYB,27,0.852,4,23,3.65,0,1,0,0,0,1,away,goals_allowed_matches_opponent_score,Canada
+923958,81308,Bumpregion,HYB,14,0.786,3,11,2.73,0,0,0,0,0,1,home,goals_allowed_matches_opponent_score,Switzerland
+923959,79505,nothargi4200,HYB,15,0.8,3,12,2.34,0,0,0,0,0,1,away,goals_allowed_matches_opponent_score,Sweden
+923959,79342,mrslicerx,HYB,12,0.667,4,8,3.13,0,1,0,0,0,0,home,goals_allowed_matches_opponent_score,Germany
+923960,40257,Butcher73_Qc,HYB,16,0.625,6,10,6.0,0,1,0,0,0,0,away,goals_allowed_matches_opponent_score,Slovakia
+923960,78792,Borat_Sagdiyev94,HYB,12,0.917,1,11,1.0,0,0,0,0,0,2,home,goals_allowed_matches_opponent_score,Czechia
+923961,79505,nothargi4200,HYB,8,0.75,2,6,1.66,0,0,0,0,0,2,away,goals_allowed_matches_opponent_score,Sweden
+923961,76522,RAMER5440,HYB,26,0.885,3,23,2.49,1,0,0,0,0,1,home,goals_allowed_matches_opponent_score,Canada
+923962,78792,Borat_Sagdiyev94,HYB,10,0.6,4,6,3.88,0,0,0,0,0,0,away,goals_allowed_matches_opponent_score,Czechia
+923962,32449,Lett m3 c00k,HYB,22,0.773,5,17,4.84,0,0,0,0,0,0,home,goals_allowed_matches_opponent_score,Finland
+923963,81308,Bumpregion,HYB,17,0.647,6,11,5.43,0,0,1,100.0,0,0,away,goals_allowed_matches_opponent_score,Switzerland
+923963,33400,blackbelt5693,HYB,36,0.861,5,31,4.53,0,1,0,0,0,0,home,goals_allowed_matches_opponent_score,USA
+923964,79342,mrslicerx,HYB,18,0.722,5,13,4.48,0,0,2,100.0,0,1,away,goals_allowed_matches_opponent_score,Germany
+923964,40257,Butcher73_Qc,HYB,18,0.889,2,16,1.79,0,0,1,100.0,0,1,home,goals_allowed_matches_opponent_score,Slovakia
