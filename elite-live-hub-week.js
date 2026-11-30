@@ -114,8 +114,15 @@
       : '<p class="elh-wk-lu-pending">Lineup pending</p>'}</div>`;
   }
   // `names` lets a box use the labels it already shows (nicknames, nation names).
-  function lineups(gameIds, names = []) {
-    const g = gameIds.map(id => W.lineups.get(Number(id))).find(Boolean);
+  // LGCHL lineups for a series, matched by its two teams when the bracket has no game ids yet.
+  function seriesLineup(gameIds, sides) {
+    const byId = gameIds.map(id => W.lineups.get(Number(id))).find(Boolean);
+    if (byId) return byId;
+    const pair = sides.map(Number).sort((x, y) => x - y).join('-');
+    return [...W.lineups.values()].find(g => g.league === 'LGCHL' && [g.away.id, g.home.id].map(Number).sort((x, y) => x - y).join('-') === pair) || null;
+  }
+  function lineups(gameIds, names = [], found = null) {
+    const g = found || gameIds.map(id => W.lineups.get(Number(id))).find(Boolean);
     if (!g) return '';
     const title = g.posted ? 'Starting lineups' : 'Lineups pending';
     return `<details class="elh-wk-lineups"${g.posted ? '' : ' data-pending'}><summary><span>${esc(title)}</span>${g.label ? `<small>${esc(g.label)}</small>` : ''}</summary>
@@ -207,11 +214,10 @@
       <div class="elh-wk-matchup">${side(a, 0)}<span class="elh-wk-vs" aria-hidden="true">VS</span>${side(b, 1)}</div>
       <p class="elh-wk-status">${esc(status)}${next ? ` · Next: G${esc(next.n)} ${esc(shortDay.format(new Date(next.at)))}` : ''}</p>
       ${sched}
-      ${lineups([next?.id, ...games.map(g => g.id)].filter(Boolean), (() => {
-        const ids = games.map(g => g.id).filter(Boolean);
-        const lu = [next?.id, ...ids].map(id => W.lineups.get(Number(id))).find(Boolean);
-        return lu ? [team(lu.away.id)?.nick, team(lu.home.id)?.nick] : [];
-      })())}
+      ${(() => {
+        const lu = seriesLineup([next?.id, ...games.map(g => g.id)].filter(Boolean), s.sides);
+        return lu ? lineups([], [team(lu.away.id)?.nick, team(lu.home.id)?.nick], lu) : '';
+      })()}
       ${watch(seriesLink(s.sides[0], s.sides[1], games.map(g => g.id)), label)}
     </article>`;
   }
