@@ -4,12 +4,12 @@ Each line: {"g": LG game id, "hdr": [away team id, home team id], "when": "...",
             "L": [ {POS: "gamertag|lgUserId|jersey"}, {...} ]}   (first table = away)
 Only starters LG lists in the game sheet are used; an empty table means "not posted yet".
 """
-import json, sys
+import json, re, sys
 from datetime import datetime, timezone
 
 POSITIONS = ("LW", "C", "RW", "LD", "RD", "G")
 
-def side(team_id, name, table):
+def side(team_id, name, table, stats=None):
     players = []
     for pos in POSITIONS:
         raw = table.get(pos)
@@ -21,11 +21,15 @@ def side(team_id, name, table):
             p["lgUserId"] = int(uid)
         if jersey.isdigit():
             p["jersey"] = jersey
+        line = (stats or {}).get(uid)
+        if line and line.get("kind") == ("goalie" if pos == "G" else "skater"):
+            p["stats"] = {k: v for k, v in line.items() if k != "kind"}
         players.append(p)
     return {"id": int(team_id), "name": name, "players": players}
 
-def main(raw_path, names_path, out_path):
+def main(raw_path, names_path, out_path, stats_path=None):
     names = json.load(open(names_path))
+    stats = json.load(open(stats_path)) if stats_path else {"labels": {}, "stats": {}}
     games = []
     for line in open(raw_path):
         if not line.strip():
@@ -35,9 +39,13 @@ def main(raw_path, names_path, out_path):
         away, home = r["hdr"]
         if [str(away), str(home)] != [str(meta["away"]), str(meta["home"])]:
             raise SystemExit(f"Team mismatch for game {r['g']}")
-        a = side(away, names["teams"][str(away)], r["L"][0] if r["L"] else {})
-        h = side(home, names["teams"][str(home)], r["L"][1] if len(r["L"]) > 1 else {})
-        games.append({"id": r["g"], "league": meta["league"], "label": meta.get("label", ""),
+        book = stats["stats"].get(meta["league"], {})
+        a = side(away, names["teams"][str(away)], r["L"][0] if r["L"] else {}, book)
+        h = side(home, names["teams"][str(home)], r["L"][1] if len(r["L"]) > 1 else {}, book)
+        clock = re.search(r"(\d{1,2}):(\d{2}) ([AP]M)", r.get("when", ""))
+        time = (f"{int(clock[1]) % 12 + (12 if clock[3] == 'PM' else 0):02d}:{clock[2]}" if clock else "")
+        games.append({"id": r["g"], "league": meta["league"], "label": meta.get("label", ""), "time": time,
+                      "statsLabel": stats["labels"].get(meta["league"], ""),
                       "posted": bool(a["players"] and h["players"]), "away": a, "home": h})
     out = {"schema": "ecm-live-lineups-v1", "date": names["date"],
            "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
@@ -46,4 +54,4 @@ def main(raw_path, names_path, out_path):
     open(out_path, "a").write("\n")
 
 if __name__ == "__main__":
-    main(*sys.argv[1:4])
+    main(*sys.argv[1:5])

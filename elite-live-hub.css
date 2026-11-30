@@ -656,3 +656,8 @@ body[data-air=off] .elh-ticker-tag{background:linear-gradient(180deg,#3a3c44,#24
 .elh-wk-lu-pending,.elh-wk-lu-note{margin:0;color:var(--e-dim);font:600 11px var(--f-body)}
 .elh-wk-lu-note{margin-top:6px;letter-spacing:.04em}
 @media (max-width:420px){.elh-wk-lu-grid{grid-template-columns:1fr}}
+
+/* Player Cards game picker */
+.elh-cards-pick{display:inline-flex;align-items:center;gap:8px;margin-top:8px;font:700 11px var(--f-body);letter-spacing:.1em;text-transform:uppercase;color:var(--e-dim)}
+.elh-cards-pick select{max-width:min(92vw,460px);background:#0b0d10;color:#fff;border:1px solid rgba(255,255,255,.14);border-radius:4px;padding:6px 8px;font:600 13px var(--f-body);letter-spacing:0;text-transform:none}
+.elh-cards-note{display:block;margin-top:4px;color:var(--e-dim);font:600 11px var(--f-body);letter-spacing:.04em}
