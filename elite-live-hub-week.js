@@ -254,7 +254,7 @@
     return `<article class="elh-wk-box elh-wk-game is-${state}" data-event="${event}" data-key="${event}-${esc(g.id)}">
       <header class="elh-wk-head"><span class="elh-wk-clock">${esc(etTime(new Date(g.start)))}</span><span class="elh-wk-state">${state === 'live' ? '<i class="elh-dot"></i>' : ''}${esc(g.statusLabel && state === 'final' ? g.statusLabel : STATE[state])}</span></header>
       <div class="elh-wk-pair">${nationRow(g.away, showScore ? g.awayScore : null, showScore && g.awayScore > g.homeScore)}<span class="elh-wk-dot" aria-hidden="true"></span>${nationRow(g.home, showScore ? g.homeScore : null, showScore && g.homeScore > g.awayScore)}</div>
-      ${carbon}${event === 'wj' ? lineups([g.id], [g.away, g.home]) : ''}${watch(gameLink(g.id), label)}
+      ${carbon}${(event === 'wj' || event === 'lg3s') ? lineups([g.id], [g.away, g.home]) : ''}${watch(gameLink(g.id), label)}
     </article>`;
   }
   function nights(event, games) {
