@@ -1,7 +1,7 @@
 {
   "schema": "ecm-live-lineups-v1",
   "date": "2026-11-29",
-  "updated_at": "2026-11-30T01:09:06Z",
+  "updated_at": "2026-11-30T01:14:57Z",
   "source": "LeagueGaming game sheets",
   "games": [
     {
@@ -718,6 +718,630 @@
             "position": "G",
             "gamertag": "RAMER5440",
             "lgUserId": 76522
+          }
+        ]
+      }
+    },
+    {
+      "id": 923957,
+      "league": "WJHC",
+      "label": "",
+      "posted": true,
+      "away": {
+        "id": 342,
+        "name": "USA",
+        "players": [
+          {
+            "position": "LW",
+            "gamertag": "YaDayz-_-",
+            "lgUserId": 40771
+          },
+          {
+            "position": "C",
+            "gamertag": "Blake1288",
+            "lgUserId": 57392
+          },
+          {
+            "position": "RW",
+            "gamertag": "Bolts4Six",
+            "lgUserId": 48349
+          },
+          {
+            "position": "LD",
+            "gamertag": "Bignbeefy_jay",
+            "lgUserId": 76477
+          },
+          {
+            "position": "RD",
+            "gamertag": "Kenabik",
+            "lgUserId": 80426
+          },
+          {
+            "position": "G",
+            "gamertag": "blackbelt5693",
+            "lgUserId": 33400
+          }
+        ]
+      },
+      "home": {
+        "id": 344,
+        "name": "Finland",
+        "players": [
+          {
+            "position": "LW",
+            "gamertag": "xGonyou",
+            "lgUserId": 26592
+          },
+          {
+            "position": "C",
+            "gamertag": "Trey I67I",
+            "lgUserId": 46265
+          },
+          {
+            "position": "RW",
+            "gamertag": "xMecciah",
+            "lgUserId": 28706
+          },
+          {
+            "position": "LD",
+            "gamertag": "Evildoink666",
+            "lgUserId": 27251
+          },
+          {
+            "position": "RD",
+            "gamertag": "STL TopShelf",
+            "lgUserId": 16056
+          },
+          {
+            "position": "G",
+            "gamertag": "Lett m3 c00k",
+            "lgUserId": 32449
+          }
+        ]
+      }
+    },
+    {
+      "id": 923958,
+      "league": "WJHC",
+      "label": "",
+      "posted": true,
+      "away": {
+        "id": 341,
+        "name": "Canada",
+        "players": [
+          {
+            "position": "LW",
+            "gamertag": "BigSchmant",
+            "lgUserId": 76473
+          },
+          {
+            "position": "C",
+            "gamertag": "Obama Lamb",
+            "lgUserId": 16535
+          },
+          {
+            "position": "RW",
+            "gamertag": "xRisty 29",
+            "lgUserId": 68223
+          },
+          {
+            "position": "LD",
+            "gamertag": "micleross",
+            "lgUserId": 77621
+          },
+          {
+            "position": "RD",
+            "gamertag": "pulse4k",
+            "lgUserId": 80377
+          },
+          {
+            "position": "G",
+            "gamertag": "RAMER5440",
+            "lgUserId": 76522
+          }
+        ]
+      },
+      "home": {
+        "id": 404,
+        "name": "Switzerland",
+        "players": [
+          {
+            "position": "LW",
+            "gamertag": "DirtyDuragz",
+            "lgUserId": 62521
+          },
+          {
+            "position": "C",
+            "gamertag": "En3rgetixCave",
+            "lgUserId": 69835
+          },
+          {
+            "position": "RW",
+            "gamertag": "DanTarrant91",
+            "lgUserId": 62089
+          },
+          {
+            "position": "LD",
+            "gamertag": "A_Bomb2713",
+            "lgUserId": 79580
+          },
+          {
+            "position": "RD",
+            "gamertag": "DaFannMann",
+            "lgUserId": 73963
+          },
+          {
+            "position": "G",
+            "gamertag": "Bumpregion",
+            "lgUserId": 81308
+          }
+        ]
+      }
+    },
+    {
+      "id": 923959,
+      "league": "WJHC",
+      "label": "",
+      "posted": true,
+      "away": {
+        "id": 343,
+        "name": "Sweden",
+        "players": [
+          {
+            "position": "LW",
+            "gamertag": "ROMAN95",
+            "lgUserId": 28479
+          },
+          {
+            "position": "C",
+            "gamertag": "Scrueyouhippy",
+            "lgUserId": 17277
+          },
+          {
+            "position": "RW",
+            "gamertag": "SoulinHockey",
+            "lgUserId": 58615
+          },
+          {
+            "position": "LD",
+            "gamertag": "GR1ZZI03I",
+            "lgUserId": 12849
+          },
+          {
+            "position": "RD",
+            "gamertag": "Psych_Funk19",
+            "lgUserId": 31711
+          },
+          {
+            "position": "G",
+            "gamertag": "nothargi4200",
+            "lgUserId": 79505
+          }
+        ]
+      },
+      "home": {
+        "id": 532,
+        "name": "Germany",
+        "players": [
+          {
+            "position": "LW",
+            "gamertag": "Ms Jaleel",
+            "lgUserId": 79506
+          },
+          {
+            "position": "C",
+            "gamertag": "NHL JL 13",
+            "lgUserId": 4837
+          },
+          {
+            "position": "RW",
+            "gamertag": "PrOdIgYx8",
+            "lgUserId": 5737
+          },
+          {
+            "position": "LD",
+            "gamertag": "KeeeFe",
+            "lgUserId": 49022
+          },
+          {
+            "position": "RD",
+            "gamertag": "KingMilot19",
+            "lgUserId": 78979
+          },
+          {
+            "position": "G",
+            "gamertag": "mrslicerx",
+            "lgUserId": 79342
+          }
+        ]
+      }
+    },
+    {
+      "id": 923960,
+      "league": "WJHC",
+      "label": "",
+      "posted": true,
+      "away": {
+        "id": 1079,
+        "name": "Slovakia",
+        "players": [
+          {
+            "position": "LW",
+            "gamertag": "The_Duck__",
+            "lgUserId": 71046
+          },
+          {
+            "position": "C",
+            "gamertag": "LIL_Dawso",
+            "lgUserId": 76626
+          },
+          {
+            "position": "RW",
+            "gamertag": "lxbiz",
+            "lgUserId": 76368
+          },
+          {
+            "position": "LD",
+            "gamertag": "imona_plain",
+            "lgUserId": 17569
+          },
+          {
+            "position": "RD",
+            "gamertag": "D1ggy420",
+            "lgUserId": 28996
+          },
+          {
+            "position": "G",
+            "gamertag": "Butcher73_Qc",
+            "lgUserId": 40257
+          }
+        ]
+      },
+      "home": {
+        "id": 345,
+        "name": "Czechia",
+        "players": [
+          {
+            "position": "LW",
+            "gamertag": "MrNoOvO",
+            "lgUserId": 61564
+          },
+          {
+            "position": "C",
+            "gamertag": "Kxprizovvv",
+            "lgUserId": 77256
+          },
+          {
+            "position": "RW",
+            "gamertag": "Gullyrr",
+            "lgUserId": 79521
+          },
+          {
+            "position": "LD",
+            "gamertag": "VYX1627",
+            "lgUserId": 70598
+          },
+          {
+            "position": "RD",
+            "gamertag": "Koldex Bands",
+            "lgUserId": 79440
+          },
+          {
+            "position": "G",
+            "gamertag": "Borat_Sagdiyev94",
+            "lgUserId": 78792
+          }
+        ]
+      }
+    },
+    {
+      "id": 923961,
+      "league": "WJHC",
+      "label": "",
+      "posted": true,
+      "away": {
+        "id": 343,
+        "name": "Sweden",
+        "players": [
+          {
+            "position": "LW",
+            "gamertag": "ROMAN95",
+            "lgUserId": 28479
+          },
+          {
+            "position": "C",
+            "gamertag": "Scrueyouhippy",
+            "lgUserId": 17277
+          },
+          {
+            "position": "RW",
+            "gamertag": "SoulinHockey",
+            "lgUserId": 58615
+          },
+          {
+            "position": "LD",
+            "gamertag": "GR1ZZI03I",
+            "lgUserId": 12849
+          },
+          {
+            "position": "RD",
+            "gamertag": "Psych_Funk19",
+            "lgUserId": 31711
+          },
+          {
+            "position": "G",
+            "gamertag": "nothargi4200",
+            "lgUserId": 79505
+          }
+        ]
+      },
+      "home": {
+        "id": 341,
+        "name": "Canada",
+        "players": [
+          {
+            "position": "LW",
+            "gamertag": "BigSchmant",
+            "lgUserId": 76473
+          },
+          {
+            "position": "C",
+            "gamertag": "Obama Lamb",
+            "lgUserId": 16535
+          },
+          {
+            "position": "RW",
+            "gamertag": "xRisty 29",
+            "lgUserId": 68223
+          },
+          {
+            "position": "LD",
+            "gamertag": "micleross",
+            "lgUserId": 77621
+          },
+          {
+            "position": "RD",
+            "gamertag": "pulse4k",
+            "lgUserId": 80377
+          },
+          {
+            "position": "G",
+            "gamertag": "RAMER5440",
+            "lgUserId": 76522
+          }
+        ]
+      }
+    },
+    {
+      "id": 923962,
+      "league": "WJHC",
+      "label": "",
+      "posted": true,
+      "away": {
+        "id": 345,
+        "name": "Czechia",
+        "players": [
+          {
+            "position": "LW",
+            "gamertag": "MrNoOvO",
+            "lgUserId": 61564
+          },
+          {
+            "position": "C",
+            "gamertag": "Kxprizovvv",
+            "lgUserId": 77256
+          },
+          {
+            "position": "RW",
+            "gamertag": "Gullyrr",
+            "lgUserId": 79521
+          },
+          {
+            "position": "LD",
+            "gamertag": "VYX1627",
+            "lgUserId": 70598
+          },
+          {
+            "position": "RD",
+            "gamertag": "Koldex Bands",
+            "lgUserId": 79440
+          },
+          {
+            "position": "G",
+            "gamertag": "Borat_Sagdiyev94",
+            "lgUserId": 78792
+          }
+        ]
+      },
+      "home": {
+        "id": 344,
+        "name": "Finland",
+        "players": [
+          {
+            "position": "LW",
+            "gamertag": "xGonyou",
+            "lgUserId": 26592
+          },
+          {
+            "position": "C",
+            "gamertag": "Trey I67I",
+            "lgUserId": 46265
+          },
+          {
+            "position": "RW",
+            "gamertag": "xMecciah",
+            "lgUserId": 28706
+          },
+          {
+            "position": "LD",
+            "gamertag": "Evildoink666",
+            "lgUserId": 27251
+          },
+          {
+            "position": "RD",
+            "gamertag": "STL TopShelf",
+            "lgUserId": 16056
+          },
+          {
+            "position": "G",
+            "gamertag": "Lett m3 c00k",
+            "lgUserId": 32449
+          }
+        ]
+      }
+    },
+    {
+      "id": 923963,
+      "league": "WJHC",
+      "label": "",
+      "posted": true,
+      "away": {
+        "id": 404,
+        "name": "Switzerland",
+        "players": [
+          {
+            "position": "LW",
+            "gamertag": "DirtyDuragz",
+            "lgUserId": 62521
+          },
+          {
+            "position": "C",
+            "gamertag": "En3rgetixCave",
+            "lgUserId": 69835
+          },
+          {
+            "position": "RW",
+            "gamertag": "DanTarrant91",
+            "lgUserId": 62089
+          },
+          {
+            "position": "LD",
+            "gamertag": "A_Bomb2713",
+            "lgUserId": 79580
+          },
+          {
+            "position": "RD",
+            "gamertag": "DaFannMann",
+            "lgUserId": 73963
+          },
+          {
+            "position": "G",
+            "gamertag": "Bumpregion",
+            "lgUserId": 81308
+          }
+        ]
+      },
+      "home": {
+        "id": 342,
+        "name": "USA",
+        "players": [
+          {
+            "position": "LW",
+            "gamertag": "YaDayz-_-",
+            "lgUserId": 40771
+          },
+          {
+            "position": "C",
+            "gamertag": "Blake1288",
+            "lgUserId": 57392
+          },
+          {
+            "position": "RW",
+            "gamertag": "Bolts4Six",
+            "lgUserId": 48349
+          },
+          {
+            "position": "LD",
+            "gamertag": "Bignbeefy_jay",
+            "lgUserId": 76477
+          },
+          {
+            "position": "RD",
+            "gamertag": "Kenabik",
+            "lgUserId": 80426
+          },
+          {
+            "position": "G",
+            "gamertag": "blackbelt5693",
+            "lgUserId": 33400
+          }
+        ]
+      }
+    },
+    {
+      "id": 923964,
+      "league": "WJHC",
+      "label": "",
+      "posted": true,
+      "away": {
+        "id": 532,
+        "name": "Germany",
+        "players": [
+          {
+            "position": "LW",
+            "gamertag": "Ms Jaleel",
+            "lgUserId": 79506
+          },
+          {
+            "position": "C",
+            "gamertag": "NHL JL 13",
+            "lgUserId": 4837
+          },
+          {
+            "position": "RW",
+            "gamertag": "PrOdIgYx8",
+            "lgUserId": 5737
+          },
+          {
+            "position": "LD",
+            "gamertag": "KeeeFe",
+            "lgUserId": 49022
+          },
+          {
+            "position": "RD",
+            "gamertag": "KingMilot19",
+            "lgUserId": 78979
+          },
+          {
+            "position": "G",
+            "gamertag": "mrslicerx",
+            "lgUserId": 79342
+          }
+        ]
+      },
+      "home": {
+        "id": 1079,
+        "name": "Slovakia",
+        "players": [
+          {
+            "position": "LW",
+            "gamertag": "The_Duck__",
+            "lgUserId": 71046
+          },
+          {
+            "position": "C",
+            "gamertag": "LIL_Dawso",
+            "lgUserId": 76626
+          },
+          {
+            "position": "RW",
+            "gamertag": "lxbiz",
+            "lgUserId": 76368
+          },
+          {
+            "position": "LD",
+            "gamertag": "imona_plain",
+            "lgUserId": 17569
+          },
+          {
+            "position": "RD",
+            "gamertag": "D1ggy420",
+            "lgUserId": 28996
+          },
+          {
+            "position": "G",
+            "gamertag": "Butcher73_Qc",
+            "lgUserId": 40257
           }
         ]
       }
