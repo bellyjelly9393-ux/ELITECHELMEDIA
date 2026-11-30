@@ -638,3 +638,21 @@ body[data-air=off] .elh-ticker-tag{background:linear-gradient(180deg,#3a3c44,#24
 .elh-pcard-pips button[aria-current="true"]{background:linear-gradient(90deg,#f7d98a,#9a7224)}
 .elh-pcard-pips button:focus-visible{outline:2px solid var(--e-gold-hi);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){.elh-pcard-in{transition:none}}
+
+/* Starting lineups inside This Week boxes */
+.elh-wk-lineups{border-top:1px solid rgba(255,255,255,.1);padding-top:8px}
+.elh-wk-lineups summary{display:flex;align-items:baseline;justify-content:space-between;gap:8px;cursor:pointer;list-style:none;font:700 11px var(--f-body);letter-spacing:.1em;text-transform:uppercase;color:var(--e-gold,#d4a73a)}
+.elh-wk-lineups summary::-webkit-details-marker{display:none}
+.elh-wk-lineups summary span::before{content:'▸ ';display:inline-block;transition:transform .15s}
+.elh-wk-lineups[open] summary span::before{transform:rotate(90deg)}
+.elh-wk-lineups[data-pending] summary{color:var(--e-dim)}
+.elh-wk-lineups summary small{color:var(--e-dim);font-weight:600;letter-spacing:.06em}
+.elh-wk-lu-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:8px}
+.elh-wk-lu-team h5{margin:0 0 4px;font:800 12px var(--f-body);letter-spacing:.06em;text-transform:uppercase;color:#fff}
+.elh-wk-lu-team ul{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.elh-wk-lu-team li{display:flex;gap:6px;align-items:baseline;min-width:0;font:600 12px var(--f-mono,monospace)}
+.elh-wk-lu-team li b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600}
+.elh-wk-lu-team .elh-pos{flex:0 0 22px;color:var(--e-gold,#d4a73a);font-weight:800}
+.elh-wk-lu-pending,.elh-wk-lu-note{margin:0;color:var(--e-dim);font:600 11px var(--f-body)}
+.elh-wk-lu-note{margin-top:6px;letter-spacing:.04em}
+@media (max-width:420px){.elh-wk-lu-grid{grid-template-columns:1fr}}

@@ -1,0 +1,726 @@
+{
+  "schema": "ecm-live-lineups-v1",
+  "date": "2026-11-29",
+  "updated_at": "2026-11-30T01:09:06Z",
+  "source": "LeagueGaming game sheets",
+  "games": [
+    {
+      "id": 9932,
+      "league": "LGCHL",
+      "label": "WHL East Final · Game 1",
+      "posted": true,
+      "away": {
+        "id": 377,
+        "name": "Swift Current Broncos",
+        "players": [
+          {
+            "position": "LW",
+            "gamertag": "chicklesgaming2.",
+            "lgUserId": 79961
+          },
+          {
+            "position": "C",
+            "gamertag": "sepoL1083",
+            "lgUserId": 81172
+          },
+          {
+            "position": "RW",
+            "gamertag": "holsay_fraqgs",
+            "lgUserId": 79411
+          },
+          {
+            "position": "LD",
+            "gamertag": "scrva",
+            "lgUserId": 80913
+          },
+          {
+            "position": "RD",
+            "gamertag": "Rick96049018",
+            "lgUserId": 78302
+          },
+          {
+            "position": "G",
+            "gamertag": "Triniboi2003",
+            "lgUserId": 65771
+          }
+        ]
+      },
+      "home": {
+        "id": 413,
+        "name": "Prince Albert Raiders",
+        "players": [
+          {
+            "position": "LW",
+            "gamertag": "bowey91",
+            "lgUserId": 80031
+          },
+          {
+            "position": "C",
+            "gamertag": "CaptainFrat591",
+            "lgUserId": 78324
+          },
+          {
+            "position": "RW",
+            "gamertag": "l Hogan 76l",
+            "lgUserId": 12628
+          },
+          {
+            "position": "LD",
+            "gamertag": "Sunz",
+            "lgUserId": 28646
+          },
+          {
+            "position": "RD",
+            "gamertag": "Eagleeee141",
+            "lgUserId": 70686
+          },
+          {
+            "position": "G",
+            "gamertag": "Stolikerr",
+            "lgUserId": 78425
+          }
+        ]
+      }
+    },
+    {
+      "id": 9939,
+      "league": "LGCHL",
+      "label": "WHL West Final · Game 1",
+      "posted": true,
+      "away": {
+        "id": 422,
+        "name": "Prince George Cougars",
+        "players": [
+          {
+            "position": "LW",
+            "gamertag": "IBiggy OtisI",
+            "lgUserId": 36026
+          },
+          {
+            "position": "C",
+            "gamertag": "OffensiveLoon",
+            "lgUserId": 46409
+          },
+          {
+            "position": "RW",
+            "gamertag": "Nxva_Deleted",
+            "lgUserId": 62575
+          },
+          {
+            "position": "LD",
+            "gamertag": "Real_Fat_M",
+            "lgUserId": 72783
+          },
+          {
+            "position": "RD",
+            "gamertag": "Androgenik",
+            "lgUserId": 67056
+          },
+          {
+            "position": "G",
+            "gamertag": "Rshawzie",
+            "lgUserId": 65334
+          }
+        ]
+      },
+      "home": {
+        "id": 420,
+        "name": "Spokane Chiefs",
+        "players": [
+          {
+            "position": "LW",
+            "gamertag": "milkymits",
+            "lgUserId": 30401
+          },
+          {
+            "position": "C",
+            "gamertag": "GetsxBusy",
+            "lgUserId": 38221
+          },
+          {
+            "position": "RW",
+            "gamertag": "skope77",
+            "lgUserId": 79655
+          },
+          {
+            "position": "LD",
+            "gamertag": "BeerxCaptain71",
+            "lgUserId": 47036
+          },
+          {
+            "position": "RD",
+            "gamertag": "harlem_143rd",
+            "lgUserId": 79209
+          },
+          {
+            "position": "G",
+            "gamertag": "PRKz_Jugg",
+            "lgUserId": 15490
+          }
+        ]
+      }
+    },
+    {
+      "id": 9946,
+      "league": "LGCHL",
+      "label": "OHL East Final · Game 1",
+      "posted": true,
+      "away": {
+        "id": 306,
+        "name": "Brantford Bulldogs",
+        "players": [
+          {
+            "position": "LW",
+            "gamertag": "FearUsDubuc",
+            "lgUserId": 57234
+          },
+          {
+            "position": "C",
+            "gamertag": "EDGEx22",
+            "lgUserId": 46041
+          },
+          {
+            "position": "RW",
+            "gamertag": "DirtyDangler82",
+            "lgUserId": 57812
+          },
+          {
+            "position": "LD",
+            "gamertag": "SwizzDekes",
+            "lgUserId": 73516
+          },
+          {
+            "position": "RD",
+            "gamertag": "CrashOfAether",
+            "lgUserId": 62583
+          },
+          {
+            "position": "G",
+            "gamertag": "jayric2",
+            "lgUserId": 80994
+          }
+        ]
+      },
+      "home": {
+        "id": 449,
+        "name": "Barrie Colts",
+        "players": [
+          {
+            "position": "LW",
+            "gamertag": "McMiller75",
+            "lgUserId": 33536
+          },
+          {
+            "position": "C",
+            "gamertag": "Pboolin",
+            "lgUserId": 72452
+          },
+          {
+            "position": "RW",
+            "gamertag": "Shawn1593",
+            "lgUserId": 55905
+          },
+          {
+            "position": "LD",
+            "gamertag": "TheCloud IX",
+            "lgUserId": 9884
+          },
+          {
+            "position": "RD",
+            "gamertag": "jewpiter",
+            "lgUserId": 76795
+          },
+          {
+            "position": "G",
+            "gamertag": "Fil x 8",
+            "lgUserId": 73474
+          }
+        ]
+      }
+    },
+    {
+      "id": 9953,
+      "league": "LGCHL",
+      "label": "OHL West Final · Game 1",
+      "posted": true,
+      "away": {
+        "id": 408,
+        "name": "Saginaw Spirit",
+        "players": [
+          {
+            "position": "LW",
+            "gamertag": "GwyloBear",
+            "lgUserId": 56098
+          },
+          {
+            "position": "C",
+            "gamertag": "Hypo Savvy",
+            "lgUserId": 71973
+          },
+          {
+            "position": "RW",
+            "gamertag": "Mr_grind09",
+            "lgUserId": 62295
+          },
+          {
+            "position": "LD",
+            "gamertag": "Wickedsnipes6",
+            "lgUserId": 75066
+          },
+          {
+            "position": "RD",
+            "gamertag": "Perc4you",
+            "lgUserId": 77485
+          },
+          {
+            "position": "G",
+            "gamertag": "EgregiousMonke",
+            "lgUserId": 78407
+          }
+        ]
+      },
+      "home": {
+        "id": 450,
+        "name": "Sault Ste. Marie Greyhounds",
+        "players": [
+          {
+            "position": "LW",
+            "gamertag": ".lwindzy",
+            "lgUserId": 79101
+          },
+          {
+            "position": "C",
+            "gamertag": "xpugachyov",
+            "lgUserId": 80514
+          },
+          {
+            "position": "RW",
+            "gamertag": "MJ l19l",
+            "lgUserId": 79397
+          },
+          {
+            "position": "LD",
+            "gamertag": "Hobo 0n Welfare",
+            "lgUserId": 76573
+          },
+          {
+            "position": "RD",
+            "gamertag": "SupremeBannock",
+            "lgUserId": 69993
+          },
+          {
+            "position": "G",
+            "gamertag": "raph_dubois16",
+            "lgUserId": 67542
+          }
+        ]
+      }
+    },
+    {
+      "id": 9960,
+      "league": "LGCHL",
+      "label": "QMJHL East Final · Game 1",
+      "posted": true,
+      "away": {
+        "id": 468,
+        "name": "Chicoutimi Saguenéens",
+        "players": [
+          {
+            "position": "LW",
+            "gamertag": "chunkydunks21",
+            "lgUserId": 80320
+          },
+          {
+            "position": "C",
+            "gamertag": "dane3645",
+            "lgUserId": 79046
+          },
+          {
+            "position": "RW",
+            "gamertag": "Igotskill1315",
+            "lgUserId": 71881
+          },
+          {
+            "position": "LD",
+            "gamertag": "Justcause17",
+            "lgUserId": 33137
+          },
+          {
+            "position": "RD",
+            "gamertag": "Nackers_71",
+            "lgUserId": 70399
+          },
+          {
+            "position": "G",
+            "gamertag": "NABOKOVx1995",
+            "lgUserId": 64497
+          }
+        ]
+      },
+      "home": {
+        "id": 364,
+        "name": "Halifax Mooseheads",
+        "players": [
+          {
+            "position": "LW",
+            "gamertag": "malekxx94",
+            "lgUserId": 79278
+          },
+          {
+            "position": "C",
+            "gamertag": "Margo I",
+            "lgUserId": 48705
+          },
+          {
+            "position": "RW",
+            "gamertag": "Austin__Fowler",
+            "lgUserId": 77796
+          },
+          {
+            "position": "LD",
+            "gamertag": "STusick_05",
+            "lgUserId": 63618
+          },
+          {
+            "position": "RD",
+            "gamertag": "Chel Guy",
+            "lgUserId": 6385
+          },
+          {
+            "position": "G",
+            "gamertag": "Brevonious",
+            "lgUserId": 51589
+          }
+        ]
+      }
+    },
+    {
+      "id": 9967,
+      "league": "LGCHL",
+      "label": "QMJHL West Final · Game 1",
+      "posted": false,
+      "away": {
+        "id": 463,
+        "name": "Sherbrooke Phoenix",
+        "players": []
+      },
+      "home": {
+        "id": 459,
+        "name": "Drummondville Voltigeurs",
+        "players": []
+      }
+    },
+    {
+      "id": 923953,
+      "league": "WJHC",
+      "label": "",
+      "posted": true,
+      "away": {
+        "id": 404,
+        "name": "Switzerland",
+        "players": [
+          {
+            "position": "LW",
+            "gamertag": "DirtyDuragz",
+            "lgUserId": 62521
+          },
+          {
+            "position": "C",
+            "gamertag": "En3rgetixCave",
+            "lgUserId": 69835
+          },
+          {
+            "position": "RW",
+            "gamertag": "DanTarrant91",
+            "lgUserId": 62089
+          },
+          {
+            "position": "LD",
+            "gamertag": "A_Bomb2713",
+            "lgUserId": 79580
+          },
+          {
+            "position": "RD",
+            "gamertag": "DaFannMann",
+            "lgUserId": 73963
+          },
+          {
+            "position": "G",
+            "gamertag": "Bumpregion",
+            "lgUserId": 81308
+          }
+        ]
+      },
+      "home": {
+        "id": 1079,
+        "name": "Slovakia",
+        "players": [
+          {
+            "position": "LW",
+            "gamertag": "The_Duck__",
+            "lgUserId": 71046
+          },
+          {
+            "position": "C",
+            "gamertag": "LIL_Dawso",
+            "lgUserId": 76626
+          },
+          {
+            "position": "RW",
+            "gamertag": "lxbiz",
+            "lgUserId": 76368
+          },
+          {
+            "position": "LD",
+            "gamertag": "imona_plain",
+            "lgUserId": 17569
+          },
+          {
+            "position": "RD",
+            "gamertag": "D1ggy420",
+            "lgUserId": 28996
+          },
+          {
+            "position": "G",
+            "gamertag": "Butcher73_Qc",
+            "lgUserId": 40257
+          }
+        ]
+      }
+    },
+    {
+      "id": 923954,
+      "league": "WJHC",
+      "label": "",
+      "posted": true,
+      "away": {
+        "id": 342,
+        "name": "USA",
+        "players": [
+          {
+            "position": "LW",
+            "gamertag": "YaDayz-_-",
+            "lgUserId": 40771
+          },
+          {
+            "position": "C",
+            "gamertag": "Blake1288",
+            "lgUserId": 57392
+          },
+          {
+            "position": "RW",
+            "gamertag": "Bolts4Six",
+            "lgUserId": 48349
+          },
+          {
+            "position": "LD",
+            "gamertag": "Bignbeefy_jay",
+            "lgUserId": 76477
+          },
+          {
+            "position": "RD",
+            "gamertag": "Kenabik",
+            "lgUserId": 80426
+          },
+          {
+            "position": "G",
+            "gamertag": "blackbelt5693",
+            "lgUserId": 33400
+          }
+        ]
+      },
+      "home": {
+        "id": 343,
+        "name": "Sweden",
+        "players": [
+          {
+            "position": "LW",
+            "gamertag": "ROMAN95",
+            "lgUserId": 28479
+          },
+          {
+            "position": "C",
+            "gamertag": "Scrueyouhippy",
+            "lgUserId": 17277
+          },
+          {
+            "position": "RW",
+            "gamertag": "SoulinHockey",
+            "lgUserId": 58615
+          },
+          {
+            "position": "LD",
+            "gamertag": "GR1ZZI03I",
+            "lgUserId": 12849
+          },
+          {
+            "position": "RD",
+            "gamertag": "Psych_Funk19",
+            "lgUserId": 31711
+          },
+          {
+            "position": "G",
+            "gamertag": "nothargi4200",
+            "lgUserId": 79505
+          }
+        ]
+      }
+    },
+    {
+      "id": 923955,
+      "league": "WJHC",
+      "label": "",
+      "posted": true,
+      "away": {
+        "id": 344,
+        "name": "Finland",
+        "players": [
+          {
+            "position": "LW",
+            "gamertag": "xGonyou",
+            "lgUserId": 26592
+          },
+          {
+            "position": "C",
+            "gamertag": "Trey I67I",
+            "lgUserId": 46265
+          },
+          {
+            "position": "RW",
+            "gamertag": "xMecciah",
+            "lgUserId": 28706
+          },
+          {
+            "position": "LD",
+            "gamertag": "Evildoink666",
+            "lgUserId": 27251
+          },
+          {
+            "position": "RD",
+            "gamertag": "STL TopShelf",
+            "lgUserId": 16056
+          },
+          {
+            "position": "G",
+            "gamertag": "Lett m3 c00k",
+            "lgUserId": 32449
+          }
+        ]
+      },
+      "home": {
+        "id": 532,
+        "name": "Germany",
+        "players": [
+          {
+            "position": "LW",
+            "gamertag": "Ms Jaleel",
+            "lgUserId": 79506
+          },
+          {
+            "position": "C",
+            "gamertag": "NHL JL 13",
+            "lgUserId": 4837
+          },
+          {
+            "position": "RW",
+            "gamertag": "PrOdIgYx8",
+            "lgUserId": 5737
+          },
+          {
+            "position": "LD",
+            "gamertag": "KeeeFe",
+            "lgUserId": 49022
+          },
+          {
+            "position": "RD",
+            "gamertag": "KingMilot19",
+            "lgUserId": 78979
+          },
+          {
+            "position": "G",
+            "gamertag": "mrslicerx",
+            "lgUserId": 79342
+          }
+        ]
+      }
+    },
+    {
+      "id": 923956,
+      "league": "WJHC",
+      "label": "",
+      "posted": true,
+      "away": {
+        "id": 345,
+        "name": "Czechia",
+        "players": [
+          {
+            "position": "LW",
+            "gamertag": "MrNoOvO",
+            "lgUserId": 61564
+          },
+          {
+            "position": "C",
+            "gamertag": "Kxprizovvv",
+            "lgUserId": 77256
+          },
+          {
+            "position": "RW",
+            "gamertag": "Gullyrr",
+            "lgUserId": 79521
+          },
+          {
+            "position": "LD",
+            "gamertag": "VYX1627",
+            "lgUserId": 70598
+          },
+          {
+            "position": "RD",
+            "gamertag": "Koldex Bands",
+            "lgUserId": 79440
+          },
+          {
+            "position": "G",
+            "gamertag": "Borat_Sagdiyev94",
+            "lgUserId": 78792
+          }
+        ]
+      },
+      "home": {
+        "id": 341,
+        "name": "Canada",
+        "players": [
+          {
+            "position": "LW",
+            "gamertag": "BigSchmant",
+            "lgUserId": 76473
+          },
+          {
+            "position": "C",
+            "gamertag": "Obama Lamb",
+            "lgUserId": 16535
+          },
+          {
+            "position": "RW",
+            "gamertag": "xRisty 29",
+            "lgUserId": 68223
+          },
+          {
+            "position": "LD",
+            "gamertag": "micleross",
+            "lgUserId": 77621
+          },
+          {
+            "position": "RD",
+            "gamertag": "pulse4k",
+            "lgUserId": 80377
+          },
+          {
+            "position": "G",
+            "gamertag": "RAMER5440",
+            "lgUserId": 76522
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -49,7 +49,7 @@
 
   const W = {
     filter: store.get('week-filter', 'all'),
-    cup: null, wj: null, lg3s: null, links: window.ELHLinks?.() || [],
+    cup: null, wj: null, lg3s: null, lineups: new Map(), links: window.ELHLinks?.() || [],
     feeds: {cup: 'loading', wj: 'loading', lg3s: 'loading'},
   };
 
@@ -73,6 +73,14 @@
       W.wj = d; W.feeds.wj = 'ok';
     } catch { W.feeds.wj = 'down'; }
   }
+  // Posted starting lineups keyed by LG game id (LGCHL playoff games and World Juniors).
+  async function loadLineups() {
+    try {
+      const d = await json('/api/live-lineups', {cache: 'no-store'});
+      if (d?.schema !== 'ecm-live-lineups-v1' || !Array.isArray(d.games)) throw new Error('lineups');
+      W.lineups = new Map(d.games.map(g => [Number(g.id), g]));
+    } catch { /* keep the last lineups we had */ }
+  }
   async function loadLg3s() {
     const from = new Date(startOfToday()).toISOString();
     const to = new Date(startOfToday() + WEEK).toISOString();
@@ -95,6 +103,24 @@
       if (dayKey.format(new Date(t)) === key && dayKey.format(new Date(t - 1)) !== key) return t;
     }
     return Date.parse(key + 'T05:00:00Z');
+  }
+
+  /* ---------- Lineups ---------- */
+  const POS_ORDER = ['LW', 'C', 'RW', 'LD', 'RD', 'G'];
+  function lineupSide(t, label) {
+    const players = [...(t?.players || [])].sort((x, y) => POS_ORDER.indexOf(x.position) - POS_ORDER.indexOf(y.position));
+    return `<div class="elh-wk-lu-team"><h5>${esc(label || t?.name || 'TBD')}</h5>${players.length
+      ? `<ul>${players.map(p => `<li><span class="elh-pos">${esc(p.position)}</span><b>${esc(p.gamertag)}</b></li>`).join('')}</ul>`
+      : '<p class="elh-wk-lu-pending">Lineup pending</p>'}</div>`;
+  }
+  // `names` lets a box use the labels it already shows (nicknames, nation names).
+  function lineups(gameIds, names = []) {
+    const g = gameIds.map(id => W.lineups.get(Number(id))).find(Boolean);
+    if (!g) return '';
+    const title = g.posted ? 'Starting lineups' : 'Lineups pending';
+    return `<details class="elh-wk-lineups"${g.posted ? '' : ' data-pending'}><summary><span>${esc(title)}</span>${g.label ? `<small>${esc(g.label)}</small>` : ''}</summary>
+      <div class="elh-wk-lu-grid">${lineupSide(g.away, names[0])}${lineupSide(g.home, names[1])}</div>
+      <p class="elh-wk-lu-note">Starters as posted on the LG game sheet.</p></details>`;
   }
 
   /* ---------- Stream links ---------- */
@@ -176,11 +202,16 @@
     const sched = games.length
       ? `<ol class="elh-wk-games">${games.map(g => `<li class="${g.status === 'final' ? 'is-final' : ''}"><span>G${esc(g.n)}</span><span>${esc(shortDay.format(new Date(g.at)))} · ${esc(etTime(new Date(g.at)))}</span><span>${g.status === 'final' ? `${esc(team(g.away)?.abbr)} ${esc(g.away_score)} – ${esc(g.home_score)} ${esc(team(g.home)?.abbr)}${g.decided_in && g.decided_in !== 'REG' ? ' ' + esc(g.decided_in) : ''}` : 'Scheduled'}</span></li>`).join('')}</ol>`
       : '<p class="elh-wk-tba">Game times TBA · posted before game night</p>';
-    return `<article class="elh-wk-box elh-wk-series" data-event="cup">
+    return `<article class="elh-wk-box elh-wk-series" data-event="cup" data-key="cup-${esc(s.sides.join('-'))}">
       <header class="elh-wk-head"><span class="elh-wk-tag">${esc(seriesTitle(s))}</span><span class="elh-wk-bo">Best of ${esc(s.best_of || 7)}</span></header>
       <div class="elh-wk-matchup">${side(a, 0)}<span class="elh-wk-vs" aria-hidden="true">VS</span>${side(b, 1)}</div>
       <p class="elh-wk-status">${esc(status)}${next ? ` · Next: G${esc(next.n)} ${esc(shortDay.format(new Date(next.at)))}` : ''}</p>
       ${sched}
+      ${lineups([next?.id, ...games.map(g => g.id)].filter(Boolean), (() => {
+        const ids = games.map(g => g.id).filter(Boolean);
+        const lu = [next?.id, ...ids].map(id => W.lineups.get(Number(id))).find(Boolean);
+        return lu ? [team(lu.away.id)?.nick, team(lu.home.id)?.nick] : [];
+      })())}
       ${watch(seriesLink(s.sides[0], s.sides[1], games.map(g => g.id)), label)}
     </article>`;
   }
@@ -214,10 +245,10 @@
     const label = `${g.away} at ${g.home}`;
     const carbon = event === 'wj' && (g.away === 'Czechia' || g.home === 'Czechia')
       ? `<button type="button" class="elh-btn elh-btn-sm elh-btn-ghost elh-wk-carbon" data-week-arena="lg-${esc(g.id)}">Carbon pregame</button>` : '';
-    return `<article class="elh-wk-box elh-wk-game is-${state}" data-event="${event}">
+    return `<article class="elh-wk-box elh-wk-game is-${state}" data-event="${event}" data-key="${event}-${esc(g.id)}">
       <header class="elh-wk-head"><span class="elh-wk-clock">${esc(etTime(new Date(g.start)))}</span><span class="elh-wk-state">${state === 'live' ? '<i class="elh-dot"></i>' : ''}${esc(g.statusLabel && state === 'final' ? g.statusLabel : STATE[state])}</span></header>
       <div class="elh-wk-pair">${nationRow(g.away, showScore ? g.awayScore : null, showScore && g.awayScore > g.homeScore)}<span class="elh-wk-dot" aria-hidden="true"></span>${nationRow(g.home, showScore ? g.homeScore : null, showScore && g.homeScore > g.awayScore)}</div>
-      ${carbon}${watch(gameLink(g.id), label)}
+      ${carbon}${event === 'wj' ? lineups([g.id], [g.away, g.home]) : ''}${watch(gameLink(g.id), label)}
     </article>`;
   }
   function nights(event, games) {
@@ -264,6 +295,7 @@
     const html = cupGroup() + wjGroup() + lg3sGroup();
     if (html === sig) return;
     // Keep the viewer's open/closed nights across refreshes.
+    const openLu = new Set([...root.querySelectorAll('details.elh-wk-lineups[open]')].map(d => d.closest('.elh-wk-box')?.dataset.key));
     const open = new Map([...root.querySelectorAll('details.elh-wk-night')].map(d => [d.closest('[data-group]').dataset.group + ':' + d.querySelector('summary b').textContent, d.open]));
     sig = html;
     root.innerHTML = html;
@@ -271,6 +303,7 @@
       const k = d.closest('[data-group]').dataset.group + ':' + d.querySelector('summary b').textContent;
       if (open.has(k)) d.open = open.get(k);
     });
+    root.querySelectorAll('details.elh-wk-lineups').forEach(d => { if (openLu.has(d.closest('.elh-wk-box')?.dataset.key)) d.open = true; });
     const t0 = startOfToday();
     range.textContent = shortDay.format(new Date(t0)) + ' – ' + shortDay.format(new Date(t0 + WEEK - 864e5));
   }
@@ -287,7 +320,7 @@
   window.addEventListener('elh:links', e => { W.links = e.detail || []; render(); });
 
   render();
-  Promise.allSettled([loadCup(), loadWj(), loadLg3s()]).then(render);
-  setInterval(() => { if (!document.hidden) Promise.allSettled([loadCup(), loadLg3s()]).then(render); }, 120e3);
+  Promise.allSettled([loadCup(), loadWj(), loadLg3s(), loadLineups()]).then(render);
+  setInterval(() => { if (!document.hidden) Promise.allSettled([loadCup(), loadLg3s(), loadLineups()]).then(render); }, 120e3);
   setInterval(() => { if (!document.hidden) render(); }, 60e3);
 })();
