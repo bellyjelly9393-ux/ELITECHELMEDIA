@@ -249,22 +249,34 @@ const cardsBox = $('elhCards');
 const JERSEYS = {czechia: '/assets/lg3s/jerseys/czechia-home.webp', canada: '/assets/lg3s/jerseys/341.webp', usa: '/assets/lg3s/jerseys/342.webp',
   sweden: '/assets/lg3s/jerseys/343.webp', switzerland: '/assets/lg3s/jerseys/404.webp', germany: '/assets/lg3s/jerseys/532.webp', slovakia: '/assets/lg3s/jerseys/1079.webp'};
 const ROTATE_MS = 8500;
+// LGCHL jerseys by team id; World Juniors by nation name above, then by LG team id.
+const jerseyFor = (team, teamId, league) => league === 'LGCHL' ? (teamId ? `/assets/lgchl/jerseys/team${teamId}.webp` : null)
+  : JERSEYS[String(team).toLowerCase()] || (teamId ? `/assets/lg3s/jerseys/${teamId}.webp` : null);
+const dash = v => v == null || v === '' ? '—' : String(v);
+function cardStats(p, league) {
+  const s = p.stats || {};
+  if (p.position === 'G') {
+    const last = league === 'LGCHL' ? ['GA', dash(s.ga)] : ['GAA', dash(s.gaa)];
+    return {labels: ['GP', 'SV', 'SV%', last[0]], values: [dash(s.gp), dash(s.sv), dash(s.svp), last[1]]};
+  }
+  return {labels: ['GP', 'G', 'A', 'PTS'], values: [dash(s.gp), dash(s.g), dash(s.a), dash(s.pts)]};
+}
 const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const C = {sig: '', sides: {}, timer: 0, visible: false, hover: false};
 const cardCache = new Map();
 
-function cardImage(team, p) {
-  const k = team + '|' + p.position + '|' + p.name;
+function cardImage(team, p, meta = {}) {
+  const k = team + '|' + p.position + '|' + p.name + '|' + JSON.stringify(p.stats || {});
   if (!cardCache.has(k)) cardCache.set(k, (async () => {
     const R = window.ECMCardRenderer;
     if (!R) return null;
     await Promise.allSettled([document.fonts.load('46px CardDisplay'), document.fonts.load('36px CardLabel')]);
     const c = document.createElement('canvas');
     const ok = await R.draw(c, {
-      player: {team, pos: p.position, tag: p.name}, season: 'LG WORLD JUNIORS',
+      player: {team, pos: p.position, tag: p.name}, season: meta.league === 'LGCHL' ? 'LGCHL S55' : 'LG WORLD JUNIORS',
       ratingKind: 'pending', edition: 'season', finish: 'ice', background: 'arena',
-      teamJersey: JERSEYS[team.toLowerCase()] || null,
-      labels: p.position === 'G' ? ['GP', 'SV', 'SV%', 'GAA'] : ['GP', 'G', 'A', 'PTS'], values: ['—', '—', '—', '—'],
+      teamJersey: jerseyFor(team, meta.teamId, meta.league),
+      ...cardStats(p, meta.league),
     });
     return ok ? c : null;
   })().catch(() => null));
@@ -276,12 +288,12 @@ function plainFace(team, p) {
   return `<div class="elh-pcard-plain">${jersey ? `<img src="${esc(jersey)}" alt="">` : ''}<small>${esc(team)}${p ? ' · ' + esc(p.position) : ''}</small><b>${esc(p ? p.name : 'Lineup pending')}</b></div>`;
 }
 
-async function dealFace(face, team, p) {
+async function dealFace(face, team, p, meta = {}) {
   const who = team + '|' + (p ? p.position + '|' + p.name : 'pending');
   face.dataset.who = who;
   face.innerHTML = plainFace(team, p);
   if (!p) return;
-  const img = await Promise.race([cardImage(team, p), new Promise(ok => setTimeout(() => ok(null), 2500))]);
+  const img = await Promise.race([cardImage(team, p, meta), new Promise(ok => setTimeout(() => ok(null), 2500))]);
   if (!img || face.dataset.who !== who) return;
   const v = document.createElement('canvas');
   v.width = 700; v.height = 1000;
@@ -297,7 +309,7 @@ async function showCard(sideKey, index, flip = true) {
   const p = side.players.length ? side.players[(index + side.players.length) % side.players.length] : null;
   side.index = p ? side.players.indexOf(p) : 0;
   const target = flip && !reduceMotion ? side.faces[1 - side.front] : side.faces[side.front];
-  await dealFace(target, side.team, p);
+  await dealFace(target, side.team, p, {league: side.league, teamId: side.teamId});
   if (flip && !reduceMotion) {
     side.front = 1 - side.front;
     side.flip += 180;
@@ -307,11 +319,59 @@ async function showCard(sideKey, index, flip = true) {
   side.slot.querySelectorAll('.elh-pcard-pips button').forEach((b, i) => b.setAttribute('aria-current', String(i === side.index)));
 }
 
+/* Tonight's posted lineups (LGCHL playoffs + World Juniors) with stats, from /api/live-lineups. */
+const L = {games: [], choice: null, label: ''};
+const cardsPick = $('elhCardsGame');
+const cardsNote = $('elhCardsNote');
+const asCardPlayer = p => ({position: p.position, name: p.gamertag, jersey: p.jersey, stats: p.stats, lgUserId: p.lgUserId});
+const feedGame = id => L.games.find(g => String(g.id) === String(id)) || null;
+// Find the stats line for a Czechia-feed player by LG id, else by gamertag.
+function feedStats(p) {
+  for (const g of L.games) for (const t of [g.away, g.home]) {
+    const hit = t.players.find(x => (p.lgUserId && x.lgUserId === p.lgUserId) || x.gamertag === p.name);
+    if (hit?.stats) return hit.stats;
+  }
+  return null;
+}
+function cardsTime(t) {
+  const [h, m] = String(t || '').split(':').map(Number);
+  return Number.isFinite(h) ? `${(h % 12) || 12}:${String(m).padStart(2, '0')} ${h < 12 ? 'AM' : 'PM'}` : '';
+}
+function renderCardsPicker() {
+  if (!cardsPick) return;
+  const arena = !A.demo && game();
+  const lg = L.games.filter(g => g.league === 'LGCHL'), wj = L.games.filter(g => g.league === 'WJHC');
+  const opt = g => `<option value="${esc(g.id)}"${String(L.choice) === String(g.id) ? ' selected' : ''}>${esc(g.label || cardsTime(g.time))} · ${esc(g.away.name)} at ${esc(g.home.name)}${g.posted ? '' : ' (lineups pending)'}</option>`;
+  cardsPick.innerHTML = (arena ? `<option value=""${L.choice ? '' : ' selected'}>Follow the arena · Czechia vs ${esc(arena.opponent)}</option>` : '') +
+    (lg.length ? `<optgroup label="LGCHL conference finals">${lg.map(opt).join('')}</optgroup>` : '') +
+    (wj.length ? `<optgroup label="World Juniors">${wj.map(opt).join('')}</optgroup>` : '');
+  cardsPick.hidden = !L.games.length;
+}
+async function loadLineupFeed() {
+  try {
+    const r = await fetch('/api/live-lineups', {cache: 'no-store', headers: {accept: 'application/json'}});
+    if (!r.ok) throw new Error('lineups ' + r.status);
+    const d = await r.json();
+    if (d?.schema !== 'ecm-live-lineups-v1' || !Array.isArray(d.games)) throw new Error('lineups');
+    L.games = d.games;
+    if (!L.choice && !(A.data?.games || []).length) L.choice = d.games.find(g => g.posted)?.id ?? null;
+    renderCardsPicker();
+    renderCards();
+  } catch { /* keep the last lineups we had */ }
+}
+cardsPick?.addEventListener('change', () => { L.choice = cardsPick.value || null; C.sig = ''; renderCards(); });
+
 function renderCards() {
-  const g = !A.demo && game();
-  if (!g) { cardsBox.hidden = true; C.sig = ''; return; }
-  const sides = {czech: {team: 'Czechia', players: byPosition(g.czech).filter(p => p.name)}, away: {team: g.opponent, players: byPosition(g.away).filter(p => p.name)}};
-  const sig = g.key + JSON.stringify(sides);
+  const picked = !A.demo && L.choice && feedGame(L.choice);
+  const g = !A.demo && !picked && game();
+  if (!picked && !g) { cardsBox.hidden = !L.games.length; if (L.games.length) renderCardsPicker(); C.sig = ''; return; }
+  const withStats = list => byPosition(list).filter(p => p.name).map(p => p.stats ? p : {...p, stats: feedStats(p)});
+  const sides = picked
+    ? {czech: {team: picked.away.name, teamId: picked.away.id, league: picked.league, players: byPosition(picked.away.players.map(asCardPlayer))},
+       away: {team: picked.home.name, teamId: picked.home.id, league: picked.league, players: byPosition(picked.home.players.map(asCardPlayer))}}
+    : {czech: {team: 'Czechia', teamId: 345, league: 'WJHC', players: withStats(g.czech)}, away: {team: g.opponent, league: 'WJHC', players: withStats(g.away)}};
+  if (cardsNote) cardsNote.textContent = picked ? (picked.statsLabel ? 'Stats: ' + picked.statsLabel : '') : (L.games[0] && L.games.find(x => x.league === 'WJHC')?.statsLabel ? 'Stats: ' + L.games.find(x => x.league === 'WJHC').statsLabel : '');
+  const sig = (picked ? 'feed-' + picked.id : g.key) + JSON.stringify(sides);
   cardsBox.hidden = false;
   if (sig === C.sig) return;
   C.sig = sig;
@@ -331,7 +391,7 @@ function renderCards() {
 
 function spotlightCard() {
   const s = A.spotlight;
-  if (!s || A.demo) return;
+  if (!s || A.demo || L.choice) return;
   const side = C.sides[s.side];
   const i = side?.players.findIndex(p => p.position === s.position && p.name === s.name) ?? -1;
   if (i >= 0 && i !== side.index) showCard(s.side, i);
@@ -342,6 +402,8 @@ function rotateCards() {
   for (const [key, side] of Object.entries(C.sides)) if (side.players.length > 1) showCard(key, side.index + 1);
 }
 C.timer = setInterval(rotateCards, ROTATE_MS);
+loadLineupFeed();
+setInterval(() => { if (!document.hidden) loadLineupFeed(); }, 120e3);
 new IntersectionObserver(([e]) => { C.visible = e.isIntersecting; }).observe(cardsBox);
 
 cardsBox.addEventListener('click', e => {

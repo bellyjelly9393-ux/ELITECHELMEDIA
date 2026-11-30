@@ -15,7 +15,7 @@
 <link rel="stylesheet" href="live-hub-home-nav.css?v=20261024-leaders">
 <link rel="stylesheet" href="broadcast-tokens.css">
 <link rel="stylesheet" href="public-navigation.css?v=20261025">
-<link rel="stylesheet" href="elite-live-hub.css?v=20261128-1">
+<link rel="stylesheet" href="elite-live-hub.css?v=20261129-cards">
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
 <script defer src="public-navigation.js?v=20261127-livehub"></script>
 </head>
@@ -191,7 +191,8 @@
         </aside>
       </div>
       <div class="elh-cards" id="elhCards" hidden>
-        <header class="elh-cards-head"><p class="elh-eyebrow">Starting lineups</p><h3 class="elh-3d elh-3d-sm" data-text="Player Cards">Player Cards</h3></header>
+        <header class="elh-cards-head"><p class="elh-eyebrow">Starting lineups</p><h3 class="elh-3d elh-3d-sm" data-text="Player Cards">Player Cards</h3>
+          <label class="elh-cards-pick"><span>Game</span><select id="elhCardsGame" hidden></select></label><small class="elh-cards-note" id="elhCardsNote"></small></header>
         <div class="elh-cards-row">
           <figure class="elh-pcard-slot" data-side="czech"><div class="elh-pcard" tabindex="0"><div class="elh-pcard-in"></div></div><figcaption></figcaption><div class="elh-pcard-pips" role="group"></div></figure>
           <figure class="elh-pcard-slot" data-side="away"><div class="elh-pcard" tabindex="0"><div class="elh-pcard-in"></div></div><figcaption></figcaption><div class="elh-pcard-pips" role="group"></div></figure>
@@ -223,8 +224,8 @@
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.min.js"></script>
 <script src="czechia-pregame-feed.js?v=2"></script>
 <script src="elite-live-hub.js?v=20261128-1"></script>
-<script src="elite-live-hub-week.js?v=20261128-1"></script>
+<script src="elite-live-hub-week.js?v=20261129-lineups2"></script>
 <script src="player-card-renderer.js?v=20261128-1" defer></script>
-<script type="module" src="elite-live-hub-arena.js?v=20261128-1"></script>
+<script type="module" src="elite-live-hub-arena.js?v=20261129-cards"></script>
 </body>
 </html>
