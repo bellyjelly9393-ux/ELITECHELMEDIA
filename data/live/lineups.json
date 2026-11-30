@@ -1,7 +1,7 @@
 {
   "schema": "ecm-live-lineups-v1",
-  "date": "2026-11-29",
-  "updated_at": "2026-11-30T04:34:17Z",
+  "date": "2026-11-30",
+  "updated_at": "2026-11-30T22:48:39Z",
   "source": "LeagueGaming game sheets",
   "games": [
     {
@@ -793,282 +793,55 @@
       }
     },
     {
-      "id": 923953,
+      "id": 923965,
       "league": "WJHC",
       "label": "",
       "time": "21:00",
       "statsLabel": "LG World Juniors · through Nov 29",
       "posted": true,
       "away": {
-        "id": 404,
-        "name": "Switzerland",
-        "players": [
-          {
-            "position": "LW",
-            "gamertag": "DirtyDuragz",
-            "lgUserId": 62521,
-            "stats": {
-              "gp": 6,
-              "g": 11,
-              "a": 8,
-              "pts": 19
-            }
-          },
-          {
-            "position": "C",
-            "gamertag": "En3rgetixCave",
-            "lgUserId": 69835,
-            "stats": {
-              "gp": 6,
-              "g": 6,
-              "a": 10,
-              "pts": 16
-            }
-          },
-          {
-            "position": "RW",
-            "gamertag": "DanTarrant91",
-            "lgUserId": 62089,
-            "stats": {
-              "gp": 6,
-              "g": 8,
-              "a": 10,
-              "pts": 18
-            }
-          },
-          {
-            "position": "LD",
-            "gamertag": "A_Bomb2713",
-            "lgUserId": 79580,
-            "stats": {
-              "gp": 6,
-              "g": 1,
-              "a": 2,
-              "pts": 3
-            }
-          },
-          {
-            "position": "RD",
-            "gamertag": "DaFannMann",
-            "lgUserId": 73963,
-            "stats": {
-              "gp": 6,
-              "g": 1,
-              "a": 8,
-              "pts": 9
-            }
-          },
-          {
-            "position": "G",
-            "gamertag": "Bumpregion",
-            "lgUserId": 81308,
-            "stats": {
-              "gp": 6,
-              "sv": 72,
-              "svp": "0.818",
-              "gaa": "2.41",
-              "ga": 16
-            }
-          }
-        ]
-      },
-      "home": {
         "id": 1079,
         "name": "Slovakia",
         "players": [
           {
             "position": "LW",
-            "gamertag": "The_Duck__",
-            "lgUserId": 71046,
+            "gamertag": "K U R B i O",
+            "lgUserId": 7447,
             "stats": {
-              "gp": 6,
-              "g": 6,
-              "a": 4,
-              "pts": 10
-            }
-          },
-          {
-            "position": "C",
-            "gamertag": "LIL_Dawso",
-            "lgUserId": 76626,
-            "stats": {
-              "gp": 6,
-              "g": 9,
-              "a": 9,
-              "pts": 18
-            }
-          },
-          {
-            "position": "RW",
-            "gamertag": "lxbiz",
-            "lgUserId": 76368,
-            "stats": {
-              "gp": 6,
-              "g": 4,
-              "a": 14,
-              "pts": 18
-            }
-          },
-          {
-            "position": "LD",
-            "gamertag": "imona_plain",
-            "lgUserId": 17569,
-            "stats": {
-              "gp": 6,
-              "g": 0,
-              "a": 2,
-              "pts": 2
-            }
-          },
-          {
-            "position": "RD",
-            "gamertag": "D1ggy420",
-            "lgUserId": 28996,
-            "stats": {
-              "gp": 6,
+              "gp": 3,
               "g": 0,
               "a": 1,
               "pts": 1
             }
           },
           {
-            "position": "G",
-            "gamertag": "Butcher73_Qc",
-            "lgUserId": 40257,
+            "position": "C",
+            "gamertag": "majorbigmeat",
+            "lgUserId": 81031,
             "stats": {
               "gp": 3,
-              "sv": 45,
-              "svp": "0.833",
-              "gaa": "2.67",
-              "ga": 9
-            }
-          }
-        ]
-      }
-    },
-    {
-      "id": 923954,
-      "league": "WJHC",
-      "label": "",
-      "time": "21:00",
-      "statsLabel": "LG World Juniors · through Nov 29",
-      "posted": true,
-      "away": {
-        "id": 342,
-        "name": "USA",
-        "players": [
-          {
-            "position": "LW",
-            "gamertag": "YaDayz-_-",
-            "lgUserId": 40771,
-            "stats": {
-              "gp": 6,
-              "g": 8,
-              "a": 9,
-              "pts": 17
-            }
-          },
-          {
-            "position": "C",
-            "gamertag": "Blake1288",
-            "lgUserId": 57392,
-            "stats": {
-              "gp": 6,
-              "g": 3,
-              "a": 7,
-              "pts": 10
+              "g": 7,
+              "a": 2,
+              "pts": 9
             }
           },
           {
             "position": "RW",
-            "gamertag": "Bolts4Six",
-            "lgUserId": 48349,
+            "gamertag": "Super__Goalie_",
+            "lgUserId": 66829,
             "stats": {
-              "gp": 6,
-              "g": 7,
-              "a": 9,
-              "pts": 16
-            }
-          },
-          {
-            "position": "LD",
-            "gamertag": "Bignbeefy_jay",
-            "lgUserId": 76477,
-            "stats": {
-              "gp": 6,
+              "gp": 3,
               "g": 1,
-              "a": 4,
-              "pts": 5
-            }
-          },
-          {
-            "position": "RD",
-            "gamertag": "Kenabik",
-            "lgUserId": 80426,
-            "stats": {
-              "gp": 6,
-              "g": 0,
-              "a": 6,
-              "pts": 6
-            }
-          },
-          {
-            "position": "G",
-            "gamertag": "blackbelt5693",
-            "lgUserId": 33400,
-            "stats": {
-              "gp": 6,
-              "sv": 120,
-              "svp": "0.789",
-              "gaa": "4.69",
-              "ga": 32
-            }
-          }
-        ]
-      },
-      "home": {
-        "id": 343,
-        "name": "Sweden",
-        "players": [
-          {
-            "position": "LW",
-            "gamertag": "ROMAN95",
-            "lgUserId": 28479,
-            "stats": {
-              "gp": 6,
-              "g": 5,
-              "a": 7,
-              "pts": 12
-            }
-          },
-          {
-            "position": "C",
-            "gamertag": "Scrueyouhippy",
-            "lgUserId": 17277,
-            "stats": {
-              "gp": 6,
-              "g": 6,
-              "a": 7,
-              "pts": 13
-            }
-          },
-          {
-            "position": "RW",
-            "gamertag": "SoulinHockey",
-            "lgUserId": 58615,
-            "stats": {
-              "gp": 6,
-              "g": 7,
-              "a": 7,
-              "pts": 14
+              "a": 1,
+              "pts": 2
             }
           },
           {
             "position": "LD",
-            "gamertag": "GR1ZZI03I",
-            "lgUserId": 12849,
+            "gamertag": "tthehorse",
+            "lgUserId": 79200,
             "stats": {
-              "gp": 6,
+              "gp": 3,
               "g": 0,
               "a": 8,
               "pts": 8
@@ -1076,32 +849,105 @@
           },
           {
             "position": "RD",
-            "gamertag": "Psych_Funk19",
-            "lgUserId": 31711,
+            "gamertag": "thelorddamned",
+            "lgUserId": 71730,
             "stats": {
-              "gp": 6,
+              "gp": 3,
               "g": 0,
-              "a": 5,
-              "pts": 5
+              "a": 1,
+              "pts": 1
             }
           },
           {
             "position": "G",
-            "gamertag": "nothargi4200",
-            "lgUserId": 79505,
+            "gamertag": "Eclipse I90I",
+            "lgUserId": 67180,
             "stats": {
               "gp": 6,
-              "sv": 68,
-              "svp": "0.829",
-              "gaa": "2.05",
-              "ga": 14
+              "sv": 72,
+              "svp": "0.766",
+              "gaa": "3.44",
+              "ga": 22
+            }
+          }
+        ]
+      },
+      "home": {
+        "id": 341,
+        "name": "Canada",
+        "players": [
+          {
+            "position": "LW",
+            "gamertag": "PR7_Runtzxx",
+            "lgUserId": 48379,
+            "stats": {
+              "gp": 3,
+              "g": 4,
+              "a": 4,
+              "pts": 8
+            }
+          },
+          {
+            "position": "C",
+            "gamertag": "Juul-Mint_",
+            "lgUserId": 75904,
+            "stats": {
+              "gp": 3,
+              "g": 1,
+              "a": 7,
+              "pts": 8
+            }
+          },
+          {
+            "position": "RW",
+            "gamertag": "Big Boutchyy",
+            "lgUserId": 61240,
+            "stats": {
+              "gp": 3,
+              "g": 6,
+              "a": 3,
+              "pts": 9
+            }
+          },
+          {
+            "position": "LD",
+            "gamertag": "LeagueFreak1807",
+            "lgUserId": 79344,
+            "stats": {
+              "gp": 3,
+              "g": 0,
+              "a": 0,
+              "pts": 0
+            }
+          },
+          {
+            "position": "RD",
+            "gamertag": "dowin",
+            "lgUserId": 81000,
+            "stats": {
+              "gp": 3,
+              "g": 0,
+              "a": 3,
+              "pts": 3
+            }
+          },
+          {
+            "position": "G",
+            "gamertag": "mgb2092",
+            "lgUserId": 55638,
+            "stats": {
+              "gp": 3,
+              "sv": 53,
+              "svp": "0.671",
+              "gaa": "8.57",
+              "ga": 26
             }
           }
         ]
       }
     },
     {
-      "id": 923955,
+      "id": 923966,
       "league": "WJHC",
       "label": "",
       "time": "21:00",
@@ -1113,57 +959,57 @@
         "players": [
           {
             "position": "LW",
-            "gamertag": "xGonyou",
-            "lgUserId": 26592,
+            "gamertag": "lllG1lll",
+            "lgUserId": 35065,
             "stats": {
-              "gp": 6,
-              "g": 10,
-              "a": 10,
-              "pts": 20
+              "gp": 3,
+              "g": 2,
+              "a": 5,
+              "pts": 7
             }
           },
           {
             "position": "C",
-            "gamertag": "Trey I67I",
-            "lgUserId": 46265,
+            "gamertag": "cabcavlax1",
+            "lgUserId": 34841,
             "stats": {
-              "gp": 6,
-              "g": 9,
-              "a": 8,
-              "pts": 17
+              "gp": 3,
+              "g": 1,
+              "a": 6,
+              "pts": 7
             }
           },
           {
             "position": "RW",
-            "gamertag": "xMecciah",
-            "lgUserId": 28706,
+            "gamertag": "xMerZzy",
+            "lgUserId": 79773,
             "stats": {
-              "gp": 6,
-              "g": 10,
-              "a": 12,
-              "pts": 22
+              "gp": 3,
+              "g": 5,
+              "a": 3,
+              "pts": 8
             }
           },
           {
             "position": "LD",
-            "gamertag": "Evildoink666",
-            "lgUserId": 27251,
+            "gamertag": "aCanadianGamer",
+            "lgUserId": 43704,
             "stats": {
-              "gp": 6,
+              "gp": 4,
               "g": 0,
-              "a": 3,
-              "pts": 3
+              "a": 5,
+              "pts": 5
             }
           },
           {
             "position": "RD",
-            "gamertag": "STL TopShelf",
-            "lgUserId": 16056,
+            "gamertag": "Habsyyy11",
+            "lgUserId": 70527,
             "stats": {
-              "gp": 6,
-              "g": 0,
-              "a": 6,
-              "pts": 6
+              "gp": 3,
+              "g": 1,
+              "a": 0,
+              "pts": 1
             }
           },
           {
@@ -1181,745 +1027,48 @@
         ]
       },
       "home": {
-        "id": 532,
-        "name": "Germany",
+        "id": 343,
+        "name": "Sweden",
         "players": [
           {
             "position": "LW",
-            "gamertag": "Ms Jaleel",
-            "lgUserId": 79506,
-            "stats": {
-              "gp": 6,
-              "g": 12,
-              "a": 7,
-              "pts": 19
-            }
-          },
-          {
-            "position": "C",
-            "gamertag": "NHL JL 13",
-            "lgUserId": 4837,
-            "stats": {
-              "gp": 6,
-              "g": 8,
-              "a": 9,
-              "pts": 17
-            }
-          },
-          {
-            "position": "RW",
-            "gamertag": "PrOdIgYx8",
-            "lgUserId": 5737,
-            "stats": {
-              "gp": 6,
-              "g": 3,
-              "a": 17,
-              "pts": 20
-            }
-          },
-          {
-            "position": "LD",
-            "gamertag": "KeeeFe",
-            "lgUserId": 49022,
-            "stats": {
-              "gp": 6,
-              "g": 0,
-              "a": 4,
-              "pts": 4
-            }
-          },
-          {
-            "position": "RD",
-            "gamertag": "KingMilot19",
-            "lgUserId": 78979,
-            "stats": {
-              "gp": 6,
-              "g": 0,
-              "a": 6,
-              "pts": 6
-            }
-          },
-          {
-            "position": "G",
-            "gamertag": "mrslicerx",
-            "lgUserId": 79342,
-            "stats": {
-              "gp": 9,
-              "sv": 86,
-              "svp": "0.775",
-              "gaa": "2.58",
-              "ga": 25
-            }
-          }
-        ]
-      }
-    },
-    {
-      "id": 923956,
-      "league": "WJHC",
-      "label": "",
-      "time": "21:00",
-      "statsLabel": "LG World Juniors · through Nov 29",
-      "posted": true,
-      "away": {
-        "id": 345,
-        "name": "Czechia",
-        "players": [
-          {
-            "position": "LW",
-            "gamertag": "MrNoOvO",
-            "lgUserId": 61564,
-            "stats": {
-              "gp": 6,
-              "g": 13,
-              "a": 12,
-              "pts": 25
-            }
-          },
-          {
-            "position": "C",
-            "gamertag": "Kxprizovvv",
-            "lgUserId": 77256,
-            "stats": {
-              "gp": 6,
-              "g": 8,
-              "a": 14,
-              "pts": 22
-            }
-          },
-          {
-            "position": "RW",
-            "gamertag": "Gullyrr",
-            "lgUserId": 79521,
-            "stats": {
-              "gp": 6,
-              "g": 10,
-              "a": 13,
-              "pts": 23
-            }
-          },
-          {
-            "position": "LD",
-            "gamertag": "VYX1627",
-            "lgUserId": 70598,
-            "stats": {
-              "gp": 6,
-              "g": 0,
-              "a": 3,
-              "pts": 3
-            }
-          },
-          {
-            "position": "RD",
-            "gamertag": "Koldex Bands",
-            "lgUserId": 79440,
-            "stats": {
-              "gp": 6,
-              "g": 1,
-              "a": 9,
-              "pts": 10
-            }
-          },
-          {
-            "position": "G",
-            "gamertag": "Borat_Sagdiyev94",
-            "lgUserId": 78792,
-            "stats": {
-              "gp": 6,
-              "sv": 70,
-              "svp": "0.795",
-              "gaa": "2.94",
-              "ga": 18
-            }
-          }
-        ]
-      },
-      "home": {
-        "id": 341,
-        "name": "Canada",
-        "players": [
-          {
-            "position": "LW",
-            "gamertag": "BigSchmant",
-            "lgUserId": 76473,
+            "gamertag": "Vizionary7",
+            "lgUserId": 49260,
             "stats": {
               "gp": 3,
-              "g": 4,
-              "a": 2,
-              "pts": 6
-            }
-          },
-          {
-            "position": "C",
-            "gamertag": "Obama Lamb",
-            "lgUserId": 16535,
-            "stats": {
-              "gp": 6,
-              "g": 2,
-              "a": 6,
-              "pts": 8
-            }
-          },
-          {
-            "position": "RW",
-            "gamertag": "xRisty 29",
-            "lgUserId": 68223,
-            "stats": {
-              "gp": 6,
-              "g": 4,
-              "a": 8,
-              "pts": 12
-            }
-          },
-          {
-            "position": "LD",
-            "gamertag": "micleross",
-            "lgUserId": 77621,
-            "stats": {
-              "gp": 6,
-              "g": 0,
-              "a": 3,
-              "pts": 3
-            }
-          },
-          {
-            "position": "RD",
-            "gamertag": "pulse4k",
-            "lgUserId": 80377,
-            "stats": {
-              "gp": 3,
-              "g": 1,
-              "a": 2,
-              "pts": 3
-            }
-          },
-          {
-            "position": "G",
-            "gamertag": "RAMER5440",
-            "lgUserId": 76522,
-            "stats": {
-              "gp": 9,
-              "sv": 126,
-              "svp": "0.778",
-              "gaa": "3.77",
-              "ga": 36
-            }
-          }
-        ]
-      }
-    },
-    {
-      "id": 923957,
-      "league": "WJHC",
-      "label": "",
-      "time": "21:35",
-      "statsLabel": "LG World Juniors · through Nov 29",
-      "posted": true,
-      "away": {
-        "id": 342,
-        "name": "USA",
-        "players": [
-          {
-            "position": "LW",
-            "gamertag": "YaDayz-_-",
-            "lgUserId": 40771,
-            "stats": {
-              "gp": 6,
-              "g": 8,
-              "a": 9,
-              "pts": 17
-            }
-          },
-          {
-            "position": "C",
-            "gamertag": "Blake1288",
-            "lgUserId": 57392,
-            "stats": {
-              "gp": 6,
-              "g": 3,
-              "a": 7,
-              "pts": 10
-            }
-          },
-          {
-            "position": "RW",
-            "gamertag": "Bolts4Six",
-            "lgUserId": 48349,
-            "stats": {
-              "gp": 6,
-              "g": 7,
-              "a": 9,
-              "pts": 16
-            }
-          },
-          {
-            "position": "LD",
-            "gamertag": "Bignbeefy_jay",
-            "lgUserId": 76477,
-            "stats": {
-              "gp": 6,
-              "g": 1,
-              "a": 4,
-              "pts": 5
-            }
-          },
-          {
-            "position": "RD",
-            "gamertag": "Kenabik",
-            "lgUserId": 80426,
-            "stats": {
-              "gp": 6,
-              "g": 0,
-              "a": 6,
-              "pts": 6
-            }
-          },
-          {
-            "position": "G",
-            "gamertag": "blackbelt5693",
-            "lgUserId": 33400,
-            "stats": {
-              "gp": 6,
-              "sv": 120,
-              "svp": "0.789",
-              "gaa": "4.69",
-              "ga": 32
-            }
-          }
-        ]
-      },
-      "home": {
-        "id": 344,
-        "name": "Finland",
-        "players": [
-          {
-            "position": "LW",
-            "gamertag": "xGonyou",
-            "lgUserId": 26592,
-            "stats": {
-              "gp": 6,
-              "g": 10,
-              "a": 10,
-              "pts": 20
-            }
-          },
-          {
-            "position": "C",
-            "gamertag": "Trey I67I",
-            "lgUserId": 46265,
-            "stats": {
-              "gp": 6,
-              "g": 9,
-              "a": 8,
-              "pts": 17
-            }
-          },
-          {
-            "position": "RW",
-            "gamertag": "xMecciah",
-            "lgUserId": 28706,
-            "stats": {
-              "gp": 6,
-              "g": 10,
-              "a": 12,
-              "pts": 22
-            }
-          },
-          {
-            "position": "LD",
-            "gamertag": "Evildoink666",
-            "lgUserId": 27251,
-            "stats": {
-              "gp": 6,
-              "g": 0,
-              "a": 3,
-              "pts": 3
-            }
-          },
-          {
-            "position": "RD",
-            "gamertag": "STL TopShelf",
-            "lgUserId": 16056,
-            "stats": {
-              "gp": 6,
-              "g": 0,
-              "a": 6,
-              "pts": 6
-            }
-          },
-          {
-            "position": "G",
-            "gamertag": "Lett m3 c00k",
-            "lgUserId": 32449,
-            "stats": {
-              "gp": 9,
-              "sv": 132,
-              "svp": "0.880",
-              "gaa": "1.95",
-              "ga": 18
-            }
-          }
-        ]
-      }
-    },
-    {
-      "id": 923958,
-      "league": "WJHC",
-      "label": "",
-      "time": "21:35",
-      "statsLabel": "LG World Juniors · through Nov 29",
-      "posted": true,
-      "away": {
-        "id": 341,
-        "name": "Canada",
-        "players": [
-          {
-            "position": "LW",
-            "gamertag": "BigSchmant",
-            "lgUserId": 76473,
-            "stats": {
-              "gp": 3,
-              "g": 4,
-              "a": 2,
-              "pts": 6
-            }
-          },
-          {
-            "position": "C",
-            "gamertag": "Obama Lamb",
-            "lgUserId": 16535,
-            "stats": {
-              "gp": 6,
-              "g": 2,
-              "a": 6,
-              "pts": 8
-            }
-          },
-          {
-            "position": "RW",
-            "gamertag": "xRisty 29",
-            "lgUserId": 68223,
-            "stats": {
-              "gp": 6,
-              "g": 4,
-              "a": 8,
-              "pts": 12
-            }
-          },
-          {
-            "position": "LD",
-            "gamertag": "micleross",
-            "lgUserId": 77621,
-            "stats": {
-              "gp": 6,
-              "g": 0,
-              "a": 3,
-              "pts": 3
-            }
-          },
-          {
-            "position": "RD",
-            "gamertag": "pulse4k",
-            "lgUserId": 80377,
-            "stats": {
-              "gp": 3,
-              "g": 1,
-              "a": 2,
-              "pts": 3
-            }
-          },
-          {
-            "position": "G",
-            "gamertag": "RAMER5440",
-            "lgUserId": 76522,
-            "stats": {
-              "gp": 9,
-              "sv": 126,
-              "svp": "0.778",
-              "gaa": "3.77",
-              "ga": 36
-            }
-          }
-        ]
-      },
-      "home": {
-        "id": 404,
-        "name": "Switzerland",
-        "players": [
-          {
-            "position": "LW",
-            "gamertag": "DirtyDuragz",
-            "lgUserId": 62521,
-            "stats": {
-              "gp": 6,
-              "g": 11,
-              "a": 8,
-              "pts": 19
-            }
-          },
-          {
-            "position": "C",
-            "gamertag": "En3rgetixCave",
-            "lgUserId": 69835,
-            "stats": {
-              "gp": 6,
-              "g": 6,
-              "a": 10,
-              "pts": 16
-            }
-          },
-          {
-            "position": "RW",
-            "gamertag": "DanTarrant91",
-            "lgUserId": 62089,
-            "stats": {
-              "gp": 6,
-              "g": 8,
-              "a": 10,
-              "pts": 18
-            }
-          },
-          {
-            "position": "LD",
-            "gamertag": "A_Bomb2713",
-            "lgUserId": 79580,
-            "stats": {
-              "gp": 6,
-              "g": 1,
-              "a": 2,
-              "pts": 3
-            }
-          },
-          {
-            "position": "RD",
-            "gamertag": "DaFannMann",
-            "lgUserId": 73963,
-            "stats": {
-              "gp": 6,
               "g": 1,
               "a": 8,
               "pts": 9
             }
           },
           {
-            "position": "G",
-            "gamertag": "Bumpregion",
-            "lgUserId": 81308,
-            "stats": {
-              "gp": 6,
-              "sv": 72,
-              "svp": "0.818",
-              "gaa": "2.41",
-              "ga": 16
-            }
-          }
-        ]
-      }
-    },
-    {
-      "id": 923959,
-      "league": "WJHC",
-      "label": "",
-      "time": "21:35",
-      "statsLabel": "LG World Juniors · through Nov 29",
-      "posted": true,
-      "away": {
-        "id": 343,
-        "name": "Sweden",
-        "players": [
-          {
-            "position": "LW",
-            "gamertag": "ROMAN95",
-            "lgUserId": 28479,
-            "stats": {
-              "gp": 6,
-              "g": 5,
-              "a": 7,
-              "pts": 12
-            }
-          },
-          {
             "position": "C",
-            "gamertag": "Scrueyouhippy",
-            "lgUserId": 17277,
+            "gamertag": "Fakky359",
+            "lgUserId": 73069,
             "stats": {
-              "gp": 6,
-              "g": 6,
-              "a": 7,
-              "pts": 13
-            }
-          },
-          {
-            "position": "RW",
-            "gamertag": "SoulinHockey",
-            "lgUserId": 58615,
-            "stats": {
-              "gp": 6,
-              "g": 7,
-              "a": 7,
-              "pts": 14
-            }
-          },
-          {
-            "position": "LD",
-            "gamertag": "GR1ZZI03I",
-            "lgUserId": 12849,
-            "stats": {
-              "gp": 6,
-              "g": 0,
-              "a": 8,
-              "pts": 8
-            }
-          },
-          {
-            "position": "RD",
-            "gamertag": "Psych_Funk19",
-            "lgUserId": 31711,
-            "stats": {
-              "gp": 6,
-              "g": 0,
-              "a": 5,
-              "pts": 5
-            }
-          },
-          {
-            "position": "G",
-            "gamertag": "nothargi4200",
-            "lgUserId": 79505,
-            "stats": {
-              "gp": 6,
-              "sv": 68,
-              "svp": "0.829",
-              "gaa": "2.05",
-              "ga": 14
-            }
-          }
-        ]
-      },
-      "home": {
-        "id": 532,
-        "name": "Germany",
-        "players": [
-          {
-            "position": "LW",
-            "gamertag": "Ms Jaleel",
-            "lgUserId": 79506,
-            "stats": {
-              "gp": 6,
-              "g": 12,
-              "a": 7,
-              "pts": 19
-            }
-          },
-          {
-            "position": "C",
-            "gamertag": "NHL JL 13",
-            "lgUserId": 4837,
-            "stats": {
-              "gp": 6,
-              "g": 8,
-              "a": 9,
-              "pts": 17
-            }
-          },
-          {
-            "position": "RW",
-            "gamertag": "PrOdIgYx8",
-            "lgUserId": 5737,
-            "stats": {
-              "gp": 6,
-              "g": 3,
-              "a": 17,
-              "pts": 20
-            }
-          },
-          {
-            "position": "LD",
-            "gamertag": "KeeeFe",
-            "lgUserId": 49022,
-            "stats": {
-              "gp": 6,
-              "g": 0,
-              "a": 4,
+              "gp": 3,
+              "g": 1,
+              "a": 3,
               "pts": 4
             }
           },
           {
-            "position": "RD",
-            "gamertag": "KingMilot19",
-            "lgUserId": 78979,
-            "stats": {
-              "gp": 6,
-              "g": 0,
-              "a": 6,
-              "pts": 6
-            }
-          },
-          {
-            "position": "G",
-            "gamertag": "mrslicerx",
-            "lgUserId": 79342,
-            "stats": {
-              "gp": 9,
-              "sv": 86,
-              "svp": "0.775",
-              "gaa": "2.58",
-              "ga": 25
-            }
-          }
-        ]
-      }
-    },
-    {
-      "id": 923960,
-      "league": "WJHC",
-      "label": "",
-      "time": "21:35",
-      "statsLabel": "LG World Juniors · through Nov 29",
-      "posted": true,
-      "away": {
-        "id": 1079,
-        "name": "Slovakia",
-        "players": [
-          {
-            "position": "LW",
-            "gamertag": "The_Duck__",
-            "lgUserId": 71046,
-            "stats": {
-              "gp": 6,
-              "g": 6,
-              "a": 4,
-              "pts": 10
-            }
-          },
-          {
-            "position": "C",
-            "gamertag": "LIL_Dawso",
-            "lgUserId": 76626,
-            "stats": {
-              "gp": 6,
-              "g": 9,
-              "a": 9,
-              "pts": 18
-            }
-          },
-          {
             "position": "RW",
-            "gamertag": "lxbiz",
-            "lgUserId": 76368,
+            "gamertag": "MeNoThatGood",
+            "lgUserId": 63978,
             "stats": {
-              "gp": 6,
-              "g": 4,
-              "a": 14,
-              "pts": 18
+              "gp": 3,
+              "g": 7,
+              "a": 2,
+              "pts": 9
             }
           },
           {
             "position": "LD",
-            "gamertag": "imona_plain",
-            "lgUserId": 17569,
+            "gamertag": "superchimp99",
+            "lgUserId": 61181,
             "stats": {
-              "gp": 6,
+              "gp": 3,
               "g": 0,
               "a": 2,
               "pts": 2
@@ -1927,25 +1076,106 @@
           },
           {
             "position": "RD",
-            "gamertag": "D1ggy420",
-            "lgUserId": 28996,
+            "gamertag": "reddaddy69",
+            "lgUserId": 79072,
             "stats": {
-              "gp": 6,
+              "gp": 3,
               "g": 0,
-              "a": 1,
-              "pts": 1
+              "a": 4,
+              "pts": 4
             }
           },
           {
             "position": "G",
-            "gamertag": "Butcher73_Qc",
-            "lgUserId": 40257,
+            "gamertag": "jasonx1755",
+            "lgUserId": 29364,
             "stats": {
               "gp": 3,
-              "sv": 45,
-              "svp": "0.833",
-              "gaa": "2.67",
-              "ga": 9
+              "sv": 40,
+              "svp": "0.784",
+              "gaa": "3.56",
+              "ga": 11
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": 923967,
+      "league": "WJHC",
+      "label": "",
+      "time": "21:00",
+      "statsLabel": "LG World Juniors · through Nov 29",
+      "posted": true,
+      "away": {
+        "id": 532,
+        "name": "Germany",
+        "players": [
+          {
+            "position": "LW",
+            "gamertag": "sTKampe",
+            "lgUserId": 51828,
+            "stats": {
+              "gp": 3,
+              "g": 7,
+              "a": 2,
+              "pts": 9
+            }
+          },
+          {
+            "position": "C",
+            "gamertag": "Puregenesis88",
+            "lgUserId": 14612,
+            "stats": {
+              "gp": 3,
+              "g": 2,
+              "a": 6,
+              "pts": 8
+            }
+          },
+          {
+            "position": "RW",
+            "gamertag": "Young 2 Sip",
+            "lgUserId": 19190,
+            "stats": {
+              "gp": 3,
+              "g": 0,
+              "a": 6,
+              "pts": 6
+            }
+          },
+          {
+            "position": "LD",
+            "gamertag": "SuppleCarr0t",
+            "lgUserId": 6625,
+            "stats": {
+              "gp": 3,
+              "g": 0,
+              "a": 4,
+              "pts": 4
+            }
+          },
+          {
+            "position": "RD",
+            "gamertag": "LilRiptGitch69",
+            "lgUserId": 76747,
+            "stats": {
+              "gp": 3,
+              "g": 1,
+              "a": 2,
+              "pts": 3
+            }
+          },
+          {
+            "position": "G",
+            "gamertag": "Moossiahh",
+            "lgUserId": 78814,
+            "stats": {
+              "gp": 3,
+              "sv": 38,
+              "svp": "0.704",
+              "gaa": "5.34",
+              "ga": 16
             }
           }
         ]
@@ -1956,57 +1186,57 @@
         "players": [
           {
             "position": "LW",
-            "gamertag": "MrNoOvO",
-            "lgUserId": 61564,
+            "gamertag": "offtheyrk",
+            "lgUserId": 58225,
             "stats": {
-              "gp": 6,
-              "g": 13,
-              "a": 12,
-              "pts": 25
+              "gp": 3,
+              "g": 6,
+              "a": 7,
+              "pts": 13
             }
           },
           {
             "position": "C",
-            "gamertag": "Kxprizovvv",
-            "lgUserId": 77256,
+            "gamertag": "SmokoLi",
+            "lgUserId": 74341,
             "stats": {
-              "gp": 6,
-              "g": 8,
-              "a": 14,
-              "pts": 22
+              "gp": 3,
+              "g": 6,
+              "a": 5,
+              "pts": 11
             }
           },
           {
             "position": "RW",
-            "gamertag": "Gullyrr",
-            "lgUserId": 79521,
+            "gamertag": "geocustom",
+            "lgUserId": 77868,
             "stats": {
-              "gp": 6,
-              "g": 10,
-              "a": 13,
-              "pts": 23
+              "gp": 3,
+              "g": 0,
+              "a": 8,
+              "pts": 8
             }
           },
           {
             "position": "LD",
-            "gamertag": "VYX1627",
-            "lgUserId": 70598,
+            "gamertag": "WhyKayWins",
+            "lgUserId": 77094,
             "stats": {
-              "gp": 6,
+              "gp": 3,
               "g": 0,
-              "a": 3,
-              "pts": 3
+              "a": 4,
+              "pts": 4
             }
           },
           {
             "position": "RD",
-            "gamertag": "Koldex Bands",
-            "lgUserId": 79440,
+            "gamertag": "D Acuff Jr",
+            "lgUserId": 23501,
             "stats": {
-              "gp": 6,
-              "g": 1,
-              "a": 9,
-              "pts": 10
+              "gp": 1,
+              "g": 0,
+              "a": 0,
+              "pts": 0
             }
           },
           {
@@ -2025,10 +1255,454 @@
       }
     },
     {
-      "id": 923961,
+      "id": 923968,
       "league": "WJHC",
       "label": "",
-      "time": "22:10",
+      "time": "21:00",
+      "statsLabel": "LG World Juniors · through Nov 29",
+      "posted": true,
+      "away": {
+        "id": 404,
+        "name": "Switzerland",
+        "players": [
+          {
+            "position": "LW",
+            "gamertag": "xPotato18-",
+            "lgUserId": 46454,
+            "stats": {
+              "gp": 3,
+              "g": 2,
+              "a": 3,
+              "pts": 5
+            }
+          },
+          {
+            "position": "C",
+            "gamertag": "Jaylude-51",
+            "lgUserId": 34752,
+            "stats": {
+              "gp": 3,
+              "g": 1,
+              "a": 3,
+              "pts": 4
+            }
+          },
+          {
+            "position": "RW",
+            "gamertag": "Iam3xotic",
+            "lgUserId": 61725,
+            "stats": {
+              "gp": 3,
+              "g": 3,
+              "a": 1,
+              "pts": 4
+            }
+          },
+          {
+            "position": "LD",
+            "gamertag": "ThorLeSoir",
+            "lgUserId": 78850,
+            "stats": {
+              "gp": 3,
+              "g": 0,
+              "a": 6,
+              "pts": 6
+            }
+          },
+          {
+            "position": "RD",
+            "gamertag": "smtxty",
+            "lgUserId": 52206
+          },
+          {
+            "position": "G",
+            "gamertag": "Bumpregion",
+            "lgUserId": 81308,
+            "stats": {
+              "gp": 6,
+              "sv": 72,
+              "svp": "0.818",
+              "gaa": "2.41",
+              "ga": 16
+            }
+          }
+        ]
+      },
+      "home": {
+        "id": 342,
+        "name": "USA",
+        "players": [
+          {
+            "position": "LW",
+            "gamertag": "BaronVonBass",
+            "lgUserId": 39598,
+            "stats": {
+              "gp": 3,
+              "g": 1,
+              "a": 4,
+              "pts": 5
+            }
+          },
+          {
+            "position": "C",
+            "gamertag": "BestFlicks",
+            "lgUserId": 70440,
+            "stats": {
+              "gp": 3,
+              "g": 2,
+              "a": 2,
+              "pts": 4
+            }
+          },
+          {
+            "position": "RW",
+            "gamertag": "EazyBreezy_91",
+            "lgUserId": 46861
+          },
+          {
+            "position": "LD",
+            "gamertag": "xFrankxLegiTx",
+            "lgUserId": 44733,
+            "stats": {
+              "gp": 3,
+              "g": 1,
+              "a": 1,
+              "pts": 2
+            }
+          },
+          {
+            "position": "RD",
+            "gamertag": "itsjust2RUG",
+            "lgUserId": 44374,
+            "stats": {
+              "gp": 3,
+              "g": 1,
+              "a": 1,
+              "pts": 2
+            }
+          },
+          {
+            "position": "G",
+            "gamertag": "PapaDimez",
+            "lgUserId": 59812,
+            "stats": {
+              "gp": 6,
+              "sv": 81,
+              "svp": "0.704",
+              "gaa": "5.67",
+              "ga": 34
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": 923969,
+      "league": "WJHC",
+      "label": "",
+      "time": "21:35",
+      "statsLabel": "LG World Juniors · through Nov 29",
+      "posted": true,
+      "away": {
+        "id": 341,
+        "name": "Canada",
+        "players": [
+          {
+            "position": "LW",
+            "gamertag": "PR7_Runtzxx",
+            "lgUserId": 48379,
+            "stats": {
+              "gp": 3,
+              "g": 4,
+              "a": 4,
+              "pts": 8
+            }
+          },
+          {
+            "position": "C",
+            "gamertag": "Juul-Mint_",
+            "lgUserId": 75904,
+            "stats": {
+              "gp": 3,
+              "g": 1,
+              "a": 7,
+              "pts": 8
+            }
+          },
+          {
+            "position": "RW",
+            "gamertag": "Big Boutchyy",
+            "lgUserId": 61240,
+            "stats": {
+              "gp": 3,
+              "g": 6,
+              "a": 3,
+              "pts": 9
+            }
+          },
+          {
+            "position": "LD",
+            "gamertag": "LeagueFreak1807",
+            "lgUserId": 79344,
+            "stats": {
+              "gp": 3,
+              "g": 0,
+              "a": 0,
+              "pts": 0
+            }
+          },
+          {
+            "position": "RD",
+            "gamertag": "dowin",
+            "lgUserId": 81000,
+            "stats": {
+              "gp": 3,
+              "g": 0,
+              "a": 3,
+              "pts": 3
+            }
+          },
+          {
+            "position": "G",
+            "gamertag": "mgb2092",
+            "lgUserId": 55638,
+            "stats": {
+              "gp": 3,
+              "sv": 53,
+              "svp": "0.671",
+              "gaa": "8.57",
+              "ga": 26
+            }
+          }
+        ]
+      },
+      "home": {
+        "id": 344,
+        "name": "Finland",
+        "players": [
+          {
+            "position": "LW",
+            "gamertag": "lllG1lll",
+            "lgUserId": 35065,
+            "stats": {
+              "gp": 3,
+              "g": 2,
+              "a": 5,
+              "pts": 7
+            }
+          },
+          {
+            "position": "C",
+            "gamertag": "cabcavlax1",
+            "lgUserId": 34841,
+            "stats": {
+              "gp": 3,
+              "g": 1,
+              "a": 6,
+              "pts": 7
+            }
+          },
+          {
+            "position": "RW",
+            "gamertag": "xMerZzy",
+            "lgUserId": 79773,
+            "stats": {
+              "gp": 3,
+              "g": 5,
+              "a": 3,
+              "pts": 8
+            }
+          },
+          {
+            "position": "LD",
+            "gamertag": "aCanadianGamer",
+            "lgUserId": 43704,
+            "stats": {
+              "gp": 4,
+              "g": 0,
+              "a": 5,
+              "pts": 5
+            }
+          },
+          {
+            "position": "RD",
+            "gamertag": "Habsyyy11",
+            "lgUserId": 70527,
+            "stats": {
+              "gp": 3,
+              "g": 1,
+              "a": 0,
+              "pts": 1
+            }
+          },
+          {
+            "position": "G",
+            "gamertag": "Lett m3 c00k",
+            "lgUserId": 32449,
+            "stats": {
+              "gp": 9,
+              "sv": 132,
+              "svp": "0.880",
+              "gaa": "1.95",
+              "ga": 18
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": 923970,
+      "league": "WJHC",
+      "label": "",
+      "time": "21:35",
+      "statsLabel": "LG World Juniors · through Nov 29",
+      "posted": true,
+      "away": {
+        "id": 342,
+        "name": "USA",
+        "players": [
+          {
+            "position": "LW",
+            "gamertag": "BaronVonBass",
+            "lgUserId": 39598,
+            "stats": {
+              "gp": 3,
+              "g": 1,
+              "a": 4,
+              "pts": 5
+            }
+          },
+          {
+            "position": "C",
+            "gamertag": "BestFlicks",
+            "lgUserId": 70440,
+            "stats": {
+              "gp": 3,
+              "g": 2,
+              "a": 2,
+              "pts": 4
+            }
+          },
+          {
+            "position": "RW",
+            "gamertag": "EazyBreezy_91",
+            "lgUserId": 46861
+          },
+          {
+            "position": "LD",
+            "gamertag": "xFrankxLegiTx",
+            "lgUserId": 44733,
+            "stats": {
+              "gp": 3,
+              "g": 1,
+              "a": 1,
+              "pts": 2
+            }
+          },
+          {
+            "position": "RD",
+            "gamertag": "itsjust2RUG",
+            "lgUserId": 44374,
+            "stats": {
+              "gp": 3,
+              "g": 1,
+              "a": 1,
+              "pts": 2
+            }
+          },
+          {
+            "position": "G",
+            "gamertag": "PapaDimez",
+            "lgUserId": 59812,
+            "stats": {
+              "gp": 6,
+              "sv": 81,
+              "svp": "0.704",
+              "gaa": "5.67",
+              "ga": 34
+            }
+          }
+        ]
+      },
+      "home": {
+        "id": 1079,
+        "name": "Slovakia",
+        "players": [
+          {
+            "position": "LW",
+            "gamertag": "K U R B i O",
+            "lgUserId": 7447,
+            "stats": {
+              "gp": 3,
+              "g": 0,
+              "a": 1,
+              "pts": 1
+            }
+          },
+          {
+            "position": "C",
+            "gamertag": "majorbigmeat",
+            "lgUserId": 81031,
+            "stats": {
+              "gp": 3,
+              "g": 7,
+              "a": 2,
+              "pts": 9
+            }
+          },
+          {
+            "position": "RW",
+            "gamertag": "Super__Goalie_",
+            "lgUserId": 66829,
+            "stats": {
+              "gp": 3,
+              "g": 1,
+              "a": 1,
+              "pts": 2
+            }
+          },
+          {
+            "position": "LD",
+            "gamertag": "tthehorse",
+            "lgUserId": 79200,
+            "stats": {
+              "gp": 3,
+              "g": 0,
+              "a": 8,
+              "pts": 8
+            }
+          },
+          {
+            "position": "RD",
+            "gamertag": "thelorddamned",
+            "lgUserId": 71730,
+            "stats": {
+              "gp": 3,
+              "g": 0,
+              "a": 1,
+              "pts": 1
+            }
+          },
+          {
+            "position": "G",
+            "gamertag": "Eclipse I90I",
+            "lgUserId": 67180,
+            "stats": {
+              "gp": 6,
+              "sv": 72,
+              "svp": "0.766",
+              "gaa": "3.44",
+              "ga": 22
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": 923971,
+      "league": "WJHC",
+      "label": "",
+      "time": "21:35",
       "statsLabel": "LG World Juniors · through Nov 29",
       "posted": true,
       "away": {
@@ -2037,94 +1711,242 @@
         "players": [
           {
             "position": "LW",
-            "gamertag": "ROMAN95",
-            "lgUserId": 28479,
+            "gamertag": "Vizionary7",
+            "lgUserId": 49260,
             "stats": {
-              "gp": 6,
-              "g": 5,
-              "a": 7,
-              "pts": 12
+              "gp": 3,
+              "g": 1,
+              "a": 8,
+              "pts": 9
             }
           },
           {
             "position": "C",
-            "gamertag": "Scrueyouhippy",
-            "lgUserId": 17277,
+            "gamertag": "Fakky359",
+            "lgUserId": 73069,
             "stats": {
-              "gp": 6,
+              "gp": 3,
+              "g": 1,
+              "a": 3,
+              "pts": 4
+            }
+          },
+          {
+            "position": "RW",
+            "gamertag": "MeNoThatGood",
+            "lgUserId": 63978,
+            "stats": {
+              "gp": 3,
+              "g": 7,
+              "a": 2,
+              "pts": 9
+            }
+          },
+          {
+            "position": "LD",
+            "gamertag": "superchimp99",
+            "lgUserId": 61181,
+            "stats": {
+              "gp": 3,
+              "g": 0,
+              "a": 2,
+              "pts": 2
+            }
+          },
+          {
+            "position": "RD",
+            "gamertag": "reddaddy69",
+            "lgUserId": 79072,
+            "stats": {
+              "gp": 3,
+              "g": 0,
+              "a": 4,
+              "pts": 4
+            }
+          },
+          {
+            "position": "G",
+            "gamertag": "jasonx1755",
+            "lgUserId": 29364,
+            "stats": {
+              "gp": 3,
+              "sv": 40,
+              "svp": "0.784",
+              "gaa": "3.56",
+              "ga": 11
+            }
+          }
+        ]
+      },
+      "home": {
+        "id": 345,
+        "name": "Czechia",
+        "players": [
+          {
+            "position": "LW",
+            "gamertag": "offtheyrk",
+            "lgUserId": 58225,
+            "stats": {
+              "gp": 3,
               "g": 6,
               "a": 7,
               "pts": 13
             }
           },
           {
-            "position": "RW",
-            "gamertag": "SoulinHockey",
-            "lgUserId": 58615,
+            "position": "C",
+            "gamertag": "SmokoLi",
+            "lgUserId": 74341,
             "stats": {
-              "gp": 6,
-              "g": 7,
-              "a": 7,
-              "pts": 14
+              "gp": 3,
+              "g": 6,
+              "a": 5,
+              "pts": 11
             }
           },
           {
-            "position": "LD",
-            "gamertag": "GR1ZZI03I",
-            "lgUserId": 12849,
+            "position": "RW",
+            "gamertag": "geocustom",
+            "lgUserId": 77868,
             "stats": {
-              "gp": 6,
+              "gp": 3,
               "g": 0,
               "a": 8,
               "pts": 8
             }
           },
           {
-            "position": "RD",
-            "gamertag": "Psych_Funk19",
-            "lgUserId": 31711,
+            "position": "LD",
+            "gamertag": "WhyKayWins",
+            "lgUserId": 77094,
             "stats": {
-              "gp": 6,
+              "gp": 3,
               "g": 0,
-              "a": 5,
-              "pts": 5
+              "a": 4,
+              "pts": 4
+            }
+          },
+          {
+            "position": "RD",
+            "gamertag": "D Acuff Jr",
+            "lgUserId": 23501,
+            "stats": {
+              "gp": 1,
+              "g": 0,
+              "a": 0,
+              "pts": 0
             }
           },
           {
             "position": "G",
-            "gamertag": "nothargi4200",
-            "lgUserId": 79505,
+            "gamertag": "Borat_Sagdiyev94",
+            "lgUserId": 78792,
             "stats": {
               "gp": 6,
-              "sv": 68,
-              "svp": "0.829",
-              "gaa": "2.05",
-              "ga": 14
+              "sv": 70,
+              "svp": "0.795",
+              "gaa": "2.94",
+              "ga": 18
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": 923972,
+      "league": "WJHC",
+      "label": "",
+      "time": "21:35",
+      "statsLabel": "LG World Juniors · through Nov 29",
+      "posted": true,
+      "away": {
+        "id": 404,
+        "name": "Switzerland",
+        "players": [
+          {
+            "position": "LW",
+            "gamertag": "xPotato18-",
+            "lgUserId": 46454,
+            "stats": {
+              "gp": 3,
+              "g": 2,
+              "a": 3,
+              "pts": 5
+            }
+          },
+          {
+            "position": "C",
+            "gamertag": "Jaylude-51",
+            "lgUserId": 34752,
+            "stats": {
+              "gp": 3,
+              "g": 1,
+              "a": 3,
+              "pts": 4
+            }
+          },
+          {
+            "position": "RW",
+            "gamertag": "Iam3xotic",
+            "lgUserId": 61725,
+            "stats": {
+              "gp": 3,
+              "g": 3,
+              "a": 1,
+              "pts": 4
+            }
+          },
+          {
+            "position": "LD",
+            "gamertag": "ThorLeSoir",
+            "lgUserId": 78850,
+            "stats": {
+              "gp": 3,
+              "g": 0,
+              "a": 6,
+              "pts": 6
+            }
+          },
+          {
+            "position": "RD",
+            "gamertag": "smtxty",
+            "lgUserId": 52206
+          },
+          {
+            "position": "G",
+            "gamertag": "Bumpregion",
+            "lgUserId": 81308,
+            "stats": {
+              "gp": 6,
+              "sv": 72,
+              "svp": "0.818",
+              "gaa": "2.41",
+              "ga": 16
             }
           }
         ]
       },
       "home": {
-        "id": 341,
-        "name": "Canada",
+        "id": 532,
+        "name": "Germany",
         "players": [
           {
             "position": "LW",
-            "gamertag": "BigSchmant",
-            "lgUserId": 76473,
+            "gamertag": "sTKampe",
+            "lgUserId": 51828,
             "stats": {
               "gp": 3,
-              "g": 4,
+              "g": 7,
               "a": 2,
-              "pts": 6
+              "pts": 9
             }
           },
           {
             "position": "C",
-            "gamertag": "Obama Lamb",
-            "lgUserId": 16535,
+            "gamertag": "Puregenesis88",
+            "lgUserId": 14612,
             "stats": {
-              "gp": 6,
+              "gp": 3,
               "g": 2,
               "a": 6,
               "pts": 8
@@ -2132,30 +1954,30 @@
           },
           {
             "position": "RW",
-            "gamertag": "xRisty 29",
-            "lgUserId": 68223,
+            "gamertag": "Young 2 Sip",
+            "lgUserId": 19190,
             "stats": {
-              "gp": 6,
-              "g": 4,
-              "a": 8,
-              "pts": 12
+              "gp": 3,
+              "g": 0,
+              "a": 6,
+              "pts": 6
             }
           },
           {
             "position": "LD",
-            "gamertag": "micleross",
-            "lgUserId": 77621,
+            "gamertag": "SuppleCarr0t",
+            "lgUserId": 6625,
             "stats": {
-              "gp": 6,
+              "gp": 3,
               "g": 0,
-              "a": 3,
-              "pts": 3
+              "a": 4,
+              "pts": 4
             }
           },
           {
             "position": "RD",
-            "gamertag": "pulse4k",
-            "lgUserId": 80377,
+            "gamertag": "LilRiptGitch69",
+            "lgUserId": 76747,
             "stats": {
               "gp": 3,
               "g": 1,
@@ -2165,21 +1987,169 @@
           },
           {
             "position": "G",
-            "gamertag": "RAMER5440",
-            "lgUserId": 76522,
+            "gamertag": "Moossiahh",
+            "lgUserId": 78814,
             "stats": {
-              "gp": 9,
-              "sv": 126,
-              "svp": "0.778",
-              "gaa": "3.77",
-              "ga": 36
+              "gp": 3,
+              "sv": 38,
+              "svp": "0.704",
+              "gaa": "5.34",
+              "ga": 16
             }
           }
         ]
       }
     },
     {
-      "id": 923962,
+      "id": 923973,
+      "league": "WJHC",
+      "label": "",
+      "time": "22:10",
+      "statsLabel": "LG World Juniors · through Nov 29",
+      "posted": true,
+      "away": {
+        "id": 342,
+        "name": "USA",
+        "players": [
+          {
+            "position": "LW",
+            "gamertag": "BaronVonBass",
+            "lgUserId": 39598,
+            "stats": {
+              "gp": 3,
+              "g": 1,
+              "a": 4,
+              "pts": 5
+            }
+          },
+          {
+            "position": "C",
+            "gamertag": "BestFlicks",
+            "lgUserId": 70440,
+            "stats": {
+              "gp": 3,
+              "g": 2,
+              "a": 2,
+              "pts": 4
+            }
+          },
+          {
+            "position": "RW",
+            "gamertag": "EazyBreezy_91",
+            "lgUserId": 46861
+          },
+          {
+            "position": "LD",
+            "gamertag": "xFrankxLegiTx",
+            "lgUserId": 44733,
+            "stats": {
+              "gp": 3,
+              "g": 1,
+              "a": 1,
+              "pts": 2
+            }
+          },
+          {
+            "position": "RD",
+            "gamertag": "itsjust2RUG",
+            "lgUserId": 44374,
+            "stats": {
+              "gp": 3,
+              "g": 1,
+              "a": 1,
+              "pts": 2
+            }
+          },
+          {
+            "position": "G",
+            "gamertag": "PapaDimez",
+            "lgUserId": 59812,
+            "stats": {
+              "gp": 6,
+              "sv": 81,
+              "svp": "0.704",
+              "gaa": "5.67",
+              "ga": 34
+            }
+          }
+        ]
+      },
+      "home": {
+        "id": 532,
+        "name": "Germany",
+        "players": [
+          {
+            "position": "LW",
+            "gamertag": "sTKampe",
+            "lgUserId": 51828,
+            "stats": {
+              "gp": 3,
+              "g": 7,
+              "a": 2,
+              "pts": 9
+            }
+          },
+          {
+            "position": "C",
+            "gamertag": "Puregenesis88",
+            "lgUserId": 14612,
+            "stats": {
+              "gp": 3,
+              "g": 2,
+              "a": 6,
+              "pts": 8
+            }
+          },
+          {
+            "position": "RW",
+            "gamertag": "Young 2 Sip",
+            "lgUserId": 19190,
+            "stats": {
+              "gp": 3,
+              "g": 0,
+              "a": 6,
+              "pts": 6
+            }
+          },
+          {
+            "position": "LD",
+            "gamertag": "SuppleCarr0t",
+            "lgUserId": 6625,
+            "stats": {
+              "gp": 3,
+              "g": 0,
+              "a": 4,
+              "pts": 4
+            }
+          },
+          {
+            "position": "RD",
+            "gamertag": "LilRiptGitch69",
+            "lgUserId": 76747,
+            "stats": {
+              "gp": 3,
+              "g": 1,
+              "a": 2,
+              "pts": 3
+            }
+          },
+          {
+            "position": "G",
+            "gamertag": "Moossiahh",
+            "lgUserId": 78814,
+            "stats": {
+              "gp": 3,
+              "sv": 38,
+              "svp": "0.704",
+              "gaa": "5.34",
+              "ga": 16
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": 923974,
       "league": "WJHC",
       "label": "",
       "time": "22:10",
@@ -2191,57 +2161,57 @@
         "players": [
           {
             "position": "LW",
-            "gamertag": "MrNoOvO",
-            "lgUserId": 61564,
+            "gamertag": "offtheyrk",
+            "lgUserId": 58225,
             "stats": {
-              "gp": 6,
-              "g": 13,
-              "a": 12,
-              "pts": 25
+              "gp": 3,
+              "g": 6,
+              "a": 7,
+              "pts": 13
             }
           },
           {
             "position": "C",
-            "gamertag": "Kxprizovvv",
-            "lgUserId": 77256,
+            "gamertag": "SmokoLi",
+            "lgUserId": 74341,
             "stats": {
-              "gp": 6,
-              "g": 8,
-              "a": 14,
-              "pts": 22
+              "gp": 3,
+              "g": 6,
+              "a": 5,
+              "pts": 11
             }
           },
           {
             "position": "RW",
-            "gamertag": "Gullyrr",
-            "lgUserId": 79521,
+            "gamertag": "geocustom",
+            "lgUserId": 77868,
             "stats": {
-              "gp": 6,
-              "g": 10,
-              "a": 13,
-              "pts": 23
+              "gp": 3,
+              "g": 0,
+              "a": 8,
+              "pts": 8
             }
           },
           {
             "position": "LD",
-            "gamertag": "VYX1627",
-            "lgUserId": 70598,
+            "gamertag": "WhyKayWins",
+            "lgUserId": 77094,
             "stats": {
-              "gp": 6,
+              "gp": 3,
               "g": 0,
-              "a": 3,
-              "pts": 3
+              "a": 4,
+              "pts": 4
             }
           },
           {
             "position": "RD",
-            "gamertag": "Koldex Bands",
-            "lgUserId": 79440,
+            "gamertag": "D Acuff Jr",
+            "lgUserId": 23501,
             "stats": {
-              "gp": 6,
-              "g": 1,
-              "a": 9,
-              "pts": 10
+              "gp": 1,
+              "g": 0,
+              "a": 0,
+              "pts": 0
             }
           },
           {
@@ -2264,57 +2234,57 @@
         "players": [
           {
             "position": "LW",
-            "gamertag": "xGonyou",
-            "lgUserId": 26592,
+            "gamertag": "lllG1lll",
+            "lgUserId": 35065,
             "stats": {
-              "gp": 6,
-              "g": 10,
-              "a": 10,
-              "pts": 20
+              "gp": 3,
+              "g": 2,
+              "a": 5,
+              "pts": 7
             }
           },
           {
             "position": "C",
-            "gamertag": "Trey I67I",
-            "lgUserId": 46265,
+            "gamertag": "cabcavlax1",
+            "lgUserId": 34841,
             "stats": {
-              "gp": 6,
-              "g": 9,
-              "a": 8,
-              "pts": 17
+              "gp": 3,
+              "g": 1,
+              "a": 6,
+              "pts": 7
             }
           },
           {
             "position": "RW",
-            "gamertag": "xMecciah",
-            "lgUserId": 28706,
+            "gamertag": "xMerZzy",
+            "lgUserId": 79773,
             "stats": {
-              "gp": 6,
-              "g": 10,
-              "a": 12,
-              "pts": 22
+              "gp": 3,
+              "g": 5,
+              "a": 3,
+              "pts": 8
             }
           },
           {
             "position": "LD",
-            "gamertag": "Evildoink666",
-            "lgUserId": 27251,
+            "gamertag": "aCanadianGamer",
+            "lgUserId": 43704,
             "stats": {
-              "gp": 6,
+              "gp": 4,
               "g": 0,
-              "a": 3,
-              "pts": 3
+              "a": 5,
+              "pts": 5
             }
           },
           {
             "position": "RD",
-            "gamertag": "STL TopShelf",
-            "lgUserId": 16056,
+            "gamertag": "Habsyyy11",
+            "lgUserId": 70527,
             "stats": {
-              "gp": 6,
-              "g": 0,
-              "a": 6,
-              "pts": 6
+              "gp": 3,
+              "g": 1,
+              "a": 0,
+              "pts": 1
             }
           },
           {
@@ -2333,70 +2303,137 @@
       }
     },
     {
-      "id": 923963,
+      "id": 923975,
       "league": "WJHC",
       "label": "",
       "time": "22:10",
       "statsLabel": "LG World Juniors · through Nov 29",
       "posted": true,
       "away": {
+        "id": 1079,
+        "name": "Slovakia",
+        "players": [
+          {
+            "position": "LW",
+            "gamertag": "K U R B i O",
+            "lgUserId": 7447,
+            "stats": {
+              "gp": 3,
+              "g": 0,
+              "a": 1,
+              "pts": 1
+            }
+          },
+          {
+            "position": "C",
+            "gamertag": "majorbigmeat",
+            "lgUserId": 81031,
+            "stats": {
+              "gp": 3,
+              "g": 7,
+              "a": 2,
+              "pts": 9
+            }
+          },
+          {
+            "position": "RW",
+            "gamertag": "Super__Goalie_",
+            "lgUserId": 66829,
+            "stats": {
+              "gp": 3,
+              "g": 1,
+              "a": 1,
+              "pts": 2
+            }
+          },
+          {
+            "position": "LD",
+            "gamertag": "tthehorse",
+            "lgUserId": 79200,
+            "stats": {
+              "gp": 3,
+              "g": 0,
+              "a": 8,
+              "pts": 8
+            }
+          },
+          {
+            "position": "RD",
+            "gamertag": "thelorddamned",
+            "lgUserId": 71730,
+            "stats": {
+              "gp": 3,
+              "g": 0,
+              "a": 1,
+              "pts": 1
+            }
+          },
+          {
+            "position": "G",
+            "gamertag": "Eclipse I90I",
+            "lgUserId": 67180,
+            "stats": {
+              "gp": 6,
+              "sv": 72,
+              "svp": "0.766",
+              "gaa": "3.44",
+              "ga": 22
+            }
+          }
+        ]
+      },
+      "home": {
         "id": 404,
         "name": "Switzerland",
         "players": [
           {
             "position": "LW",
-            "gamertag": "DirtyDuragz",
-            "lgUserId": 62521,
+            "gamertag": "xPotato18-",
+            "lgUserId": 46454,
             "stats": {
-              "gp": 6,
-              "g": 11,
-              "a": 8,
-              "pts": 19
+              "gp": 3,
+              "g": 2,
+              "a": 3,
+              "pts": 5
             }
           },
           {
             "position": "C",
-            "gamertag": "En3rgetixCave",
-            "lgUserId": 69835,
+            "gamertag": "Jaylude-51",
+            "lgUserId": 34752,
             "stats": {
-              "gp": 6,
-              "g": 6,
-              "a": 10,
-              "pts": 16
+              "gp": 3,
+              "g": 1,
+              "a": 3,
+              "pts": 4
             }
           },
           {
             "position": "RW",
-            "gamertag": "DanTarrant91",
-            "lgUserId": 62089,
+            "gamertag": "Iam3xotic",
+            "lgUserId": 61725,
             "stats": {
-              "gp": 6,
-              "g": 8,
-              "a": 10,
-              "pts": 18
+              "gp": 3,
+              "g": 3,
+              "a": 1,
+              "pts": 4
             }
           },
           {
             "position": "LD",
-            "gamertag": "A_Bomb2713",
-            "lgUserId": 79580,
+            "gamertag": "ThorLeSoir",
+            "lgUserId": 78850,
             "stats": {
-              "gp": 6,
-              "g": 1,
-              "a": 2,
-              "pts": 3
+              "gp": 3,
+              "g": 0,
+              "a": 6,
+              "pts": 6
             }
           },
           {
             "position": "RD",
-            "gamertag": "DaFannMann",
-            "lgUserId": 73963,
-            "stats": {
-              "gp": 6,
-              "g": 1,
-              "a": 8,
-              "pts": 9
-            }
+            "gamertag": "smtxty",
+            "lgUserId": 52206
           },
           {
             "position": "G",
@@ -2411,204 +2448,58 @@
             }
           }
         ]
-      },
-      "home": {
-        "id": 342,
-        "name": "USA",
-        "players": [
-          {
-            "position": "LW",
-            "gamertag": "YaDayz-_-",
-            "lgUserId": 40771,
-            "stats": {
-              "gp": 6,
-              "g": 8,
-              "a": 9,
-              "pts": 17
-            }
-          },
-          {
-            "position": "C",
-            "gamertag": "Blake1288",
-            "lgUserId": 57392,
-            "stats": {
-              "gp": 6,
-              "g": 3,
-              "a": 7,
-              "pts": 10
-            }
-          },
-          {
-            "position": "RW",
-            "gamertag": "Bolts4Six",
-            "lgUserId": 48349,
-            "stats": {
-              "gp": 6,
-              "g": 7,
-              "a": 9,
-              "pts": 16
-            }
-          },
-          {
-            "position": "LD",
-            "gamertag": "Bignbeefy_jay",
-            "lgUserId": 76477,
-            "stats": {
-              "gp": 6,
-              "g": 1,
-              "a": 4,
-              "pts": 5
-            }
-          },
-          {
-            "position": "RD",
-            "gamertag": "Kenabik",
-            "lgUserId": 80426,
-            "stats": {
-              "gp": 6,
-              "g": 0,
-              "a": 6,
-              "pts": 6
-            }
-          },
-          {
-            "position": "G",
-            "gamertag": "blackbelt5693",
-            "lgUserId": 33400,
-            "stats": {
-              "gp": 6,
-              "sv": 120,
-              "svp": "0.789",
-              "gaa": "4.69",
-              "ga": 32
-            }
-          }
-        ]
       }
     },
     {
-      "id": 923964,
+      "id": 923976,
       "league": "WJHC",
       "label": "",
       "time": "22:10",
       "statsLabel": "LG World Juniors · through Nov 29",
       "posted": true,
       "away": {
-        "id": 532,
-        "name": "Germany",
+        "id": 343,
+        "name": "Sweden",
         "players": [
           {
             "position": "LW",
-            "gamertag": "Ms Jaleel",
-            "lgUserId": 79506,
+            "gamertag": "Vizionary7",
+            "lgUserId": 49260,
             "stats": {
-              "gp": 6,
-              "g": 12,
-              "a": 7,
-              "pts": 19
+              "gp": 3,
+              "g": 1,
+              "a": 8,
+              "pts": 9
             }
           },
           {
             "position": "C",
-            "gamertag": "NHL JL 13",
-            "lgUserId": 4837,
+            "gamertag": "Fakky359",
+            "lgUserId": 73069,
             "stats": {
-              "gp": 6,
-              "g": 8,
-              "a": 9,
-              "pts": 17
-            }
-          },
-          {
-            "position": "RW",
-            "gamertag": "PrOdIgYx8",
-            "lgUserId": 5737,
-            "stats": {
-              "gp": 6,
-              "g": 3,
-              "a": 17,
-              "pts": 20
-            }
-          },
-          {
-            "position": "LD",
-            "gamertag": "KeeeFe",
-            "lgUserId": 49022,
-            "stats": {
-              "gp": 6,
-              "g": 0,
-              "a": 4,
+              "gp": 3,
+              "g": 1,
+              "a": 3,
               "pts": 4
             }
           },
           {
-            "position": "RD",
-            "gamertag": "KingMilot19",
-            "lgUserId": 78979,
-            "stats": {
-              "gp": 6,
-              "g": 0,
-              "a": 6,
-              "pts": 6
-            }
-          },
-          {
-            "position": "G",
-            "gamertag": "mrslicerx",
-            "lgUserId": 79342,
-            "stats": {
-              "gp": 9,
-              "sv": 86,
-              "svp": "0.775",
-              "gaa": "2.58",
-              "ga": 25
-            }
-          }
-        ]
-      },
-      "home": {
-        "id": 1079,
-        "name": "Slovakia",
-        "players": [
-          {
-            "position": "LW",
-            "gamertag": "The_Duck__",
-            "lgUserId": 71046,
-            "stats": {
-              "gp": 6,
-              "g": 6,
-              "a": 4,
-              "pts": 10
-            }
-          },
-          {
-            "position": "C",
-            "gamertag": "LIL_Dawso",
-            "lgUserId": 76626,
-            "stats": {
-              "gp": 6,
-              "g": 9,
-              "a": 9,
-              "pts": 18
-            }
-          },
-          {
             "position": "RW",
-            "gamertag": "lxbiz",
-            "lgUserId": 76368,
+            "gamertag": "MeNoThatGood",
+            "lgUserId": 63978,
             "stats": {
-              "gp": 6,
-              "g": 4,
-              "a": 14,
-              "pts": 18
+              "gp": 3,
+              "g": 7,
+              "a": 2,
+              "pts": 9
             }
           },
           {
             "position": "LD",
-            "gamertag": "imona_plain",
-            "lgUserId": 17569,
+            "gamertag": "superchimp99",
+            "lgUserId": 61181,
             "stats": {
-              "gp": 6,
+              "gp": 3,
               "g": 0,
               "a": 2,
               "pts": 2
@@ -2616,25 +2507,98 @@
           },
           {
             "position": "RD",
-            "gamertag": "D1ggy420",
-            "lgUserId": 28996,
+            "gamertag": "reddaddy69",
+            "lgUserId": 79072,
             "stats": {
-              "gp": 6,
+              "gp": 3,
               "g": 0,
-              "a": 1,
-              "pts": 1
+              "a": 4,
+              "pts": 4
             }
           },
           {
             "position": "G",
-            "gamertag": "Butcher73_Qc",
-            "lgUserId": 40257,
+            "gamertag": "jasonx1755",
+            "lgUserId": 29364,
             "stats": {
               "gp": 3,
-              "sv": 45,
-              "svp": "0.833",
-              "gaa": "2.67",
-              "ga": 9
+              "sv": 40,
+              "svp": "0.784",
+              "gaa": "3.56",
+              "ga": 11
+            }
+          }
+        ]
+      },
+      "home": {
+        "id": 341,
+        "name": "Canada",
+        "players": [
+          {
+            "position": "LW",
+            "gamertag": "PR7_Runtzxx",
+            "lgUserId": 48379,
+            "stats": {
+              "gp": 3,
+              "g": 4,
+              "a": 4,
+              "pts": 8
+            }
+          },
+          {
+            "position": "C",
+            "gamertag": "Juul-Mint_",
+            "lgUserId": 75904,
+            "stats": {
+              "gp": 3,
+              "g": 1,
+              "a": 7,
+              "pts": 8
+            }
+          },
+          {
+            "position": "RW",
+            "gamertag": "Big Boutchyy",
+            "lgUserId": 61240,
+            "stats": {
+              "gp": 3,
+              "g": 6,
+              "a": 3,
+              "pts": 9
+            }
+          },
+          {
+            "position": "LD",
+            "gamertag": "LeagueFreak1807",
+            "lgUserId": 79344,
+            "stats": {
+              "gp": 3,
+              "g": 0,
+              "a": 0,
+              "pts": 0
+            }
+          },
+          {
+            "position": "RD",
+            "gamertag": "dowin",
+            "lgUserId": 81000,
+            "stats": {
+              "gp": 3,
+              "g": 0,
+              "a": 3,
+              "pts": 3
+            }
+          },
+          {
+            "position": "G",
+            "gamertag": "mgb2092",
+            "lgUserId": 55638,
+            "stats": {
+              "gp": 3,
+              "sv": 53,
+              "svp": "0.671",
+              "gaa": "8.57",
+              "ga": 26
             }
           }
         ]
