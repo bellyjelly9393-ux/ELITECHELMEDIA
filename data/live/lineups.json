@@ -1,7 +1,7 @@
 {
   "schema": "ecm-live-lineups-v1",
   "date": "2026-11-29",
-  "updated_at": "2026-11-30T01:27:53Z",
+  "updated_at": "2026-11-30T04:34:17Z",
   "source": "LeagueGaming game sheets",
   "games": [
     {
@@ -9,7 +9,7 @@
       "league": "LGCHL",
       "label": "WHL East Final · Game 1",
       "time": "21:00",
-      "statsLabel": "LGCHL S55 regular season",
+      "statsLabel": "LGCHL S55 playoffs · through Nov 29",
       "posted": true,
       "away": {
         "id": 377,
@@ -20,10 +20,10 @@
             "gamertag": "chicklesgaming2.",
             "lgUserId": 79961,
             "stats": {
-              "gp": 6,
-              "g": 9,
-              "a": 8,
-              "pts": 17
+              "gp": 4,
+              "g": 6,
+              "a": 4,
+              "pts": 10
             }
           },
           {
@@ -31,10 +31,10 @@
             "gamertag": "sepoL1083",
             "lgUserId": 81172,
             "stats": {
-              "gp": 8,
-              "g": 8,
-              "a": 11,
-              "pts": 19
+              "gp": 6,
+              "g": 12,
+              "a": 8,
+              "pts": 20
             }
           },
           {
@@ -42,10 +42,10 @@
             "gamertag": "holsay_fraqgs",
             "lgUserId": 79411,
             "stats": {
-              "gp": 3,
+              "gp": 5,
               "g": 3,
-              "a": 5,
-              "pts": 8
+              "a": 6,
+              "pts": 9
             }
           },
           {
@@ -53,10 +53,10 @@
             "gamertag": "scrva",
             "lgUserId": 80913,
             "stats": {
-              "gp": 14,
-              "g": 1,
-              "a": 8,
-              "pts": 9
+              "gp": 5,
+              "g": 0,
+              "a": 6,
+              "pts": 6
             }
           },
           {
@@ -64,10 +64,10 @@
             "gamertag": "Rick96049018",
             "lgUserId": 78302,
             "stats": {
-              "gp": 21,
-              "g": 3,
-              "a": 23,
-              "pts": 26
+              "gp": 5,
+              "g": 1,
+              "a": 7,
+              "pts": 8
             }
           },
           {
@@ -75,10 +75,11 @@
             "gamertag": "Triniboi2003",
             "lgUserId": 65771,
             "stats": {
-              "gp": 38,
-              "sv": 612,
-              "svp": "0.836",
-              "ga": 120
+              "gp": 8,
+              "sv": 92,
+              "svp": "0.814",
+              "gaa": "2.40",
+              "ga": 21
             }
           }
         ]
@@ -92,10 +93,10 @@
             "gamertag": "bowey91",
             "lgUserId": 80031,
             "stats": {
-              "gp": 18,
-              "g": 22,
-              "a": 37,
-              "pts": 59
+              "gp": 2,
+              "g": 2,
+              "a": 2,
+              "pts": 4
             }
           },
           {
@@ -103,10 +104,10 @@
             "gamertag": "CaptainFrat591",
             "lgUserId": 78324,
             "stats": {
-              "gp": 22,
-              "g": 24,
-              "a": 31,
-              "pts": 55
+              "gp": 2,
+              "g": 2,
+              "a": 2,
+              "pts": 4
             }
           },
           {
@@ -114,10 +115,10 @@
             "gamertag": "l Hogan 76l",
             "lgUserId": 12628,
             "stats": {
-              "gp": 22,
-              "g": 39,
-              "a": 26,
-              "pts": 65
+              "gp": 2,
+              "g": 1,
+              "a": 2,
+              "pts": 3
             }
           },
           {
@@ -125,10 +126,10 @@
             "gamertag": "Sunz",
             "lgUserId": 28646,
             "stats": {
-              "gp": 22,
-              "g": 4,
-              "a": 7,
-              "pts": 11
+              "gp": 2,
+              "g": 0,
+              "a": 1,
+              "pts": 1
             }
           },
           {
@@ -136,10 +137,10 @@
             "gamertag": "Eagleeee141",
             "lgUserId": 70686,
             "stats": {
-              "gp": 22,
-              "g": 4,
-              "a": 25,
-              "pts": 29
+              "gp": 2,
+              "g": 0,
+              "a": 0,
+              "pts": 0
             }
           },
           {
@@ -147,10 +148,11 @@
             "gamertag": "Stolikerr",
             "lgUserId": 78425,
             "stats": {
-              "gp": 44,
-              "sv": 530,
-              "svp": "0.833",
-              "ga": 106
+              "gp": 4,
+              "sv": 48,
+              "svp": "0.923",
+              "gaa": "0.89",
+              "ga": 4
             }
           }
         ]
@@ -161,7 +163,7 @@
       "league": "LGCHL",
       "label": "WHL West Final · Game 1",
       "time": "21:00",
-      "statsLabel": "LGCHL S55 regular season",
+      "statsLabel": "LGCHL S55 playoffs · through Nov 29",
       "posted": true,
       "away": {
         "id": 422,
@@ -172,10 +174,10 @@
             "gamertag": "IBiggy OtisI",
             "lgUserId": 36026,
             "stats": {
-              "gp": 22,
-              "g": 32,
-              "a": 39,
-              "pts": 71
+              "gp": 2,
+              "g": 3,
+              "a": 2,
+              "pts": 5
             }
           },
           {
@@ -183,10 +185,10 @@
             "gamertag": "OffensiveLoon",
             "lgUserId": 46409,
             "stats": {
-              "gp": 13,
-              "g": 14,
-              "a": 13,
-              "pts": 27
+              "gp": 2,
+              "g": 1,
+              "a": 0,
+              "pts": 1
             }
           },
           {
@@ -194,10 +196,10 @@
             "gamertag": "Nxva_Deleted",
             "lgUserId": 62575,
             "stats": {
-              "gp": 22,
-              "g": 31,
-              "a": 29,
-              "pts": 60
+              "gp": 2,
+              "g": 2,
+              "a": 3,
+              "pts": 5
             }
           },
           {
@@ -205,10 +207,10 @@
             "gamertag": "Real_Fat_M",
             "lgUserId": 72783,
             "stats": {
-              "gp": 21,
-              "g": 1,
-              "a": 16,
-              "pts": 17
+              "gp": 2,
+              "g": 0,
+              "a": 1,
+              "pts": 1
             }
           },
           {
@@ -216,10 +218,10 @@
             "gamertag": "Androgenik",
             "lgUserId": 67056,
             "stats": {
-              "gp": 21,
-              "g": 5,
-              "a": 15,
-              "pts": 20
+              "gp": 2,
+              "g": 1,
+              "a": 2,
+              "pts": 3
             }
           },
           {
@@ -227,10 +229,11 @@
             "gamertag": "Rshawzie",
             "lgUserId": 65334,
             "stats": {
-              "gp": 37,
-              "sv": 488,
-              "svp": "0.822",
-              "ga": 106
+              "gp": 4,
+              "sv": 62,
+              "svp": "0.886",
+              "gaa": "1.76",
+              "ga": 8
             }
           }
         ]
@@ -244,10 +247,10 @@
             "gamertag": "milkymits",
             "lgUserId": 30401,
             "stats": {
-              "gp": 22,
-              "g": 16,
-              "a": 20,
-              "pts": 36
+              "gp": 2,
+              "g": 1,
+              "a": 1,
+              "pts": 2
             }
           },
           {
@@ -255,10 +258,10 @@
             "gamertag": "GetsxBusy",
             "lgUserId": 38221,
             "stats": {
-              "gp": 21,
-              "g": 16,
-              "a": 32,
-              "pts": 48
+              "gp": 2,
+              "g": 1,
+              "a": 1,
+              "pts": 2
             }
           },
           {
@@ -266,10 +269,10 @@
             "gamertag": "skope77",
             "lgUserId": 79655,
             "stats": {
-              "gp": 16,
-              "g": 9,
-              "a": 13,
-              "pts": 22
+              "gp": 2,
+              "g": 1,
+              "a": 1,
+              "pts": 2
             }
           },
           {
@@ -277,10 +280,10 @@
             "gamertag": "BeerxCaptain71",
             "lgUserId": 47036,
             "stats": {
-              "gp": 13,
-              "g": 1,
-              "a": 7,
-              "pts": 8
+              "gp": 2,
+              "g": 0,
+              "a": 0,
+              "pts": 0
             }
           },
           {
@@ -288,10 +291,10 @@
             "gamertag": "harlem_143rd",
             "lgUserId": 79209,
             "stats": {
-              "gp": 22,
+              "gp": 3,
               "g": 0,
-              "a": 16,
-              "pts": 16
+              "a": 3,
+              "pts": 3
             }
           },
           {
@@ -299,10 +302,11 @@
             "gamertag": "PRKz_Jugg",
             "lgUserId": 15490,
             "stats": {
-              "gp": 19,
-              "sv": 227,
-              "svp": "0.838",
-              "ga": 44
+              "gp": 4,
+              "sv": 54,
+              "svp": "0.844",
+              "gaa": "2.21",
+              "ga": 10
             }
           }
         ]
@@ -313,7 +317,7 @@
       "league": "LGCHL",
       "label": "OHL East Final · Game 1",
       "time": "21:00",
-      "statsLabel": "LGCHL S55 regular season",
+      "statsLabel": "LGCHL S55 playoffs · through Nov 29",
       "posted": true,
       "away": {
         "id": 306,
@@ -324,10 +328,10 @@
             "gamertag": "FearUsDubuc",
             "lgUserId": 57234,
             "stats": {
-              "gp": 22,
-              "g": 24,
-              "a": 34,
-              "pts": 58
+              "gp": 1,
+              "g": 2,
+              "a": 3,
+              "pts": 5
             }
           },
           {
@@ -335,10 +339,10 @@
             "gamertag": "EDGEx22",
             "lgUserId": 46041,
             "stats": {
-              "gp": 22,
-              "g": 7,
-              "a": 35,
-              "pts": 42
+              "gp": 2,
+              "g": 1,
+              "a": 4,
+              "pts": 5
             }
           },
           {
@@ -346,10 +350,10 @@
             "gamertag": "DirtyDangler82",
             "lgUserId": 57812,
             "stats": {
-              "gp": 22,
-              "g": 48,
-              "a": 33,
-              "pts": 81
+              "gp": 2,
+              "g": 6,
+              "a": 2,
+              "pts": 8
             }
           },
           {
@@ -357,10 +361,10 @@
             "gamertag": "SwizzDekes",
             "lgUserId": 73516,
             "stats": {
-              "gp": 9,
+              "gp": 2,
               "g": 0,
-              "a": 7,
-              "pts": 7
+              "a": 1,
+              "pts": 1
             }
           },
           {
@@ -368,10 +372,10 @@
             "gamertag": "CrashOfAether",
             "lgUserId": 62583,
             "stats": {
-              "gp": 22,
-              "g": 1,
-              "a": 18,
-              "pts": 19
+              "gp": 2,
+              "g": 0,
+              "a": 2,
+              "pts": 2
             }
           },
           {
@@ -379,10 +383,11 @@
             "gamertag": "jayric2",
             "lgUserId": 80994,
             "stats": {
-              "gp": 29,
-              "sv": 399,
-              "svp": "0.845",
-              "ga": 73
+              "gp": 5,
+              "sv": 44,
+              "svp": "0.721",
+              "gaa": "3.40",
+              "ga": 17
             }
           }
         ]
@@ -396,10 +401,10 @@
             "gamertag": "McMiller75",
             "lgUserId": 33536,
             "stats": {
-              "gp": 13,
-              "g": 32,
-              "a": 17,
-              "pts": 49
+              "gp": 2,
+              "g": 5,
+              "a": 1,
+              "pts": 6
             }
           },
           {
@@ -407,10 +412,10 @@
             "gamertag": "Pboolin",
             "lgUserId": 72452,
             "stats": {
-              "gp": 22,
-              "g": 23,
-              "a": 34,
-              "pts": 57
+              "gp": 2,
+              "g": 1,
+              "a": 5,
+              "pts": 6
             }
           },
           {
@@ -418,10 +423,10 @@
             "gamertag": "Shawn1593",
             "lgUserId": 55905,
             "stats": {
-              "gp": 22,
-              "g": 34,
-              "a": 42,
-              "pts": 76
+              "gp": 2,
+              "g": 3,
+              "a": 4,
+              "pts": 7
             }
           },
           {
@@ -429,10 +434,10 @@
             "gamertag": "TheCloud IX",
             "lgUserId": 9884,
             "stats": {
-              "gp": 21,
-              "g": 1,
-              "a": 26,
-              "pts": 27
+              "gp": 2,
+              "g": 0,
+              "a": 4,
+              "pts": 4
             }
           },
           {
@@ -440,10 +445,10 @@
             "gamertag": "jewpiter",
             "lgUserId": 76795,
             "stats": {
-              "gp": 22,
-              "g": 1,
-              "a": 15,
-              "pts": 16
+              "gp": 2,
+              "g": 2,
+              "a": 3,
+              "pts": 5
             }
           },
           {
@@ -451,10 +456,11 @@
             "gamertag": "Fil x 8",
             "lgUserId": 73474,
             "stats": {
-              "gp": 13,
-              "sv": 166,
-              "svp": "0.851",
-              "ga": 29
+              "gp": 4,
+              "sv": 58,
+              "svp": "0.795",
+              "gaa": "3.75",
+              "ga": 15
             }
           }
         ]
@@ -465,7 +471,7 @@
       "league": "LGCHL",
       "label": "OHL West Final · Game 1",
       "time": "21:00",
-      "statsLabel": "LGCHL S55 regular season",
+      "statsLabel": "LGCHL S55 playoffs · through Nov 29",
       "posted": true,
       "away": {
         "id": 408,
@@ -476,10 +482,10 @@
             "gamertag": "GwyloBear",
             "lgUserId": 56098,
             "stats": {
-              "gp": 22,
-              "g": 23,
-              "a": 18,
-              "pts": 41
+              "gp": 6,
+              "g": 4,
+              "a": 9,
+              "pts": 13
             }
           },
           {
@@ -487,10 +493,10 @@
             "gamertag": "Hypo Savvy",
             "lgUserId": 71973,
             "stats": {
-              "gp": 22,
-              "g": 44,
-              "a": 22,
-              "pts": 66
+              "gp": 6,
+              "g": 13,
+              "a": 4,
+              "pts": 17
             }
           },
           {
@@ -498,10 +504,10 @@
             "gamertag": "Mr_grind09",
             "lgUserId": 62295,
             "stats": {
-              "gp": 19,
-              "g": 15,
-              "a": 21,
-              "pts": 36
+              "gp": 6,
+              "g": 3,
+              "a": 6,
+              "pts": 9
             }
           },
           {
@@ -509,10 +515,10 @@
             "gamertag": "Wickedsnipes6",
             "lgUserId": 75066,
             "stats": {
-              "gp": 22,
-              "g": 4,
-              "a": 16,
-              "pts": 20
+              "gp": 6,
+              "g": 0,
+              "a": 6,
+              "pts": 6
             }
           },
           {
@@ -520,10 +526,10 @@
             "gamertag": "Perc4you",
             "lgUserId": 77485,
             "stats": {
-              "gp": 22,
+              "gp": 6,
               "g": 0,
-              "a": 18,
-              "pts": 18
+              "a": 3,
+              "pts": 3
             }
           },
           {
@@ -531,10 +537,11 @@
             "gamertag": "EgregiousMonke",
             "lgUserId": 78407,
             "stats": {
-              "gp": 25,
-              "sv": 318,
-              "svp": "0.826",
-              "ga": 67
+              "gp": 6,
+              "sv": 71,
+              "svp": "0.855",
+              "gaa": "1.98",
+              "ga": 12
             }
           }
         ]
@@ -548,10 +555,10 @@
             "gamertag": ".lwindzy",
             "lgUserId": 79101,
             "stats": {
-              "gp": 21,
-              "g": 31,
-              "a": 35,
-              "pts": 66
+              "gp": 4,
+              "g": 3,
+              "a": 11,
+              "pts": 14
             }
           },
           {
@@ -559,10 +566,10 @@
             "gamertag": "xpugachyov",
             "lgUserId": 80514,
             "stats": {
-              "gp": 22,
-              "g": 22,
-              "a": 40,
-              "pts": 62
+              "gp": 4,
+              "g": 7,
+              "a": 4,
+              "pts": 11
             }
           },
           {
@@ -570,10 +577,10 @@
             "gamertag": "MJ l19l",
             "lgUserId": 79397,
             "stats": {
-              "gp": 21,
-              "g": 38,
-              "a": 37,
-              "pts": 75
+              "gp": 4,
+              "g": 8,
+              "a": 10,
+              "pts": 18
             }
           },
           {
@@ -581,10 +588,10 @@
             "gamertag": "Hobo 0n Welfare",
             "lgUserId": 76573,
             "stats": {
-              "gp": 22,
-              "g": 3,
-              "a": 21,
-              "pts": 24
+              "gp": 4,
+              "g": 0,
+              "a": 1,
+              "pts": 1
             }
           },
           {
@@ -592,10 +599,10 @@
             "gamertag": "SupremeBannock",
             "lgUserId": 69993,
             "stats": {
-              "gp": 21,
+              "gp": 4,
               "g": 1,
-              "a": 19,
-              "pts": 20
+              "a": 3,
+              "pts": 4
             }
           },
           {
@@ -603,10 +610,11 @@
             "gamertag": "raph_dubois16",
             "lgUserId": 67542,
             "stats": {
-              "gp": 26,
-              "sv": 383,
-              "svp": "0.825",
-              "ga": 81
+              "gp": 4,
+              "sv": 32,
+              "svp": "0.780",
+              "gaa": "2.25",
+              "ga": 9
             }
           }
         ]
@@ -617,7 +625,7 @@
       "league": "LGCHL",
       "label": "QMJHL East Final · Game 1",
       "time": "21:00",
-      "statsLabel": "LGCHL S55 regular season",
+      "statsLabel": "LGCHL S55 playoffs · through Nov 29",
       "posted": true,
       "away": {
         "id": 468,
@@ -628,10 +636,10 @@
             "gamertag": "chunkydunks21",
             "lgUserId": 80320,
             "stats": {
-              "gp": 18,
-              "g": 24,
-              "a": 18,
-              "pts": 42
+              "gp": 5,
+              "g": 4,
+              "a": 5,
+              "pts": 9
             }
           },
           {
@@ -639,10 +647,10 @@
             "gamertag": "dane3645",
             "lgUserId": 79046,
             "stats": {
-              "gp": 9,
-              "g": 2,
-              "a": 9,
-              "pts": 11
+              "gp": 5,
+              "g": 4,
+              "a": 0,
+              "pts": 4
             }
           },
           {
@@ -650,10 +658,10 @@
             "gamertag": "Igotskill1315",
             "lgUserId": 71881,
             "stats": {
-              "gp": 22,
-              "g": 18,
-              "a": 31,
-              "pts": 49
+              "gp": 5,
+              "g": 4,
+              "a": 5,
+              "pts": 9
             }
           },
           {
@@ -661,10 +669,10 @@
             "gamertag": "Justcause17",
             "lgUserId": 33137,
             "stats": {
-              "gp": 22,
+              "gp": 5,
               "g": 2,
-              "a": 16,
-              "pts": 18
+              "a": 4,
+              "pts": 6
             }
           },
           {
@@ -672,10 +680,10 @@
             "gamertag": "Nackers_71",
             "lgUserId": 70399,
             "stats": {
-              "gp": 22,
-              "g": 2,
-              "a": 15,
-              "pts": 17
+              "gp": 5,
+              "g": 0,
+              "a": 0,
+              "pts": 0
             }
           },
           {
@@ -683,10 +691,11 @@
             "gamertag": "NABOKOVx1995",
             "lgUserId": 64497,
             "stats": {
-              "gp": 25,
-              "sv": 386,
-              "svp": "0.856",
-              "ga": 65
+              "gp": 9,
+              "sv": 142,
+              "svp": "0.882",
+              "gaa": "2.01",
+              "ga": 19
             }
           }
         ]
@@ -700,10 +709,10 @@
             "gamertag": "malekxx94",
             "lgUserId": 79278,
             "stats": {
-              "gp": 22,
-              "g": 43,
-              "a": 38,
-              "pts": 81
+              "gp": 3,
+              "g": 6,
+              "a": 3,
+              "pts": 9
             }
           },
           {
@@ -711,10 +720,10 @@
             "gamertag": "Margo I",
             "lgUserId": 48705,
             "stats": {
-              "gp": 19,
-              "g": 16,
-              "a": 30,
-              "pts": 46
+              "gp": 3,
+              "g": 1,
+              "a": 2,
+              "pts": 3
             }
           },
           {
@@ -722,10 +731,10 @@
             "gamertag": "Austin__Fowler",
             "lgUserId": 77796,
             "stats": {
-              "gp": 22,
-              "g": 15,
-              "a": 29,
-              "pts": 44
+              "gp": 4,
+              "g": 5,
+              "a": 2,
+              "pts": 7
             }
           },
           {
@@ -733,10 +742,10 @@
             "gamertag": "STusick_05",
             "lgUserId": 63618,
             "stats": {
-              "gp": 22,
-              "g": 3,
-              "a": 21,
-              "pts": 24
+              "gp": 4,
+              "g": 0,
+              "a": 6,
+              "pts": 6
             }
           },
           {
@@ -744,10 +753,10 @@
             "gamertag": "Chel Guy",
             "lgUserId": 6385,
             "stats": {
-              "gp": 22,
-              "g": 7,
-              "a": 23,
-              "pts": 30
+              "gp": 4,
+              "g": 0,
+              "a": 0,
+              "pts": 0
             }
           },
           {
@@ -755,10 +764,11 @@
             "gamertag": "Brevonious",
             "lgUserId": 51589,
             "stats": {
-              "gp": 35,
-              "sv": 562,
-              "svp": "0.820",
-              "ga": 123
+              "gp": 6,
+              "sv": 93,
+              "svp": "0.886",
+              "gaa": "1.85",
+              "ga": 12
             }
           }
         ]
@@ -769,7 +779,7 @@
       "league": "LGCHL",
       "label": "QMJHL West Final · Game 1",
       "time": "21:00",
-      "statsLabel": "LGCHL S55 regular season",
+      "statsLabel": "LGCHL S55 playoffs · through Nov 29",
       "posted": false,
       "away": {
         "id": 463,
@@ -787,7 +797,7 @@
       "league": "WJHC",
       "label": "",
       "time": "21:00",
-      "statsLabel": "LG World Juniors · Week 1",
+      "statsLabel": "LG World Juniors · through Nov 29",
       "posted": true,
       "away": {
         "id": 404,
@@ -798,10 +808,10 @@
             "gamertag": "DirtyDuragz",
             "lgUserId": 62521,
             "stats": {
-              "gp": 3,
-              "g": 8,
-              "a": 4,
-              "pts": 12
+              "gp": 6,
+              "g": 11,
+              "a": 8,
+              "pts": 19
             }
           },
           {
@@ -809,10 +819,10 @@
             "gamertag": "En3rgetixCave",
             "lgUserId": 69835,
             "stats": {
-              "gp": 3,
-              "g": 3,
-              "a": 5,
-              "pts": 8
+              "gp": 6,
+              "g": 6,
+              "a": 10,
+              "pts": 16
             }
           },
           {
@@ -820,10 +830,10 @@
             "gamertag": "DanTarrant91",
             "lgUserId": 62089,
             "stats": {
-              "gp": 3,
-              "g": 4,
-              "a": 7,
-              "pts": 11
+              "gp": 6,
+              "g": 8,
+              "a": 10,
+              "pts": 18
             }
           },
           {
@@ -831,10 +841,10 @@
             "gamertag": "A_Bomb2713",
             "lgUserId": 79580,
             "stats": {
-              "gp": 3,
+              "gp": 6,
               "g": 1,
-              "a": 0,
-              "pts": 1
+              "a": 2,
+              "pts": 3
             }
           },
           {
@@ -842,10 +852,10 @@
             "gamertag": "DaFannMann",
             "lgUserId": 73963,
             "stats": {
-              "gp": 3,
+              "gp": 6,
               "g": 1,
-              "a": 5,
-              "pts": 6
+              "a": 8,
+              "pts": 9
             }
           },
           {
@@ -853,10 +863,11 @@
             "gamertag": "Bumpregion",
             "lgUserId": 81308,
             "stats": {
-              "gp": 3,
-              "sv": 37,
-              "svp": "0.881",
-              "gaa": "1.57"
+              "gp": 6,
+              "sv": 72,
+              "svp": "0.818",
+              "gaa": "2.41",
+              "ga": 16
             }
           }
         ]
@@ -870,10 +881,10 @@
             "gamertag": "The_Duck__",
             "lgUserId": 71046,
             "stats": {
-              "gp": 3,
-              "g": 2,
-              "a": 0,
-              "pts": 2
+              "gp": 6,
+              "g": 6,
+              "a": 4,
+              "pts": 10
             }
           },
           {
@@ -881,10 +892,10 @@
             "gamertag": "LIL_Dawso",
             "lgUserId": 76626,
             "stats": {
-              "gp": 3,
-              "g": 6,
-              "a": 6,
-              "pts": 12
+              "gp": 6,
+              "g": 9,
+              "a": 9,
+              "pts": 18
             }
           },
           {
@@ -892,10 +903,10 @@
             "gamertag": "lxbiz",
             "lgUserId": 76368,
             "stats": {
-              "gp": 3,
-              "g": 3,
-              "a": 10,
-              "pts": 13
+              "gp": 6,
+              "g": 4,
+              "a": 14,
+              "pts": 18
             }
           },
           {
@@ -903,7 +914,7 @@
             "gamertag": "imona_plain",
             "lgUserId": 17569,
             "stats": {
-              "gp": 3,
+              "gp": 6,
               "g": 0,
               "a": 2,
               "pts": 2
@@ -914,16 +925,23 @@
             "gamertag": "D1ggy420",
             "lgUserId": 28996,
             "stats": {
-              "gp": 3,
+              "gp": 6,
               "g": 0,
-              "a": 0,
-              "pts": 0
+              "a": 1,
+              "pts": 1
             }
           },
           {
             "position": "G",
             "gamertag": "Butcher73_Qc",
-            "lgUserId": 40257
+            "lgUserId": 40257,
+            "stats": {
+              "gp": 3,
+              "sv": 45,
+              "svp": "0.833",
+              "gaa": "2.67",
+              "ga": 9
+            }
           }
         ]
       }
@@ -933,7 +951,7 @@
       "league": "WJHC",
       "label": "",
       "time": "21:00",
-      "statsLabel": "LG World Juniors · Week 1",
+      "statsLabel": "LG World Juniors · through Nov 29",
       "posted": true,
       "away": {
         "id": 342,
@@ -944,10 +962,10 @@
             "gamertag": "YaDayz-_-",
             "lgUserId": 40771,
             "stats": {
-              "gp": 3,
-              "g": 3,
-              "a": 7,
-              "pts": 10
+              "gp": 6,
+              "g": 8,
+              "a": 9,
+              "pts": 17
             }
           },
           {
@@ -955,10 +973,10 @@
             "gamertag": "Blake1288",
             "lgUserId": 57392,
             "stats": {
-              "gp": 3,
-              "g": 2,
-              "a": 2,
-              "pts": 4
+              "gp": 6,
+              "g": 3,
+              "a": 7,
+              "pts": 10
             }
           },
           {
@@ -966,10 +984,10 @@
             "gamertag": "Bolts4Six",
             "lgUserId": 48349,
             "stats": {
-              "gp": 3,
-              "g": 4,
-              "a": 5,
-              "pts": 9
+              "gp": 6,
+              "g": 7,
+              "a": 9,
+              "pts": 16
             }
           },
           {
@@ -977,10 +995,10 @@
             "gamertag": "Bignbeefy_jay",
             "lgUserId": 76477,
             "stats": {
-              "gp": 3,
+              "gp": 6,
               "g": 1,
-              "a": 2,
-              "pts": 3
+              "a": 4,
+              "pts": 5
             }
           },
           {
@@ -988,10 +1006,10 @@
             "gamertag": "Kenabik",
             "lgUserId": 80426,
             "stats": {
-              "gp": 3,
+              "gp": 6,
               "g": 0,
-              "a": 4,
-              "pts": 4
+              "a": 6,
+              "pts": 6
             }
           },
           {
@@ -999,10 +1017,11 @@
             "gamertag": "blackbelt5693",
             "lgUserId": 33400,
             "stats": {
-              "gp": 3,
-              "sv": 52,
-              "svp": "0.754",
-              "gaa": "5.03"
+              "gp": 6,
+              "sv": 120,
+              "svp": "0.789",
+              "gaa": "4.69",
+              "ga": 32
             }
           }
         ]
@@ -1016,10 +1035,10 @@
             "gamertag": "ROMAN95",
             "lgUserId": 28479,
             "stats": {
-              "gp": 3,
-              "g": 2,
-              "a": 5,
-              "pts": 7
+              "gp": 6,
+              "g": 5,
+              "a": 7,
+              "pts": 12
             }
           },
           {
@@ -1027,10 +1046,10 @@
             "gamertag": "Scrueyouhippy",
             "lgUserId": 17277,
             "stats": {
-              "gp": 3,
-              "g": 4,
-              "a": 4,
-              "pts": 8
+              "gp": 6,
+              "g": 6,
+              "a": 7,
+              "pts": 13
             }
           },
           {
@@ -1038,10 +1057,10 @@
             "gamertag": "SoulinHockey",
             "lgUserId": 58615,
             "stats": {
-              "gp": 3,
-              "g": 4,
-              "a": 4,
-              "pts": 8
+              "gp": 6,
+              "g": 7,
+              "a": 7,
+              "pts": 14
             }
           },
           {
@@ -1049,10 +1068,10 @@
             "gamertag": "GR1ZZI03I",
             "lgUserId": 12849,
             "stats": {
-              "gp": 3,
+              "gp": 6,
               "g": 0,
-              "a": 4,
-              "pts": 4
+              "a": 8,
+              "pts": 8
             }
           },
           {
@@ -1060,10 +1079,10 @@
             "gamertag": "Psych_Funk19",
             "lgUserId": 31711,
             "stats": {
-              "gp": 3,
+              "gp": 6,
               "g": 0,
-              "a": 2,
-              "pts": 2
+              "a": 5,
+              "pts": 5
             }
           },
           {
@@ -1071,10 +1090,11 @@
             "gamertag": "nothargi4200",
             "lgUserId": 79505,
             "stats": {
-              "gp": 3,
-              "sv": 35,
-              "svp": "0.833",
-              "gaa": "2.33"
+              "gp": 6,
+              "sv": 68,
+              "svp": "0.829",
+              "gaa": "2.05",
+              "ga": 14
             }
           }
         ]
@@ -1085,7 +1105,7 @@
       "league": "WJHC",
       "label": "",
       "time": "21:00",
-      "statsLabel": "LG World Juniors · Week 1",
+      "statsLabel": "LG World Juniors · through Nov 29",
       "posted": true,
       "away": {
         "id": 344,
@@ -1096,10 +1116,10 @@
             "gamertag": "xGonyou",
             "lgUserId": 26592,
             "stats": {
-              "gp": 4,
-              "g": 8,
-              "a": 6,
-              "pts": 14
+              "gp": 6,
+              "g": 10,
+              "a": 10,
+              "pts": 20
             }
           },
           {
@@ -1107,10 +1127,10 @@
             "gamertag": "Trey I67I",
             "lgUserId": 46265,
             "stats": {
-              "gp": 4,
-              "g": 3,
+              "gp": 6,
+              "g": 9,
               "a": 8,
-              "pts": 11
+              "pts": 17
             }
           },
           {
@@ -1118,10 +1138,10 @@
             "gamertag": "xMecciah",
             "lgUserId": 28706,
             "stats": {
-              "gp": 4,
-              "g": 7,
-              "a": 8,
-              "pts": 15
+              "gp": 6,
+              "g": 10,
+              "a": 12,
+              "pts": 22
             }
           },
           {
@@ -1129,10 +1149,10 @@
             "gamertag": "Evildoink666",
             "lgUserId": 27251,
             "stats": {
-              "gp": 3,
+              "gp": 6,
               "g": 0,
-              "a": 1,
-              "pts": 1
+              "a": 3,
+              "pts": 3
             }
           },
           {
@@ -1140,10 +1160,10 @@
             "gamertag": "STL TopShelf",
             "lgUserId": 16056,
             "stats": {
-              "gp": 4,
+              "gp": 6,
               "g": 0,
-              "a": 4,
-              "pts": 4
+              "a": 6,
+              "pts": 6
             }
           },
           {
@@ -1151,10 +1171,11 @@
             "gamertag": "Lett m3 c00k",
             "lgUserId": 32449,
             "stats": {
-              "gp": 6,
-              "sv": 87,
-              "svp": "0.906",
-              "gaa": "1.45"
+              "gp": 9,
+              "sv": 132,
+              "svp": "0.880",
+              "gaa": "1.95",
+              "ga": 18
             }
           }
         ]
@@ -1168,10 +1189,10 @@
             "gamertag": "Ms Jaleel",
             "lgUserId": 79506,
             "stats": {
-              "gp": 3,
-              "g": 8,
-              "a": 4,
-              "pts": 12
+              "gp": 6,
+              "g": 12,
+              "a": 7,
+              "pts": 19
             }
           },
           {
@@ -1179,10 +1200,10 @@
             "gamertag": "NHL JL 13",
             "lgUserId": 4837,
             "stats": {
-              "gp": 3,
-              "g": 6,
-              "a": 4,
-              "pts": 10
+              "gp": 6,
+              "g": 8,
+              "a": 9,
+              "pts": 17
             }
           },
           {
@@ -1190,10 +1211,10 @@
             "gamertag": "PrOdIgYx8",
             "lgUserId": 5737,
             "stats": {
-              "gp": 3,
-              "g": 1,
-              "a": 12,
-              "pts": 13
+              "gp": 6,
+              "g": 3,
+              "a": 17,
+              "pts": 20
             }
           },
           {
@@ -1201,10 +1222,10 @@
             "gamertag": "KeeeFe",
             "lgUserId": 49022,
             "stats": {
-              "gp": 3,
+              "gp": 6,
               "g": 0,
-              "a": 3,
-              "pts": 3
+              "a": 4,
+              "pts": 4
             }
           },
           {
@@ -1212,7 +1233,7 @@
             "gamertag": "KingMilot19",
             "lgUserId": 78979,
             "stats": {
-              "gp": 3,
+              "gp": 6,
               "g": 0,
               "a": 6,
               "pts": 6
@@ -1223,10 +1244,11 @@
             "gamertag": "mrslicerx",
             "lgUserId": 79342,
             "stats": {
-              "gp": 6,
-              "sv": 55,
-              "svp": "0.797",
-              "gaa": "2.22"
+              "gp": 9,
+              "sv": 86,
+              "svp": "0.775",
+              "gaa": "2.58",
+              "ga": 25
             }
           }
         ]
@@ -1237,7 +1259,7 @@
       "league": "WJHC",
       "label": "",
       "time": "21:00",
-      "statsLabel": "LG World Juniors · Week 1",
+      "statsLabel": "LG World Juniors · through Nov 29",
       "posted": true,
       "away": {
         "id": 345,
@@ -1248,10 +1270,10 @@
             "gamertag": "MrNoOvO",
             "lgUserId": 61564,
             "stats": {
-              "gp": 3,
-              "g": 9,
-              "a": 5,
-              "pts": 14
+              "gp": 6,
+              "g": 13,
+              "a": 12,
+              "pts": 25
             }
           },
           {
@@ -1259,10 +1281,10 @@
             "gamertag": "Kxprizovvv",
             "lgUserId": 77256,
             "stats": {
-              "gp": 3,
-              "g": 4,
-              "a": 7,
-              "pts": 11
+              "gp": 6,
+              "g": 8,
+              "a": 14,
+              "pts": 22
             }
           },
           {
@@ -1270,10 +1292,10 @@
             "gamertag": "Gullyrr",
             "lgUserId": 79521,
             "stats": {
-              "gp": 3,
-              "g": 4,
-              "a": 11,
-              "pts": 15
+              "gp": 6,
+              "g": 10,
+              "a": 13,
+              "pts": 23
             }
           },
           {
@@ -1281,10 +1303,10 @@
             "gamertag": "VYX1627",
             "lgUserId": 70598,
             "stats": {
-              "gp": 3,
+              "gp": 6,
               "g": 0,
-              "a": 1,
-              "pts": 1
+              "a": 3,
+              "pts": 3
             }
           },
           {
@@ -1292,10 +1314,10 @@
             "gamertag": "Koldex Bands",
             "lgUserId": 79440,
             "stats": {
-              "gp": 3,
+              "gp": 6,
               "g": 1,
-              "a": 5,
-              "pts": 6
+              "a": 9,
+              "pts": 10
             }
           },
           {
@@ -1303,10 +1325,11 @@
             "gamertag": "Borat_Sagdiyev94",
             "lgUserId": 78792,
             "stats": {
-              "gp": 3,
-              "sv": 45,
-              "svp": "0.804",
-              "gaa": "3.56"
+              "gp": 6,
+              "sv": 70,
+              "svp": "0.795",
+              "gaa": "2.94",
+              "ga": 18
             }
           }
         ]
@@ -1318,17 +1341,23 @@
           {
             "position": "LW",
             "gamertag": "BigSchmant",
-            "lgUserId": 76473
+            "lgUserId": 76473,
+            "stats": {
+              "gp": 3,
+              "g": 4,
+              "a": 2,
+              "pts": 6
+            }
           },
           {
             "position": "C",
             "gamertag": "Obama Lamb",
             "lgUserId": 16535,
             "stats": {
-              "gp": 3,
-              "g": 1,
-              "a": 3,
-              "pts": 4
+              "gp": 6,
+              "g": 2,
+              "a": 6,
+              "pts": 8
             }
           },
           {
@@ -1336,10 +1365,10 @@
             "gamertag": "xRisty 29",
             "lgUserId": 68223,
             "stats": {
-              "gp": 3,
-              "g": 3,
-              "a": 3,
-              "pts": 6
+              "gp": 6,
+              "g": 4,
+              "a": 8,
+              "pts": 12
             }
           },
           {
@@ -1347,7 +1376,7 @@
             "gamertag": "micleross",
             "lgUserId": 77621,
             "stats": {
-              "gp": 3,
+              "gp": 6,
               "g": 0,
               "a": 3,
               "pts": 3
@@ -1356,17 +1385,24 @@
           {
             "position": "RD",
             "gamertag": "pulse4k",
-            "lgUserId": 80377
+            "lgUserId": 80377,
+            "stats": {
+              "gp": 3,
+              "g": 1,
+              "a": 2,
+              "pts": 3
+            }
           },
           {
             "position": "G",
             "gamertag": "RAMER5440",
             "lgUserId": 76522,
             "stats": {
-              "gp": 6,
-              "sv": 71,
-              "svp": "0.732",
-              "gaa": "4.16"
+              "gp": 9,
+              "sv": 126,
+              "svp": "0.778",
+              "gaa": "3.77",
+              "ga": 36
             }
           }
         ]
@@ -1377,7 +1413,7 @@
       "league": "WJHC",
       "label": "",
       "time": "21:35",
-      "statsLabel": "LG World Juniors · Week 1",
+      "statsLabel": "LG World Juniors · through Nov 29",
       "posted": true,
       "away": {
         "id": 342,
@@ -1388,10 +1424,10 @@
             "gamertag": "YaDayz-_-",
             "lgUserId": 40771,
             "stats": {
-              "gp": 3,
-              "g": 3,
-              "a": 7,
-              "pts": 10
+              "gp": 6,
+              "g": 8,
+              "a": 9,
+              "pts": 17
             }
           },
           {
@@ -1399,10 +1435,10 @@
             "gamertag": "Blake1288",
             "lgUserId": 57392,
             "stats": {
-              "gp": 3,
-              "g": 2,
-              "a": 2,
-              "pts": 4
+              "gp": 6,
+              "g": 3,
+              "a": 7,
+              "pts": 10
             }
           },
           {
@@ -1410,10 +1446,10 @@
             "gamertag": "Bolts4Six",
             "lgUserId": 48349,
             "stats": {
-              "gp": 3,
-              "g": 4,
-              "a": 5,
-              "pts": 9
+              "gp": 6,
+              "g": 7,
+              "a": 9,
+              "pts": 16
             }
           },
           {
@@ -1421,10 +1457,10 @@
             "gamertag": "Bignbeefy_jay",
             "lgUserId": 76477,
             "stats": {
-              "gp": 3,
+              "gp": 6,
               "g": 1,
-              "a": 2,
-              "pts": 3
+              "a": 4,
+              "pts": 5
             }
           },
           {
@@ -1432,10 +1468,10 @@
             "gamertag": "Kenabik",
             "lgUserId": 80426,
             "stats": {
-              "gp": 3,
+              "gp": 6,
               "g": 0,
-              "a": 4,
-              "pts": 4
+              "a": 6,
+              "pts": 6
             }
           },
           {
@@ -1443,10 +1479,11 @@
             "gamertag": "blackbelt5693",
             "lgUserId": 33400,
             "stats": {
-              "gp": 3,
-              "sv": 52,
-              "svp": "0.754",
-              "gaa": "5.03"
+              "gp": 6,
+              "sv": 120,
+              "svp": "0.789",
+              "gaa": "4.69",
+              "ga": 32
             }
           }
         ]
@@ -1460,10 +1497,10 @@
             "gamertag": "xGonyou",
             "lgUserId": 26592,
             "stats": {
-              "gp": 4,
-              "g": 8,
-              "a": 6,
-              "pts": 14
+              "gp": 6,
+              "g": 10,
+              "a": 10,
+              "pts": 20
             }
           },
           {
@@ -1471,10 +1508,10 @@
             "gamertag": "Trey I67I",
             "lgUserId": 46265,
             "stats": {
-              "gp": 4,
-              "g": 3,
+              "gp": 6,
+              "g": 9,
               "a": 8,
-              "pts": 11
+              "pts": 17
             }
           },
           {
@@ -1482,10 +1519,10 @@
             "gamertag": "xMecciah",
             "lgUserId": 28706,
             "stats": {
-              "gp": 4,
-              "g": 7,
-              "a": 8,
-              "pts": 15
+              "gp": 6,
+              "g": 10,
+              "a": 12,
+              "pts": 22
             }
           },
           {
@@ -1493,10 +1530,10 @@
             "gamertag": "Evildoink666",
             "lgUserId": 27251,
             "stats": {
-              "gp": 3,
+              "gp": 6,
               "g": 0,
-              "a": 1,
-              "pts": 1
+              "a": 3,
+              "pts": 3
             }
           },
           {
@@ -1504,10 +1541,10 @@
             "gamertag": "STL TopShelf",
             "lgUserId": 16056,
             "stats": {
-              "gp": 4,
+              "gp": 6,
               "g": 0,
-              "a": 4,
-              "pts": 4
+              "a": 6,
+              "pts": 6
             }
           },
           {
@@ -1515,10 +1552,11 @@
             "gamertag": "Lett m3 c00k",
             "lgUserId": 32449,
             "stats": {
-              "gp": 6,
-              "sv": 87,
-              "svp": "0.906",
-              "gaa": "1.45"
+              "gp": 9,
+              "sv": 132,
+              "svp": "0.880",
+              "gaa": "1.95",
+              "ga": 18
             }
           }
         ]
@@ -1529,7 +1567,7 @@
       "league": "WJHC",
       "label": "",
       "time": "21:35",
-      "statsLabel": "LG World Juniors · Week 1",
+      "statsLabel": "LG World Juniors · through Nov 29",
       "posted": true,
       "away": {
         "id": 341,
@@ -1538,17 +1576,23 @@
           {
             "position": "LW",
             "gamertag": "BigSchmant",
-            "lgUserId": 76473
+            "lgUserId": 76473,
+            "stats": {
+              "gp": 3,
+              "g": 4,
+              "a": 2,
+              "pts": 6
+            }
           },
           {
             "position": "C",
             "gamertag": "Obama Lamb",
             "lgUserId": 16535,
             "stats": {
-              "gp": 3,
-              "g": 1,
-              "a": 3,
-              "pts": 4
+              "gp": 6,
+              "g": 2,
+              "a": 6,
+              "pts": 8
             }
           },
           {
@@ -1556,10 +1600,10 @@
             "gamertag": "xRisty 29",
             "lgUserId": 68223,
             "stats": {
-              "gp": 3,
-              "g": 3,
-              "a": 3,
-              "pts": 6
+              "gp": 6,
+              "g": 4,
+              "a": 8,
+              "pts": 12
             }
           },
           {
@@ -1567,7 +1611,7 @@
             "gamertag": "micleross",
             "lgUserId": 77621,
             "stats": {
-              "gp": 3,
+              "gp": 6,
               "g": 0,
               "a": 3,
               "pts": 3
@@ -1576,17 +1620,24 @@
           {
             "position": "RD",
             "gamertag": "pulse4k",
-            "lgUserId": 80377
+            "lgUserId": 80377,
+            "stats": {
+              "gp": 3,
+              "g": 1,
+              "a": 2,
+              "pts": 3
+            }
           },
           {
             "position": "G",
             "gamertag": "RAMER5440",
             "lgUserId": 76522,
             "stats": {
-              "gp": 6,
-              "sv": 71,
-              "svp": "0.732",
-              "gaa": "4.16"
+              "gp": 9,
+              "sv": 126,
+              "svp": "0.778",
+              "gaa": "3.77",
+              "ga": 36
             }
           }
         ]
@@ -1600,10 +1651,10 @@
             "gamertag": "DirtyDuragz",
             "lgUserId": 62521,
             "stats": {
-              "gp": 3,
-              "g": 8,
-              "a": 4,
-              "pts": 12
+              "gp": 6,
+              "g": 11,
+              "a": 8,
+              "pts": 19
             }
           },
           {
@@ -1611,10 +1662,10 @@
             "gamertag": "En3rgetixCave",
             "lgUserId": 69835,
             "stats": {
-              "gp": 3,
-              "g": 3,
-              "a": 5,
-              "pts": 8
+              "gp": 6,
+              "g": 6,
+              "a": 10,
+              "pts": 16
             }
           },
           {
@@ -1622,10 +1673,10 @@
             "gamertag": "DanTarrant91",
             "lgUserId": 62089,
             "stats": {
-              "gp": 3,
-              "g": 4,
-              "a": 7,
-              "pts": 11
+              "gp": 6,
+              "g": 8,
+              "a": 10,
+              "pts": 18
             }
           },
           {
@@ -1633,10 +1684,10 @@
             "gamertag": "A_Bomb2713",
             "lgUserId": 79580,
             "stats": {
-              "gp": 3,
+              "gp": 6,
               "g": 1,
-              "a": 0,
-              "pts": 1
+              "a": 2,
+              "pts": 3
             }
           },
           {
@@ -1644,10 +1695,10 @@
             "gamertag": "DaFannMann",
             "lgUserId": 73963,
             "stats": {
-              "gp": 3,
+              "gp": 6,
               "g": 1,
-              "a": 5,
-              "pts": 6
+              "a": 8,
+              "pts": 9
             }
           },
           {
@@ -1655,10 +1706,11 @@
             "gamertag": "Bumpregion",
             "lgUserId": 81308,
             "stats": {
-              "gp": 3,
-              "sv": 37,
-              "svp": "0.881",
-              "gaa": "1.57"
+              "gp": 6,
+              "sv": 72,
+              "svp": "0.818",
+              "gaa": "2.41",
+              "ga": 16
             }
           }
         ]
@@ -1669,7 +1721,7 @@
       "league": "WJHC",
       "label": "",
       "time": "21:35",
-      "statsLabel": "LG World Juniors · Week 1",
+      "statsLabel": "LG World Juniors · through Nov 29",
       "posted": true,
       "away": {
         "id": 343,
@@ -1680,10 +1732,10 @@
             "gamertag": "ROMAN95",
             "lgUserId": 28479,
             "stats": {
-              "gp": 3,
-              "g": 2,
-              "a": 5,
-              "pts": 7
+              "gp": 6,
+              "g": 5,
+              "a": 7,
+              "pts": 12
             }
           },
           {
@@ -1691,10 +1743,10 @@
             "gamertag": "Scrueyouhippy",
             "lgUserId": 17277,
             "stats": {
-              "gp": 3,
-              "g": 4,
-              "a": 4,
-              "pts": 8
+              "gp": 6,
+              "g": 6,
+              "a": 7,
+              "pts": 13
             }
           },
           {
@@ -1702,10 +1754,10 @@
             "gamertag": "SoulinHockey",
             "lgUserId": 58615,
             "stats": {
-              "gp": 3,
-              "g": 4,
-              "a": 4,
-              "pts": 8
+              "gp": 6,
+              "g": 7,
+              "a": 7,
+              "pts": 14
             }
           },
           {
@@ -1713,10 +1765,10 @@
             "gamertag": "GR1ZZI03I",
             "lgUserId": 12849,
             "stats": {
-              "gp": 3,
+              "gp": 6,
               "g": 0,
-              "a": 4,
-              "pts": 4
+              "a": 8,
+              "pts": 8
             }
           },
           {
@@ -1724,10 +1776,10 @@
             "gamertag": "Psych_Funk19",
             "lgUserId": 31711,
             "stats": {
-              "gp": 3,
+              "gp": 6,
               "g": 0,
-              "a": 2,
-              "pts": 2
+              "a": 5,
+              "pts": 5
             }
           },
           {
@@ -1735,10 +1787,11 @@
             "gamertag": "nothargi4200",
             "lgUserId": 79505,
             "stats": {
-              "gp": 3,
-              "sv": 35,
-              "svp": "0.833",
-              "gaa": "2.33"
+              "gp": 6,
+              "sv": 68,
+              "svp": "0.829",
+              "gaa": "2.05",
+              "ga": 14
             }
           }
         ]
@@ -1752,10 +1805,10 @@
             "gamertag": "Ms Jaleel",
             "lgUserId": 79506,
             "stats": {
-              "gp": 3,
-              "g": 8,
-              "a": 4,
-              "pts": 12
+              "gp": 6,
+              "g": 12,
+              "a": 7,
+              "pts": 19
             }
           },
           {
@@ -1763,10 +1816,10 @@
             "gamertag": "NHL JL 13",
             "lgUserId": 4837,
             "stats": {
-              "gp": 3,
-              "g": 6,
-              "a": 4,
-              "pts": 10
+              "gp": 6,
+              "g": 8,
+              "a": 9,
+              "pts": 17
             }
           },
           {
@@ -1774,10 +1827,10 @@
             "gamertag": "PrOdIgYx8",
             "lgUserId": 5737,
             "stats": {
-              "gp": 3,
-              "g": 1,
-              "a": 12,
-              "pts": 13
+              "gp": 6,
+              "g": 3,
+              "a": 17,
+              "pts": 20
             }
           },
           {
@@ -1785,10 +1838,10 @@
             "gamertag": "KeeeFe",
             "lgUserId": 49022,
             "stats": {
-              "gp": 3,
+              "gp": 6,
               "g": 0,
-              "a": 3,
-              "pts": 3
+              "a": 4,
+              "pts": 4
             }
           },
           {
@@ -1796,7 +1849,7 @@
             "gamertag": "KingMilot19",
             "lgUserId": 78979,
             "stats": {
-              "gp": 3,
+              "gp": 6,
               "g": 0,
               "a": 6,
               "pts": 6
@@ -1807,10 +1860,11 @@
             "gamertag": "mrslicerx",
             "lgUserId": 79342,
             "stats": {
-              "gp": 6,
-              "sv": 55,
-              "svp": "0.797",
-              "gaa": "2.22"
+              "gp": 9,
+              "sv": 86,
+              "svp": "0.775",
+              "gaa": "2.58",
+              "ga": 25
             }
           }
         ]
@@ -1821,7 +1875,7 @@
       "league": "WJHC",
       "label": "",
       "time": "21:35",
-      "statsLabel": "LG World Juniors · Week 1",
+      "statsLabel": "LG World Juniors · through Nov 29",
       "posted": true,
       "away": {
         "id": 1079,
@@ -1832,10 +1886,10 @@
             "gamertag": "The_Duck__",
             "lgUserId": 71046,
             "stats": {
-              "gp": 3,
-              "g": 2,
-              "a": 0,
-              "pts": 2
+              "gp": 6,
+              "g": 6,
+              "a": 4,
+              "pts": 10
             }
           },
           {
@@ -1843,10 +1897,10 @@
             "gamertag": "LIL_Dawso",
             "lgUserId": 76626,
             "stats": {
-              "gp": 3,
-              "g": 6,
-              "a": 6,
-              "pts": 12
+              "gp": 6,
+              "g": 9,
+              "a": 9,
+              "pts": 18
             }
           },
           {
@@ -1854,10 +1908,10 @@
             "gamertag": "lxbiz",
             "lgUserId": 76368,
             "stats": {
-              "gp": 3,
-              "g": 3,
-              "a": 10,
-              "pts": 13
+              "gp": 6,
+              "g": 4,
+              "a": 14,
+              "pts": 18
             }
           },
           {
@@ -1865,7 +1919,7 @@
             "gamertag": "imona_plain",
             "lgUserId": 17569,
             "stats": {
-              "gp": 3,
+              "gp": 6,
               "g": 0,
               "a": 2,
               "pts": 2
@@ -1876,16 +1930,23 @@
             "gamertag": "D1ggy420",
             "lgUserId": 28996,
             "stats": {
-              "gp": 3,
+              "gp": 6,
               "g": 0,
-              "a": 0,
-              "pts": 0
+              "a": 1,
+              "pts": 1
             }
           },
           {
             "position": "G",
             "gamertag": "Butcher73_Qc",
-            "lgUserId": 40257
+            "lgUserId": 40257,
+            "stats": {
+              "gp": 3,
+              "sv": 45,
+              "svp": "0.833",
+              "gaa": "2.67",
+              "ga": 9
+            }
           }
         ]
       },
@@ -1898,10 +1959,10 @@
             "gamertag": "MrNoOvO",
             "lgUserId": 61564,
             "stats": {
-              "gp": 3,
-              "g": 9,
-              "a": 5,
-              "pts": 14
+              "gp": 6,
+              "g": 13,
+              "a": 12,
+              "pts": 25
             }
           },
           {
@@ -1909,10 +1970,10 @@
             "gamertag": "Kxprizovvv",
             "lgUserId": 77256,
             "stats": {
-              "gp": 3,
-              "g": 4,
-              "a": 7,
-              "pts": 11
+              "gp": 6,
+              "g": 8,
+              "a": 14,
+              "pts": 22
             }
           },
           {
@@ -1920,10 +1981,10 @@
             "gamertag": "Gullyrr",
             "lgUserId": 79521,
             "stats": {
-              "gp": 3,
-              "g": 4,
-              "a": 11,
-              "pts": 15
+              "gp": 6,
+              "g": 10,
+              "a": 13,
+              "pts": 23
             }
           },
           {
@@ -1931,10 +1992,10 @@
             "gamertag": "VYX1627",
             "lgUserId": 70598,
             "stats": {
-              "gp": 3,
+              "gp": 6,
               "g": 0,
-              "a": 1,
-              "pts": 1
+              "a": 3,
+              "pts": 3
             }
           },
           {
@@ -1942,10 +2003,10 @@
             "gamertag": "Koldex Bands",
             "lgUserId": 79440,
             "stats": {
-              "gp": 3,
+              "gp": 6,
               "g": 1,
-              "a": 5,
-              "pts": 6
+              "a": 9,
+              "pts": 10
             }
           },
           {
@@ -1953,10 +2014,11 @@
             "gamertag": "Borat_Sagdiyev94",
             "lgUserId": 78792,
             "stats": {
-              "gp": 3,
-              "sv": 45,
-              "svp": "0.804",
-              "gaa": "3.56"
+              "gp": 6,
+              "sv": 70,
+              "svp": "0.795",
+              "gaa": "2.94",
+              "ga": 18
             }
           }
         ]
@@ -1967,7 +2029,7 @@
       "league": "WJHC",
       "label": "",
       "time": "22:10",
-      "statsLabel": "LG World Juniors · Week 1",
+      "statsLabel": "LG World Juniors · through Nov 29",
       "posted": true,
       "away": {
         "id": 343,
@@ -1978,10 +2040,10 @@
             "gamertag": "ROMAN95",
             "lgUserId": 28479,
             "stats": {
-              "gp": 3,
-              "g": 2,
-              "a": 5,
-              "pts": 7
+              "gp": 6,
+              "g": 5,
+              "a": 7,
+              "pts": 12
             }
           },
           {
@@ -1989,10 +2051,10 @@
             "gamertag": "Scrueyouhippy",
             "lgUserId": 17277,
             "stats": {
-              "gp": 3,
-              "g": 4,
-              "a": 4,
-              "pts": 8
+              "gp": 6,
+              "g": 6,
+              "a": 7,
+              "pts": 13
             }
           },
           {
@@ -2000,10 +2062,10 @@
             "gamertag": "SoulinHockey",
             "lgUserId": 58615,
             "stats": {
-              "gp": 3,
-              "g": 4,
-              "a": 4,
-              "pts": 8
+              "gp": 6,
+              "g": 7,
+              "a": 7,
+              "pts": 14
             }
           },
           {
@@ -2011,10 +2073,10 @@
             "gamertag": "GR1ZZI03I",
             "lgUserId": 12849,
             "stats": {
-              "gp": 3,
+              "gp": 6,
               "g": 0,
-              "a": 4,
-              "pts": 4
+              "a": 8,
+              "pts": 8
             }
           },
           {
@@ -2022,10 +2084,10 @@
             "gamertag": "Psych_Funk19",
             "lgUserId": 31711,
             "stats": {
-              "gp": 3,
+              "gp": 6,
               "g": 0,
-              "a": 2,
-              "pts": 2
+              "a": 5,
+              "pts": 5
             }
           },
           {
@@ -2033,10 +2095,11 @@
             "gamertag": "nothargi4200",
             "lgUserId": 79505,
             "stats": {
-              "gp": 3,
-              "sv": 35,
-              "svp": "0.833",
-              "gaa": "2.33"
+              "gp": 6,
+              "sv": 68,
+              "svp": "0.829",
+              "gaa": "2.05",
+              "ga": 14
             }
           }
         ]
@@ -2048,17 +2111,23 @@
           {
             "position": "LW",
             "gamertag": "BigSchmant",
-            "lgUserId": 76473
+            "lgUserId": 76473,
+            "stats": {
+              "gp": 3,
+              "g": 4,
+              "a": 2,
+              "pts": 6
+            }
           },
           {
             "position": "C",
             "gamertag": "Obama Lamb",
             "lgUserId": 16535,
             "stats": {
-              "gp": 3,
-              "g": 1,
-              "a": 3,
-              "pts": 4
+              "gp": 6,
+              "g": 2,
+              "a": 6,
+              "pts": 8
             }
           },
           {
@@ -2066,10 +2135,10 @@
             "gamertag": "xRisty 29",
             "lgUserId": 68223,
             "stats": {
-              "gp": 3,
-              "g": 3,
-              "a": 3,
-              "pts": 6
+              "gp": 6,
+              "g": 4,
+              "a": 8,
+              "pts": 12
             }
           },
           {
@@ -2077,7 +2146,7 @@
             "gamertag": "micleross",
             "lgUserId": 77621,
             "stats": {
-              "gp": 3,
+              "gp": 6,
               "g": 0,
               "a": 3,
               "pts": 3
@@ -2086,17 +2155,24 @@
           {
             "position": "RD",
             "gamertag": "pulse4k",
-            "lgUserId": 80377
+            "lgUserId": 80377,
+            "stats": {
+              "gp": 3,
+              "g": 1,
+              "a": 2,
+              "pts": 3
+            }
           },
           {
             "position": "G",
             "gamertag": "RAMER5440",
             "lgUserId": 76522,
             "stats": {
-              "gp": 6,
-              "sv": 71,
-              "svp": "0.732",
-              "gaa": "4.16"
+              "gp": 9,
+              "sv": 126,
+              "svp": "0.778",
+              "gaa": "3.77",
+              "ga": 36
             }
           }
         ]
@@ -2107,7 +2183,7 @@
       "league": "WJHC",
       "label": "",
       "time": "22:10",
-      "statsLabel": "LG World Juniors · Week 1",
+      "statsLabel": "LG World Juniors · through Nov 29",
       "posted": true,
       "away": {
         "id": 345,
@@ -2118,10 +2194,10 @@
             "gamertag": "MrNoOvO",
             "lgUserId": 61564,
             "stats": {
-              "gp": 3,
-              "g": 9,
-              "a": 5,
-              "pts": 14
+              "gp": 6,
+              "g": 13,
+              "a": 12,
+              "pts": 25
             }
           },
           {
@@ -2129,10 +2205,10 @@
             "gamertag": "Kxprizovvv",
             "lgUserId": 77256,
             "stats": {
-              "gp": 3,
-              "g": 4,
-              "a": 7,
-              "pts": 11
+              "gp": 6,
+              "g": 8,
+              "a": 14,
+              "pts": 22
             }
           },
           {
@@ -2140,10 +2216,10 @@
             "gamertag": "Gullyrr",
             "lgUserId": 79521,
             "stats": {
-              "gp": 3,
-              "g": 4,
-              "a": 11,
-              "pts": 15
+              "gp": 6,
+              "g": 10,
+              "a": 13,
+              "pts": 23
             }
           },
           {
@@ -2151,10 +2227,10 @@
             "gamertag": "VYX1627",
             "lgUserId": 70598,
             "stats": {
-              "gp": 3,
+              "gp": 6,
               "g": 0,
-              "a": 1,
-              "pts": 1
+              "a": 3,
+              "pts": 3
             }
           },
           {
@@ -2162,10 +2238,10 @@
             "gamertag": "Koldex Bands",
             "lgUserId": 79440,
             "stats": {
-              "gp": 3,
+              "gp": 6,
               "g": 1,
-              "a": 5,
-              "pts": 6
+              "a": 9,
+              "pts": 10
             }
           },
           {
@@ -2173,10 +2249,11 @@
             "gamertag": "Borat_Sagdiyev94",
             "lgUserId": 78792,
             "stats": {
-              "gp": 3,
-              "sv": 45,
-              "svp": "0.804",
-              "gaa": "3.56"
+              "gp": 6,
+              "sv": 70,
+              "svp": "0.795",
+              "gaa": "2.94",
+              "ga": 18
             }
           }
         ]
@@ -2190,10 +2267,10 @@
             "gamertag": "xGonyou",
             "lgUserId": 26592,
             "stats": {
-              "gp": 4,
-              "g": 8,
-              "a": 6,
-              "pts": 14
+              "gp": 6,
+              "g": 10,
+              "a": 10,
+              "pts": 20
             }
           },
           {
@@ -2201,10 +2278,10 @@
             "gamertag": "Trey I67I",
             "lgUserId": 46265,
             "stats": {
-              "gp": 4,
-              "g": 3,
+              "gp": 6,
+              "g": 9,
               "a": 8,
-              "pts": 11
+              "pts": 17
             }
           },
           {
@@ -2212,10 +2289,10 @@
             "gamertag": "xMecciah",
             "lgUserId": 28706,
             "stats": {
-              "gp": 4,
-              "g": 7,
-              "a": 8,
-              "pts": 15
+              "gp": 6,
+              "g": 10,
+              "a": 12,
+              "pts": 22
             }
           },
           {
@@ -2223,10 +2300,10 @@
             "gamertag": "Evildoink666",
             "lgUserId": 27251,
             "stats": {
-              "gp": 3,
+              "gp": 6,
               "g": 0,
-              "a": 1,
-              "pts": 1
+              "a": 3,
+              "pts": 3
             }
           },
           {
@@ -2234,10 +2311,10 @@
             "gamertag": "STL TopShelf",
             "lgUserId": 16056,
             "stats": {
-              "gp": 4,
+              "gp": 6,
               "g": 0,
-              "a": 4,
-              "pts": 4
+              "a": 6,
+              "pts": 6
             }
           },
           {
@@ -2245,10 +2322,11 @@
             "gamertag": "Lett m3 c00k",
             "lgUserId": 32449,
             "stats": {
-              "gp": 6,
-              "sv": 87,
-              "svp": "0.906",
-              "gaa": "1.45"
+              "gp": 9,
+              "sv": 132,
+              "svp": "0.880",
+              "gaa": "1.95",
+              "ga": 18
             }
           }
         ]
@@ -2259,7 +2337,7 @@
       "league": "WJHC",
       "label": "",
       "time": "22:10",
-      "statsLabel": "LG World Juniors · Week 1",
+      "statsLabel": "LG World Juniors · through Nov 29",
       "posted": true,
       "away": {
         "id": 404,
@@ -2270,10 +2348,10 @@
             "gamertag": "DirtyDuragz",
             "lgUserId": 62521,
             "stats": {
-              "gp": 3,
-              "g": 8,
-              "a": 4,
-              "pts": 12
+              "gp": 6,
+              "g": 11,
+              "a": 8,
+              "pts": 19
             }
           },
           {
@@ -2281,10 +2359,10 @@
             "gamertag": "En3rgetixCave",
             "lgUserId": 69835,
             "stats": {
-              "gp": 3,
-              "g": 3,
-              "a": 5,
-              "pts": 8
+              "gp": 6,
+              "g": 6,
+              "a": 10,
+              "pts": 16
             }
           },
           {
@@ -2292,10 +2370,10 @@
             "gamertag": "DanTarrant91",
             "lgUserId": 62089,
             "stats": {
-              "gp": 3,
-              "g": 4,
-              "a": 7,
-              "pts": 11
+              "gp": 6,
+              "g": 8,
+              "a": 10,
+              "pts": 18
             }
           },
           {
@@ -2303,10 +2381,10 @@
             "gamertag": "A_Bomb2713",
             "lgUserId": 79580,
             "stats": {
-              "gp": 3,
+              "gp": 6,
               "g": 1,
-              "a": 0,
-              "pts": 1
+              "a": 2,
+              "pts": 3
             }
           },
           {
@@ -2314,10 +2392,10 @@
             "gamertag": "DaFannMann",
             "lgUserId": 73963,
             "stats": {
-              "gp": 3,
+              "gp": 6,
               "g": 1,
-              "a": 5,
-              "pts": 6
+              "a": 8,
+              "pts": 9
             }
           },
           {
@@ -2325,10 +2403,11 @@
             "gamertag": "Bumpregion",
             "lgUserId": 81308,
             "stats": {
-              "gp": 3,
-              "sv": 37,
-              "svp": "0.881",
-              "gaa": "1.57"
+              "gp": 6,
+              "sv": 72,
+              "svp": "0.818",
+              "gaa": "2.41",
+              "ga": 16
             }
           }
         ]
@@ -2342,10 +2421,10 @@
             "gamertag": "YaDayz-_-",
             "lgUserId": 40771,
             "stats": {
-              "gp": 3,
-              "g": 3,
-              "a": 7,
-              "pts": 10
+              "gp": 6,
+              "g": 8,
+              "a": 9,
+              "pts": 17
             }
           },
           {
@@ -2353,10 +2432,10 @@
             "gamertag": "Blake1288",
             "lgUserId": 57392,
             "stats": {
-              "gp": 3,
-              "g": 2,
-              "a": 2,
-              "pts": 4
+              "gp": 6,
+              "g": 3,
+              "a": 7,
+              "pts": 10
             }
           },
           {
@@ -2364,10 +2443,10 @@
             "gamertag": "Bolts4Six",
             "lgUserId": 48349,
             "stats": {
-              "gp": 3,
-              "g": 4,
-              "a": 5,
-              "pts": 9
+              "gp": 6,
+              "g": 7,
+              "a": 9,
+              "pts": 16
             }
           },
           {
@@ -2375,10 +2454,10 @@
             "gamertag": "Bignbeefy_jay",
             "lgUserId": 76477,
             "stats": {
-              "gp": 3,
+              "gp": 6,
               "g": 1,
-              "a": 2,
-              "pts": 3
+              "a": 4,
+              "pts": 5
             }
           },
           {
@@ -2386,10 +2465,10 @@
             "gamertag": "Kenabik",
             "lgUserId": 80426,
             "stats": {
-              "gp": 3,
+              "gp": 6,
               "g": 0,
-              "a": 4,
-              "pts": 4
+              "a": 6,
+              "pts": 6
             }
           },
           {
@@ -2397,10 +2476,11 @@
             "gamertag": "blackbelt5693",
             "lgUserId": 33400,
             "stats": {
-              "gp": 3,
-              "sv": 52,
-              "svp": "0.754",
-              "gaa": "5.03"
+              "gp": 6,
+              "sv": 120,
+              "svp": "0.789",
+              "gaa": "4.69",
+              "ga": 32
             }
           }
         ]
@@ -2411,7 +2491,7 @@
       "league": "WJHC",
       "label": "",
       "time": "22:10",
-      "statsLabel": "LG World Juniors · Week 1",
+      "statsLabel": "LG World Juniors · through Nov 29",
       "posted": true,
       "away": {
         "id": 532,
@@ -2422,10 +2502,10 @@
             "gamertag": "Ms Jaleel",
             "lgUserId": 79506,
             "stats": {
-              "gp": 3,
-              "g": 8,
-              "a": 4,
-              "pts": 12
+              "gp": 6,
+              "g": 12,
+              "a": 7,
+              "pts": 19
             }
           },
           {
@@ -2433,10 +2513,10 @@
             "gamertag": "NHL JL 13",
             "lgUserId": 4837,
             "stats": {
-              "gp": 3,
-              "g": 6,
-              "a": 4,
-              "pts": 10
+              "gp": 6,
+              "g": 8,
+              "a": 9,
+              "pts": 17
             }
           },
           {
@@ -2444,10 +2524,10 @@
             "gamertag": "PrOdIgYx8",
             "lgUserId": 5737,
             "stats": {
-              "gp": 3,
-              "g": 1,
-              "a": 12,
-              "pts": 13
+              "gp": 6,
+              "g": 3,
+              "a": 17,
+              "pts": 20
             }
           },
           {
@@ -2455,10 +2535,10 @@
             "gamertag": "KeeeFe",
             "lgUserId": 49022,
             "stats": {
-              "gp": 3,
+              "gp": 6,
               "g": 0,
-              "a": 3,
-              "pts": 3
+              "a": 4,
+              "pts": 4
             }
           },
           {
@@ -2466,7 +2546,7 @@
             "gamertag": "KingMilot19",
             "lgUserId": 78979,
             "stats": {
-              "gp": 3,
+              "gp": 6,
               "g": 0,
               "a": 6,
               "pts": 6
@@ -2477,10 +2557,11 @@
             "gamertag": "mrslicerx",
             "lgUserId": 79342,
             "stats": {
-              "gp": 6,
-              "sv": 55,
-              "svp": "0.797",
-              "gaa": "2.22"
+              "gp": 9,
+              "sv": 86,
+              "svp": "0.775",
+              "gaa": "2.58",
+              "ga": 25
             }
           }
         ]
@@ -2494,10 +2575,10 @@
             "gamertag": "The_Duck__",
             "lgUserId": 71046,
             "stats": {
-              "gp": 3,
-              "g": 2,
-              "a": 0,
-              "pts": 2
+              "gp": 6,
+              "g": 6,
+              "a": 4,
+              "pts": 10
             }
           },
           {
@@ -2505,10 +2586,10 @@
             "gamertag": "LIL_Dawso",
             "lgUserId": 76626,
             "stats": {
-              "gp": 3,
-              "g": 6,
-              "a": 6,
-              "pts": 12
+              "gp": 6,
+              "g": 9,
+              "a": 9,
+              "pts": 18
             }
           },
           {
@@ -2516,10 +2597,10 @@
             "gamertag": "lxbiz",
             "lgUserId": 76368,
             "stats": {
-              "gp": 3,
-              "g": 3,
-              "a": 10,
-              "pts": 13
+              "gp": 6,
+              "g": 4,
+              "a": 14,
+              "pts": 18
             }
           },
           {
@@ -2527,7 +2608,7 @@
             "gamertag": "imona_plain",
             "lgUserId": 17569,
             "stats": {
-              "gp": 3,
+              "gp": 6,
               "g": 0,
               "a": 2,
               "pts": 2
@@ -2538,16 +2619,23 @@
             "gamertag": "D1ggy420",
             "lgUserId": 28996,
             "stats": {
-              "gp": 3,
+              "gp": 6,
               "g": 0,
-              "a": 0,
-              "pts": 0
+              "a": 1,
+              "pts": 1
             }
           },
           {
             "position": "G",
             "gamertag": "Butcher73_Qc",
-            "lgUserId": 40257
+            "lgUserId": 40257,
+            "stats": {
+              "gp": 3,
+              "sv": 45,
+              "svp": "0.833",
+              "gaa": "2.67",
+              "ga": 9
+            }
           }
         ]
       }
