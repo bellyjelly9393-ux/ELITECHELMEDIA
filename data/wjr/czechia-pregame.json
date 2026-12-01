@@ -853,8 +853,71 @@
       "opponent": "Switzerland",
       "opponentId": 404,
       "source": "https://www.leaguegaming.com/forums/index.php?leaguegaming/league&action=league&page=game&gameid=923980",
-      "czech": [],
-      "away": []
+      "away": [
+        {
+          "position": "LW",
+          "gamertag": "II_Prxvoke_II",
+          "lgUserId": 20579
+        },
+        {
+          "position": "C",
+          "gamertag": "Jinglebells96",
+          "lgUserId": 42974
+        },
+        {
+          "position": "RW",
+          "gamertag": "Diamond_supply90",
+          "lgUserId": 29789
+        },
+        {
+          "position": "LD",
+          "gamertag": "Pxrekh",
+          "lgUserId": 62640
+        },
+        {
+          "position": "RD",
+          "gamertag": "mattd_55",
+          "lgUserId": 79499
+        },
+        {
+          "position": "G",
+          "gamertag": "EVO Volcano",
+          "lgUserId": 15980
+        }
+      ],
+      "czech": [
+        {
+          "position": "LW",
+          "gamertag": "l Setty l",
+          "lgUserId": 73707
+        },
+        {
+          "position": "C",
+          "gamertag": "Noahbroskii",
+          "lgUserId": 74156
+        },
+        {
+          "position": "RW",
+          "gamertag": "Bxbbzz",
+          "lgUserId": 73485
+        },
+        {
+          "position": "LD",
+          "gamertag": "ItzNoggin_",
+          "lgUserId": 33932
+        },
+        {
+          "position": "RD",
+          "gamertag": "MetroI72I",
+          "lgUserId": 77100
+        },
+        {
+          "position": "G",
+          "gamertag": "XxPASTRNAK88",
+          "lgUserId": 80604
+        }
+      ],
+      "lineupDate": "2026-12-01"
     },
     {
       "id": 923984,
@@ -863,8 +926,71 @@
       "opponent": "USA",
       "opponentId": 342,
       "source": "https://www.leaguegaming.com/forums/index.php?leaguegaming/league&action=league&page=game&gameid=923984",
-      "czech": [],
-      "away": []
+      "away": [
+        {
+          "position": "LW",
+          "gamertag": "httr2199",
+          "lgUserId": 80130
+        },
+        {
+          "position": "C",
+          "gamertag": "Hockeymike2344",
+          "lgUserId": 14916
+        },
+        {
+          "position": "RW",
+          "gamertag": "iSHOOTSfromDEEPS",
+          "lgUserId": 35886
+        },
+        {
+          "position": "LD",
+          "gamertag": "bostonsniper4t4",
+          "lgUserId": 51577
+        },
+        {
+          "position": "RD",
+          "gamertag": "Lane__55",
+          "lgUserId": 69665
+        },
+        {
+          "position": "G",
+          "gamertag": "Shrubbrother",
+          "lgUserId": 54633
+        }
+      ],
+      "czech": [
+        {
+          "position": "LW",
+          "gamertag": "l Setty l",
+          "lgUserId": 73707
+        },
+        {
+          "position": "C",
+          "gamertag": "Noahbroskii",
+          "lgUserId": 74156
+        },
+        {
+          "position": "RW",
+          "gamertag": "Bxbbzz",
+          "lgUserId": 73485
+        },
+        {
+          "position": "LD",
+          "gamertag": "ItzNoggin_",
+          "lgUserId": 33932
+        },
+        {
+          "position": "RD",
+          "gamertag": "MetroI72I",
+          "lgUserId": 77100
+        },
+        {
+          "position": "G",
+          "gamertag": "XxPASTRNAK88",
+          "lgUserId": 80604
+        }
+      ],
+      "lineupDate": "2026-12-01"
     },
     {
       "id": 923987,
@@ -873,8 +999,71 @@
       "opponent": "Sweden",
       "opponentId": 343,
       "source": "https://www.leaguegaming.com/forums/index.php?leaguegaming/league&action=league&page=game&gameid=923987",
-      "czech": [],
-      "away": []
+      "czech": [
+        {
+          "position": "LW",
+          "gamertag": "l Setty l",
+          "lgUserId": 73707
+        },
+        {
+          "position": "C",
+          "gamertag": "Noahbroskii",
+          "lgUserId": 74156
+        },
+        {
+          "position": "RW",
+          "gamertag": "Bxbbzz",
+          "lgUserId": 73485
+        },
+        {
+          "position": "LD",
+          "gamertag": "ItzNoggin_",
+          "lgUserId": 33932
+        },
+        {
+          "position": "RD",
+          "gamertag": "MetroI72I",
+          "lgUserId": 77100
+        },
+        {
+          "position": "G",
+          "gamertag": "XxPASTRNAK88",
+          "lgUserId": 80604
+        }
+      ],
+      "away": [
+        {
+          "position": "LW",
+          "gamertag": "MaximeQc",
+          "lgUserId": 60109
+        },
+        {
+          "position": "C",
+          "gamertag": "Lemmiwinks17",
+          "lgUserId": 68883
+        },
+        {
+          "position": "RW",
+          "gamertag": "Mxlsyy",
+          "lgUserId": 63186
+        },
+        {
+          "position": "LD",
+          "gamertag": "x78095",
+          "lgUserId": 79038
+        },
+        {
+          "position": "RD",
+          "gamertag": "ObliviousLAX",
+          "lgUserId": 23773
+        },
+        {
+          "position": "G",
+          "gamertag": "jasonx1755",
+          "lgUserId": 29364
+        }
+      ],
+      "lineupDate": "2026-12-01"
     },
     {
       "id": 923990,
