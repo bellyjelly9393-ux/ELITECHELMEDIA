@@ -5,6 +5,9 @@ const encryptedPack = require('./_lg3s-carbon-pack.cjs');
 
 const BASE = '/lg3s-gb/arena/';
 const CZECHIA_FIXTURE = /^(?:germany|usa|sweden|lg-[1-9]\d{0,9})$/;
+// Any World Juniors or LGCHL game for the public Live Hub (Carbon matchup mode). Viewer
+// passes only: no OBS program or staff preview links on this route.
+const MATCH_FIXTURE = /^(?:wjhc|lgchl)-[1-9]\d{0,9}$/;
 const COOKIE = '__Secure-ecmCarbon';
 const PREVIEW_TTL = 60 * 60;
 // Public Live Hub viewers get a short pregame-only pass for one Czechia matchup.
@@ -27,6 +30,7 @@ const CHANNEL_SCOPE = 'channel:wjhc-czechia';
 
 function sign(key, payload, fixture) {
   const context = fixture === CHANNEL_SCOPE ? 'ecm-carbon-access-v1:czechia-channel:wjhc-czechia:'
+    : fixture?.startsWith('match:') ? `ecm-carbon-access-v1:match:${fixture.slice(6)}:`
     : fixture ? `ecm-carbon-access-v1:czechia:${fixture}:` : 'ecm-carbon-access-v1:';
   return createHmac('sha256', key).update(context).update(payload).digest();
 }
@@ -47,7 +51,8 @@ function verify(key, token, fixture) {
 }
 
 function setCookie(res, purpose, token, seconds, fixture) {
-  const path = fixture ? `/czechia/arena/${fixture}/` : BASE;
+  const path = fixture?.startsWith('match:') ? `/carbon/match/${fixture.slice(6)}/`
+    : fixture ? `/czechia/arena/${fixture}/` : BASE;
   res.setHeader('Set-Cookie', `${COOKIE}-${purpose}=${token}; Path=${path}; Max-Age=${seconds}; Secure; HttpOnly; SameSite=Strict`);
 }
 
@@ -77,6 +82,45 @@ async function checkStaff(authorization) {
     membership.some(({ role }) => ['owner', 'gm', 'agm'].includes(role)) ? 200 : 403;
 }
 
+function serve(req, res, assets, asset) {
+  if (typeof asset !== 'string' || !Object.hasOwn(assets, asset)) return res.status(404).end();
+  const bytes = Buffer.from(assets[asset], 'base64');
+  res.setHeader('Content-Type', TYPES[extname(asset)]);
+  res.setHeader('Content-Length', bytes.length);
+  res.setHeader('Content-Security-Policy', "default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self'; connect-src 'self'; img-src 'self' data: blob:; frame-src 'self'; frame-ancestors 'self'; object-src 'none'; base-uri 'none'; form-action 'none'");
+  return res.status(200).end(req.method === 'HEAD' ? undefined : bytes);
+}
+
+// Public matchup route: a viewer pass for one game, then the broadcast files for it.
+async function matchup(req, res, asset, match) {
+  if (typeof match !== 'string' || !MATCH_FIXTURE.test(match) || req.query.fixture !== undefined) return res.status(404).end();
+  if (asset === 'broadcast.html' && (req.query.team !== 'match' || req.query.game !== match)) return res.status(404).end();
+  const exchange = asset === 'viewer-session';
+  if (exchange ? req.method !== 'POST' : !['GET', 'HEAD'].includes(req.method)) {
+    res.setHeader('Allow', exchange ? 'POST' : 'GET, HEAD');
+    return res.status(405).end();
+  }
+  const secret = process.env.ICEVISION_CARBON_KEY || '';
+  if (!/^[a-f0-9]{64}$/i.test(secret)) return res.status(503).end('Carbon Arena is unavailable.');
+  const key = Buffer.from(secret, 'hex');
+  const scope = 'match:' + match;
+  try {
+    if (exchange) {
+      if (req.headers['sec-fetch-site'] && req.headers['sec-fetch-site'] !== 'same-origin') return res.status(403).end();
+      files(key);
+      setCookie(res, 'viewer', issue(key, 'viewer', VIEWER_TTL, scope), VIEWER_TTL, scope);
+      return res.status(204).end();
+    }
+    if (req.query.follow === 'desk' || verify(key, fromCookie(req, 'viewer'), scope)?.purpose !== 'viewer') {
+      return res.status(403).end('Open this matchup from the Live Hub.');
+    }
+    return serve(req, res, files(key), asset);
+  } catch (error) {
+    console.error('Carbon Arena matchup access failed:', error.name);
+    return res.status(503).end('Carbon Arena is unavailable.');
+  }
+}
+
 function files(key) {
   if (!pack) {
     const bytes = Buffer.from(encryptedPack, 'base64');
@@ -92,7 +136,8 @@ module.exports = async function handler(req, res) {
   res.setHeader('Cache-Control', 'private, no-store');
   res.setHeader('X-Content-Type-Options', 'nosniff');
   res.setHeader('Referrer-Policy', 'no-referrer');
-  const { asset, fixture } = req.query;
+  const { asset, fixture, match } = req.query;
+  if (match !== undefined) return matchup(req, res, asset, match);
   if (fixture !== undefined && (typeof fixture !== 'string' || !CZECHIA_FIXTURE.test(fixture))) return res.status(404).end();
   if (asset === 'broadcast.html' && (fixture
     ? req.query.team !== 'czechia' || req.query.game !== fixture

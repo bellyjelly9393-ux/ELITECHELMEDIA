@@ -3,6 +3,7 @@
   "rewrites": [
     { "source": "/lg3s-gb/arena/:asset*", "destination": "/api/lg3s-carbon?asset=:asset*" },
     { "source": "/czechia/arena/:fixture/:asset*", "destination": "/api/lg3s-carbon?fixture=:fixture&asset=:asset*" },
+    { "source": "/carbon/match/:match/:asset*", "destination": "/api/lg3s-carbon?match=:match&asset=:asset*" },
     { "source": "/lg3s-gb/pregame", "destination": "/assets/lg3s-world/pregame.html" },
     {
       "source": "/lg3s-gb",
