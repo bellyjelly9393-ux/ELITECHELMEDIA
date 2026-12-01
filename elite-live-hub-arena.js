@@ -19,7 +19,7 @@ const roster = $('elhArenaRoster');
 const card = $('elhArenaCard');
 const label = $('elhArenaLabel');
 const when = $('elhArenaWhen');
-const pick = $('elhArenaGame');
+const strip = $('elhArenaStrip');
 const camSeg = $('elhCamSeg');
 const hint = $('elhArenaHint');
 const full = $('elhArenaFull');
@@ -107,14 +107,48 @@ function renderHint() {
     : A.mode === 'loading' ? 'Loading the 3D rink…' : '';
 }
 
+// Game strip: every Czechia World Juniors game, grouped by night. One click switches the
+// rink, the sidebar lineups and the player cards together.
+const ABBR = {canada: 'CAN', usa: 'USA', sweden: 'SWE', finland: 'FIN', germany: 'GER', slovakia: 'SVK', switzerland: 'SUI', czechia: 'CZE'};
+const nightLabel = new Intl.DateTimeFormat('en-CA', {timeZone: 'UTC', weekday: 'short', month: 'short', day: 'numeric'});
+const etDay = new Intl.DateTimeFormat('en-CA', {timeZone: 'America/Toronto', year: 'numeric', month: '2-digit', day: '2-digit'});
+function gameState(g) {
+  const now = Date.now();
+  if (!Number.isFinite(g.start)) return 'upcoming';
+  if (now >= g.start && now < g.start + 35 * 60e3) return 'live';
+  if (now >= g.start + 35 * 60e3) return 'played';
+  return etDay.format(new Date(g.start)) === etDay.format(new Date()) ? 'tonight' : 'upcoming';
+}
+const STATE_LABEL = {live: 'On now', played: 'Played', tonight: 'Tonight', upcoming: ''};
 function renderPicker() {
   const games = A.data?.games || [];
-  const opts = games.map(g => `<option value="${esc(g.key)}">${esc(dayLabel.format(new Date(g.date + 'T12:00:00Z')))} · ${esc(g.time)} · vs ${esc(g.opponent)}</option>`);
-  if (!games.length) opts.push(`<option value="" disabled>${A.data?.feed === 'down' ? 'Schedule unavailable' : A.data?.feed === 'loading' ? 'Loading…' : 'No matchup posted yet'}</option>`);
-  opts.push('<optgroup label="Demo"><option value="demo">Demo · sample matchup (not a real game)</option></optgroup>');
-  pick.innerHTML = opts.join('');
-  pick.value = A.demo ? 'demo' : A.key || '';
-  pick.disabled = false;
+  if (!games.length) {
+    strip.innerHTML = `<p class="elh-strip-load">${A.data?.feed === 'down' ? 'The World Juniors schedule is unavailable right now.' : A.data?.feed === 'loading' || !A.data ? 'Loading games…' : 'No Czechia game posted yet.'}</p>` +
+      '<button type="button" class="elh-strip-demo" data-game="demo" aria-pressed="' + A.demo + '">Demo rink</button>';
+    return;
+  }
+  const nights = new Map();
+  for (const g of games) (nights.get(g.date) || nights.set(g.date, []).get(g.date)).push(g);
+  strip.innerHTML = [...nights].map(([date, list]) => `<div class="elh-strip-night"><span class="elh-strip-day">${esc(nightLabel.format(new Date(date + 'T12:00:00Z')))}</span><div class="elh-strip-games">${list.map(g => {
+    const state = gameState(g), f = flag(g.opponent), on = !A.demo && g.key === A.key;
+    return `<button type="button" class="elh-strip-game is-${state}" data-game="${esc(g.key)}" aria-pressed="${on}" aria-label="Czechia vs ${esc(g.opponent)}, ${esc(nightLabel.format(new Date(g.date + 'T12:00:00Z')))} ${esc(g.time)}${STATE_LABEL[state] ? ', ' + STATE_LABEL[state] : ''}">
+      ${f ? `<img src="${esc(f)}" width="24" height="16" alt="">` : ''}<b>vs ${esc(ABBR[String(g.opponent).toLowerCase()] || g.opponent)}</b><small>${state === 'live' ? '<i class="elh-dot"></i>' : ''}${esc(STATE_LABEL[state] || String(g.time).replace(/\s*ET$/, ''))}</small></button>`;
+  }).join('')}</div></div>`).join('') + `<button type="button" class="elh-strip-demo" data-game="demo" aria-pressed="${A.demo}">Demo rink</button>`;
+  const on = strip.querySelector('[aria-pressed="true"]');
+  if (on) strip.scrollLeft = Math.max(0, on.offsetLeft - strip.clientWidth / 2 + on.offsetWidth / 2);
+}
+strip.addEventListener('click', e => {
+  const b = e.target.closest('button[data-game]');
+  if (b && b.getAttribute('aria-pressed') !== 'true') select(b.dataset.game, true);
+});
+// Shareable link: ?game=lg-923960 opens the hub on that game.
+const linkedGame = new URLSearchParams(location.search).get('game');
+function remember(key) {
+  try {
+    const u = new URL(location.href);
+    if (key && key !== 'demo') u.searchParams.set('game', key); else u.searchParams.delete('game');
+    history.replaceState(history.state, '', u);
+  } catch { /* history unavailable */ }
 }
 
 /* ---------- Cameras ---------- */
@@ -460,8 +494,12 @@ function select(key, byViewer) {
   if (key === 'demo') { A.demo = true; A.key = null; }
   else { A.demo = false; A.key = key || null; }
   A.spotlight = null; A.camera = 'ice';
-  pick.value = A.demo ? 'demo' : A.key || '';
-  renderSide(); updateCams(); renderHint();
+  if (byViewer) {
+    remember(A.demo ? 'demo' : A.key);
+    // The cards follow the game picked in the strip.
+    if (L.choice) { L.choice = null; C.sig = ''; renderCardsPicker(); }
+  }
+  renderPicker(); renderSide(); updateCams(); renderHint();
   mount();
 }
 
@@ -470,6 +508,7 @@ window.addEventListener('elh:arena-data', e => {
   A.data = e.detail;
   renderPicker();
   if (A.demo) { renderSide(); return; }
+  if (!A.picked && linkedGame && A.data.games.some(g => g.key === linkedGame)) { A.picked = true; A.key = null; return select(linkedGame, false); }
   const keep = A.picked && A.data.games.some(g => g.key === A.key);
   const key = keep ? A.key : A.data.nextKey;
   if (key !== A.key || first || (!key && A.mode !== 'empty')) select(key, false);
@@ -482,7 +521,6 @@ window.addEventListener('elh:arena-select', e => {
   else if (d.key) select(d.key, true);
 });
 
-pick.addEventListener('change', () => select(pick.value, true));
 full.hidden = !view.requestFullscreen;
 full.addEventListener('click', () => view.requestFullscreen?.().catch(() => {}));
 const fullOK = () => !!view.requestFullscreen;

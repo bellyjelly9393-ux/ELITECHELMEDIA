@@ -15,7 +15,7 @@
 <link rel="stylesheet" href="live-hub-home-nav.css?v=20261024-leaders">
 <link rel="stylesheet" href="broadcast-tokens.css">
 <link rel="stylesheet" href="public-navigation.css?v=20261025">
-<link rel="stylesheet" href="elite-live-hub.css?v=20261129-cards">
+<link rel="stylesheet" href="elite-live-hub.css?v=20261201-1">
 <link rel="stylesheet" href="elite-live-hub-environments.css?v=2">
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
 <script defer src="public-navigation.js?v=20261127-livehub"></script>
@@ -41,13 +41,50 @@
 <div class="elh" id="top">
   <div class="elh-backdrop" aria-hidden="true"><i class="elh-bd-photo"></i><i class="elh-bd-lights"></i><i class="elh-bd-embers"></i></div>
 
-  <section class="elh-hero" aria-labelledby="elhTitle">
+  <h1 id="elhTitle" class="sr-only">Elite Live Hub</h1>
+  <div class="elh-wrap elh-top">
+    <section id="arena" class="elh-box elh-arena" aria-labelledby="elhArenaTitle" data-arena-mode="loading"><span id="czechia"></span>
+      <header class="elh-sec-head">
+        <div><p class="elh-eyebrow">Elite Live Hub · Carbon 3D · World Juniors</p><h2 class="elh-3d elh-3d-md" id="elhArenaTitle" data-text="Carbon Arena">Carbon Arena</h2></div>
+        <div class="elh-arena-tools">
+          <div class="elh-seg elh-seg-sm" role="group" aria-label="Arena camera" id="elhCamSeg">
+            <button type="button" data-cam="wide" data-carbon-cam="ice" aria-pressed="true">Broadcast</button>
+            <button type="button" data-cam="top" data-carbon-cam="overhead" aria-pressed="false">Overhead</button>
+            <button type="button" data-cam="ice" aria-pressed="false">Ice level</button>
+            <button type="button" data-cam="bench" aria-pressed="false">Bench</button>
+          </div>
+        </div>
+      </header>
+      <div class="elh-arena-strip" id="elhArenaStrip" role="group" aria-label="Choose a Czechia World Juniors game"><p class="elh-strip-load">Loading games…</p></div>
+      <p class="elh-note elh-strip-note">The Carbon rink shows Czechia's World Juniors games. Player Cards below can switch to any game tonight.</p>
+      <div class="elh-arena-deck">
+        <div class="elh-arena-view" id="elhArenaView"><p class="elh-arena-msg" id="elhArenaMsg">Loading the World Juniors matchup…</p></div>
+        <aside class="elh-arena-side">
+          <p class="elh-eyebrow" id="elhArenaLabel">Starting lineups</p>
+          <p class="elh-arena-when" id="elhArenaWhen"></p>
+          <div class="elh-arena-roster" id="elhArenaRoster"></div>
+          <div class="elh-arena-card" id="elhArenaCard" hidden></div>
+          <button type="button" class="elh-btn elh-btn-ghost" id="elhArenaFull">Full screen ⤢</button>
+          <p class="elh-note" id="elhArenaHint">Pick a player to spotlight them on the ice.</p>
+        </aside>
+      </div>
+      <div class="elh-cards" id="elhCards" hidden>
+        <header class="elh-cards-head"><p class="elh-eyebrow">Starting lineups</p><h3 class="elh-3d elh-3d-sm" data-text="Player Cards">Player Cards</h3>
+          <label class="elh-cards-pick"><span>Game</span><select id="elhCardsGame" hidden></select></label><small class="elh-cards-note" id="elhCardsNote"></small></header>
+        <div class="elh-cards-row">
+          <figure class="elh-pcard-slot" data-side="czech"><div class="elh-pcard" tabindex="0"><div class="elh-pcard-in"></div></div><figcaption></figcaption><div class="elh-pcard-pips" role="group"></div></figure>
+          <figure class="elh-pcard-slot" data-side="away"><div class="elh-pcard" tabindex="0"><div class="elh-pcard-in"></div></div><figcaption></figcaption><div class="elh-pcard-pips" role="group"></div></figure>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <section class="elh-hero" aria-label="Elite Live Hub broadcasts">
     <div class="elh-hero-art">
       <picture>
         <source type="image/webp" srcset="assets/elite-live-hub/elite-live-hub-header.webp">
         <img src="assets/elite-live-hub/elite-live-hub-header.jpg" width="1672" height="807" alt="EliteChel Media Elite Live Hub: the EliteChel Media shield and a broadcast camera on the arena ice" decoding="async" fetchpriority="high">
       </picture>
-      <h1 id="elhTitle" class="sr-only">Elite Live Hub</h1>
     </div>
     <div class="elh-wrap elh-hero-bar">
       <div class="elh-air" id="elhAir" data-air="off" role="status" aria-live="polite"><span class="elh-air-lamp" aria-hidden="true"></span><b id="elhAirLabel">Checking feeds…</b><small id="elhAirSub"></small></div>
@@ -61,7 +98,7 @@
 
   <nav class="elh-tabs" aria-label="Live Hub sections">
     <div class="elh-tabs-in">
-      <a href="#stage">Stage</a><a href="#week">This Week</a><a href="#rundown">Rundown</a><a href="#channels">Channels</a><a href="#multiview">Multiview <span class="elh-count" id="elhMvCount">0</span></a><a href="#arena">Carbon Arena</a>
+      <a href="#arena">Carbon Arena</a><a href="#stage">Stage</a><a href="#week">This Week</a><a href="#rundown">Rundown</a><a href="#channels">Channels</a><a href="#multiview">Multiview <span class="elh-count" id="elhMvCount">0</span></a>
       <a class="elh-tabs-cta" href="multiview.html?hub=1" id="elhFullMv">Full Multiview ↗</a>
     </div>
   </nav>
@@ -167,40 +204,6 @@
       </div>
     </section>
 
-    <section id="arena" class="elh-box elh-arena" aria-labelledby="elhArenaTitle" data-arena-mode="loading"><span id="czechia"></span>
-      <header class="elh-sec-head">
-        <div><p class="elh-eyebrow">Carbon 3D · World Juniors pregame</p><h2 class="elh-3d elh-3d-md" id="elhArenaTitle" data-text="Carbon Arena">Carbon Arena</h2></div>
-        <div class="elh-arena-tools">
-          <label class="elh-arena-pick"><span>Matchup</span><select id="elhArenaGame" disabled><option>Loading…</option></select></label>
-          <div class="elh-seg elh-seg-sm" role="group" aria-label="Arena camera" id="elhCamSeg">
-            <button type="button" data-cam="wide" data-carbon-cam="ice" aria-pressed="true">Broadcast</button>
-            <button type="button" data-cam="top" data-carbon-cam="overhead" aria-pressed="false">Overhead</button>
-            <button type="button" data-cam="ice" aria-pressed="false">Ice level</button>
-            <button type="button" data-cam="bench" aria-pressed="false">Bench</button>
-          </div>
-        </div>
-      </header>
-      <div class="elh-arena-deck">
-        <div class="elh-arena-view" id="elhArenaView"><p class="elh-arena-msg" id="elhArenaMsg">Loading the World Juniors matchup…</p></div>
-        <aside class="elh-arena-side">
-          <p class="elh-eyebrow" id="elhArenaLabel">Starting lineups</p>
-          <p class="elh-arena-when" id="elhArenaWhen"></p>
-          <div class="elh-arena-roster" id="elhArenaRoster"></div>
-          <div class="elh-arena-card" id="elhArenaCard" hidden></div>
-          <button type="button" class="elh-btn elh-btn-ghost" id="elhArenaFull">Full screen ⤢</button>
-          <p class="elh-note" id="elhArenaHint">Pick a player to spotlight them on the ice.</p>
-        </aside>
-      </div>
-      <div class="elh-cards" id="elhCards" hidden>
-        <header class="elh-cards-head"><p class="elh-eyebrow">Starting lineups</p><h3 class="elh-3d elh-3d-sm" data-text="Player Cards">Player Cards</h3>
-          <label class="elh-cards-pick"><span>Game</span><select id="elhCardsGame" hidden></select></label><small class="elh-cards-note" id="elhCardsNote"></small></header>
-        <div class="elh-cards-row">
-          <figure class="elh-pcard-slot" data-side="czech"><div class="elh-pcard" tabindex="0"><div class="elh-pcard-in"></div></div><figcaption></figcaption><div class="elh-pcard-pips" role="group"></div></figure>
-          <figure class="elh-pcard-slot" data-side="away"><div class="elh-pcard" tabindex="0"><div class="elh-pcard-in"></div></div><figcaption></figcaption><div class="elh-pcard-pips" role="group"></div></figure>
-        </div>
-      </div>
-    </section>
-
     <section class="elh-legend" aria-label="About this data">
       <p><span class="elh-chip elh-chip-real">Live data</span> Scores, the Memorial Cup bracket, World Juniors and LG Threes games and public channel listings come from the same feeds as the rest of the site. Listed channels are public broadcasts; their live status is not independently checked.</p>
       <p><span class="elh-chip elh-chip-demo">Demo</span> Anything marked demo (sample matchups, stats, momentum, goal alerts) shows how the hub behaves on a full game night. It is not a real game.</p>
@@ -228,6 +231,6 @@
 <script src="elite-live-hub-week.js?v=20261130-lineups3"></script>
 <script src="player-card-renderer.js?v=20261128-1" defer></script>
 <script src="elite-live-hub-environments.js?v=2"></script>
-<script type="module" src="elite-live-hub-arena.js?v=20261130-environments"></script>
+<script type="module" src="elite-live-hub-arena.js?v=20261201-1environments"></script>
 </body>
 </html>
