@@ -104,3 +104,19 @@ test('production queries the official game index; homepage does not infer LIVE f
   assert.match(home,/game\.status === 'live'/);
   assert.match(central,/round: 'R2'/);
 });
+
+test('a seven-game Round 3 listing between two Round 2 teams does not blank Round 2',()=>{
+  const rows=[
+    ...schedule(923788,2983,413,{0:[0,4],1:[0,1],2:[1,3],3:[0,2]}),
+    ...schedule(923795,377,416,{0:[4,3],1:[7,2],2:[1,5],3:[4,1],4:[3,2]}),
+    // Round 3: Broncos vs Raiders, all seven games listed (two final, five scheduled)
+    ...Array.from({length:7},(_,i)=>({lg_game_id:9932+i,away_lg_team_id:i%2?413:377,home_lg_team_id:i%2?377:413,
+      away_score:i<2?3:null,home_score:i<2?1:null,status:i<2?'final':'scheduled',
+      game_at:new Date(Date.parse('2026-11-30T02:00:00Z')+i*35*60_000).toISOString()})),
+  ];
+  const out=mergeRoundTwoGames(board(),rows);
+  assert.equal(out.round2_index_series,2);
+  assert.equal(slot(out,0).games[0].id,923788);
+  assert.equal(slot(out,0).winner_id,413);
+  assert.equal(slot(out,1).winner_id,377);
+});
