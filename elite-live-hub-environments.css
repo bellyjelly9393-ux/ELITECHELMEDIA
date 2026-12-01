@@ -20,3 +20,29 @@
 .elh-cards-row[data-ecm-env="lg3s"] .elh-match-env:after{background:repeating-linear-gradient(125deg,transparent 0 70px,#9bdff50b 71px 72px,transparent 73px 120px),linear-gradient(90deg,transparent 10%,#080c15aa 48%,transparent 88%)}
 .elh-cards-row[data-ecm-env] .elh-pcard-slot{position:relative;z-index:1}
 @media(max-width:600px){.elh-cards-row[data-ecm-env]{padding:76px 10px 24px;gap:12px;min-height:0;flex-wrap:nowrap}.elh-cards-row[data-ecm-env] .elh-pcard-slot{min-width:0;flex:1}.elh-cards-row[data-ecm-env] .elh-pcard{width:min(100%,180px)}.elh-env-mast{gap:6px;font-size:9px;letter-spacing:.05em}.elh-env-mast img{width:38px;height:38px}.elh-env-vs{display:none}.elh-env-team-logo{width:44vw}.elh-cards-row[data-ecm-env] figcaption{font-size:15px;overflow-wrap:anywhere}.elh-cards-row[data-ecm-env] .elh-pcard-pips{gap:3px}.elh-cards-row[data-ecm-env] .elh-pcard-pips button{width:14px}}
+
+/* The arena, official crest and live card are independently composited. */
+.elh-env-side.elh-skyline {
+  background: linear-gradient(180deg, #0a1426, #193457 65%, #0b1729);
+  opacity: 1;
+}
+.elh-skyline::before {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  height: 68%;
+  background: url("assets/broadcast/arena-skylines.webp") var(--scene-x) var(--scene-y) / 400% 500% no-repeat;
+  mask-image: linear-gradient(transparent, #000 23%);
+}
+.elh-skyline .elh-env-team-name { display: none; }
+.elh-skyline .elh-env-team-logo {
+  top: 8%;
+  width: 46%;
+  height: 52%;
+  opacity: .22;
+  transform: none;
+  filter: none;
+  mask-image: linear-gradient(#000 65%, #0008);
+}
+.elh-env-left.elh-skyline .elh-env-team-logo { left: 2%; }
+.elh-env-right.elh-skyline .elh-env-team-logo { right: 2%; }

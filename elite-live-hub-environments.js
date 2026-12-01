@@ -4,6 +4,9 @@
   const brand = {LGCHL:'/assets/wildman/home/lgchl-logo.webp',LG3S:'/assets/lg3s/art/lg3s-crest-96.webp'};
   const labels = {LGCHL:'LGCHL • ROAD TO THE MEMORIAL CUP',LG3S:'LG3s INTERNATIONAL',WJHC:'LG WORLD JUNIORS'};
   const nation = {canada:'#c92735',czechia:'#235cba',finland:'#386cb6',germany:'#d4a735',slovakia:'#2654a2',sweden:'#d4b83c',switzerland:'#c72c37',usa:'#284c9e','great britain':'#3156a0',italy:'#287cbe',japan:'#bf3044',latvia:'#9d283b',poland:'#bc3445',kazakhstan:'#2ba1ad'};
+  // Rows match the four-column arena artwork, left to right.
+  const clubScenes = ['377','413','420','422','449','306','450','408','468','364','459','463'];
+  const nationScenes = ['canada','slovakia','finland','sweden','germany','czechia','switzerland','usa'];
   const cache = new Map();
   const safeId = v => /^\d+$/.test(String(v ?? '')) ? String(v) : '';
   function asset(side) {
@@ -61,6 +64,16 @@
     if(brand[kind]){state.league.hidden=false;state.league.src=brand[kind];}else{state.league.hidden=true;state.league.removeAttribute('src');}
     [left,right].forEach((side,i)=>{
       const key=i?'right':'left',ref=state.art[i],src=asset(side);
+      const country = String(side.team || '').trim().toLowerCase();
+      const club = kind === 'LGCHL' ? clubScenes.indexOf(safeId(side.teamId)) : -1;
+      const international = kind === 'WJHC' ? nationScenes.indexOf(country === 'united states' ? 'usa' : country) : -1;
+      const scene = club >= 0 ? club : international >= 0 ? 12 + international : -1;
+      const wing = ref.logo.parentElement;
+      wing.classList.toggle('elh-skyline', scene >= 0);
+      if (scene >= 0) {
+        wing.style.setProperty('--scene-x', (scene % 4) * 100 / 3 + '%');
+        wing.style.setProperty('--scene-y', Math.floor(scene / 4) * 25 + '%');
+      }
       ref.name.textContent=side.team||'';
       const fallback=nation[String(side.team).toLowerCase()]||'#607d99';
       const apply=color=>{if(state.signature===sig)row.style.setProperty('--env-'+key,color||fallback);};
