@@ -41,3 +41,11 @@ the tab, and nothing secret is ever committed (this repo is public).
 Rules for every write-up: only numbers that are in the pulled data; players play one night a week
 (about three games), so never imply a player played more than one night; gamertags on the hide list
 never appear in public text.
+
+## If the transcript read-back fails
+
+`grab.py` needs the session transcript on disk. When it finds nothing, move the packed gzip bytes as screenshots
+instead: draw each frame as a black/white grid on a full-viewport canvas (6 CSS px cells), park the mouse off the
+grid, take a full-size `save_to_disk` screenshot, and decode it with `screen_decode.py` (header explains the frame
+hash). About 6 KB per screenshot. Also: a background `setTimeout` loop stalls when the tab isn't focused; if
+progress stops, run one paced fetch per `javascript_tool` call instead.
