@@ -1,0 +1,21 @@
+lg_game_id,lg_user_id,player,build,shots,s_pct,ga,save,gaa,poke_check_saves,desperate_saves,ba_sv,break_away_pct,pen_shot_pct,shutout_periods,side,side_basis,team
+9936,65771,Triniboi2003,HYB,21,0.857,3,18,3.0,0,1,0,0,0,0,away,goals_allowed_matches_opponent_score,Swift Current Broncos
+9936,78425,Stolikerr,BFY,14,0.714,4,10,4.0,0,0,0,0,0,0,home,goals_allowed_matches_opponent_score,Prince Albert Raiders
+9937,79201,fcj727,BFY,9,1.0,0,9,0.0,0,0,0,0,0,3,away,goals_allowed_matches_opponent_score,Prince Albert Raiders
+9937,65771,Triniboi2003,HYB,34,0.824,6,28,6.0,0,2,2,100.0,0,0,home,goals_allowed_matches_opponent_score,Swift Current Broncos
+9938,65771,Triniboi2003,HYB,17,0.706,5,12,5.0,0,0,0,0,0,0,away,goals_allowed_matches_opponent_score,Swift Current Broncos
+9938,78425,Stolikerr,BFY,10,0.8,2,8,2.0,0,0,0,0,0,2,home,goals_allowed_matches_opponent_score,Prince Albert Raiders
+9943,65334,Rshawzie,HYB,19,0.895,2,17,1.45,0,1,0,0,0,2,away,goals_allowed_matches_opponent_score,Prince George Cougars
+9943,80443,dunzy9510,HYB,15,0.933,1,14,0.72,0,0,0,0,0,2,home,goals_allowed_matches_opponent_score,Spokane Chiefs
+9944,80443,dunzy9510,HYB,10,0.8,2,8,2.0,0,1,0,0,0,1,away,goals_allowed_matches_opponent_score,Spokane Chiefs
+9944,65334,Rshawzie,HYB,11,0.909,1,10,1.0,0,0,1,100.0,0,2,home,goals_allowed_matches_opponent_score,Prince George Cougars
+9950,74104,Jaymo171717,HYB,17,0.706,5,12,5.0,0,0,0,0,0,0,away,goals_allowed_matches_opponent_score,Brantford Bulldogs
+9950,77795,Trixinity1,HYB,14,0.929,1,13,1.0,0,0,0,0,0,2,home,goals_allowed_matches_opponent_score,Barrie Colts
+9952,74104,Jaymo171717,HYB,11,0.818,2,9,2.0,0,1,0,0,0,2,away,goals_allowed_matches_opponent_score,Brantford Bulldogs
+9952,77795,Trixinity1,HYB,11,0.909,1,10,1.0,0,0,0,0,0,2,home,goals_allowed_matches_opponent_score,Barrie Colts
+9957,66906,vlexx21,HYB,13,0.538,6,7,6.0,0,0,2,100.0,0,0,away,goals_allowed_matches_opponent_score,Saginaw Spirit
+9957,9713,Philliesgreat08,HYB,21,0.905,2,19,2.0,0,0,0,0,0,2,home,goals_allowed_matches_opponent_score,Sault Ste. Marie Greyhounds
+9958,9713,Philliesgreat08,HYB,13,0.846,2,11,2.0,0,0,1,100.0,0,1,away,goals_allowed_matches_opponent_score,Sault Ste. Marie Greyhounds
+9958,66906,vlexx21,HYB,12,1.0,0,12,0.0,0,1,0,0,0,3,home,goals_allowed_matches_opponent_score,Saginaw Spirit
+9964,58230,Fire ghoost7445,HYB,18,0.778,4,14,4.0,0,1,1,100.0,0,0,away,goals_allowed_matches_opponent_score,Chicoutimi Sagueneens
+9964,51589,Brevonious,HYB,17,0.941,1,16,1.0,0,0,0,0,0,2,home,goals_allowed_matches_opponent_score,Halifax Mooseheads

@@ -1,0 +1,15 @@
+lg_game_id,lg_user_id,player,build,shots,s_pct,ga,save,gaa,poke_check_saves,desperate_saves,ba_sv,break_away_pct,pen_shot_pct,shutout_periods,side,side_basis,team
+923979,79315,XxGuentzel59xX,HYB,11,0.909,1,10,1.0,0,0,1,100.0,0,2,away,goals_allowed_matches_opponent_score,Finland
+923979,74944,CelebriniNHL,HYB,16,0.875,2,14,2.0,0,0,0,0,0,1,home,goals_allowed_matches_opponent_score,Sweden
+923981,74944,CelebriniNHL,HYB,20,0.85,3,17,3.0,0,2,2,100.0,0,1,away,goals_allowed_matches_opponent_score,Sweden
+923981,12262,Kudolken,HYB,16,1.0,0,16,0.0,0,0,0,0,0,3,home,goals_allowed_matches_opponent_score,Slovakia
+923982,79315,XxGuentzel59xX,HYB,12,0.917,1,11,1.0,0,0,0,0,0,2,away,goals_allowed_matches_opponent_score,Finland
+923982,79342,mrslicerx,HYB,13,0.692,4,9,4.0,0,0,1,100.0,0,0,home,goals_allowed_matches_opponent_score,Germany
+923984,54633,Shrubbrother,HYB,18,0.722,5,13,4.27,0,3,0,0,0,1,away,goals_allowed_matches_opponent_score,USA
+923984,79050,aidan_ge.,HYB,22,0.818,4,18,3.42,0,0,0,0,0,1,home,goals_allowed_matches_opponent_score,Czechia
+923985,54633,Shrubbrother,HYB,20,0.8,4,16,4.0,0,1,1,100.0,0,1,away,goals_allowed_matches_opponent_score,USA
+923985,79315,XxGuentzel59xX,HYB,11,1.0,0,11,0.0,0,0,0,0,0,3,home,goals_allowed_matches_opponent_score,Finland
+923987,79050,aidan_ge.,HYB,18,0.833,3,15,2.86,0,0,1,100.0,0,0,away,goals_allowed_matches_opponent_score,Czechia
+923987,74944,CelebriniNHL,HYB,23,0.826,4,19,3.82,0,2,1,100.0,0,1,home,goals_allowed_matches_opponent_score,Sweden
+923988,15980,EVO Volcano,HYB,16,0.688,5,11,5.0,0,0,0,0,0,1,away,goals_allowed_matches_opponent_score,Switzerland
+923988,79342,mrslicerx,HYB,12,0.75,3,9,3.0,0,0,0,0,0,1,home,goals_allowed_matches_opponent_score,Germany

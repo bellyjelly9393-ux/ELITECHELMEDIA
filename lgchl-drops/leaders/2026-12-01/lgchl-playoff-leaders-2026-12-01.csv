@@ -1,0 +1,710 @@
+type,lg_user_id,player,team,pos,gp,pts,g,a,plus_minus,shots,hits,sv_pct,shots_against,ga,so
+skater,81172,sepoL1083,SCB,C,8,25,12,13,14,27,4,,0,0,0
+skater,79397,MJ l19l,SSM,RW,5,23,10,13,14,25,10,,0,0,0
+skater,6957,scorezyy,SCB,RW,7,22,9,13,3,40,31,,0,0,0
+skater,80030,Nxsclr,PAR,C,5,21,13,8,18,31,2,,0,0,0
+skater,48933,peteypipes00500,ERI,RW,6,19,8,11,6,47,3,,0,0,0
+skater,79040,GFLR,SCB,LW,7,18,8,10,1,28,3,,0,0,0
+skater,79101,.lwindzy,SSM,LW,5,18,6,12,14,18,1,,0,0,0
+skater,71973,Hypo Savvy,SAG,LW,6,17,13,4,7,38,17,,0,0,0
+skater,60608,I BuIIseye I,ERI,C,6,17,6,11,6,21,14,,0,0,0
+skater,65218,HortenseOwl4948,ERI,LW,6,16,10,6,6,33,29,,0,0,0
+skater,77590,xTHx muffin dog,CHI,C,6,16,10,6,-3,46,7,,0,0,0
+skater,19575,NotreDame830,CHI,C,6,16,6,10,3,28,17,,0,0,0
+skater,71571,xDxmba,SCB,C,6,16,6,10,-9,21,14,,0,0,0
+skater,59067,Staguts,VDO,RW,4,15,7,8,-5,16,8,,0,0,0
+skater,73667,Kevinjmo,RDR,LW,3,15,5,10,2,10,7,,0,0,0
+skater,63178,McSwaggerx92,BFD,RW,4,15,5,10,5,11,3,,0,0,0
+skater,80431,MikeV223,PAR,LW,4,15,4,11,15,23,2,,0,0,0
+skater,77372,OpenSquash33810,SAG,RW,7,15,4,11,-2,32,1,,0,0,0
+skater,65979,xBPx 91,BFD,RW,4,14,8,6,5,15,11,,0,0,0
+skater,38163,Saqoy,CHI,C,6,14,6,8,-3,25,17,,0,0,0
+skater,55905,Shawn1593,BAR,RW,4,14,5,9,9,14,9,,0,0,0
+skater,38330,LAWRENCE732,NBB,LW,5,13,11,2,4,25,1,,0,0,0
+skater,79961,chicklesgaming2.,SCB,LW,5,13,9,4,3,22,9,,0,0,0
+skater,75219,Sinkableloki501,VDO,LW,4,13,9,4,-5,26,3,,0,0,0
+skater,80320,chunkydunks21,CHI,LW,6,13,7,6,-5,28,16,,0,0,0
+skater,66829,Super__Goalie_,RDR,RW,3,13,7,6,3,25,11,,0,0,0
+skater,80514,xpugachyov,SSM,C,5,13,7,6,14,21,4,,0,0,0
+skater,71881,Igotskill1315,CHI,RW,6,13,5,8,-4,18,6,,0,0,0
+skater,56098,GwyloBear,SAG,LW,6,13,4,9,6,16,11,,0,0,0
+skater,16282,Pitch x 20,SAG,C,6,13,4,9,3,20,1,,0,0,0
+skater,81179,TTV VolkzyFV,SPO,C,3,12,7,5,4,8,6,,0,0,0
+skater,8535,DailySpitz,SAG,LW,7,12,6,6,-2,30,4,,0,0,0
+skater,80359,NotCorlis,VDO,RW,4,12,5,7,3,14,1,,0,0,0
+skater,77248,ItsThibs,PAR,LW,4,12,4,8,15,13,1,,0,0,0
+skater,72452,Pboolin,BAR,C,4,12,4,8,5,12,2,,0,0,0
+skater,79523,HoodedTrack9816,NBB,RW,5,12,3,9,4,12,18,,0,0,0
+skater,75472,Perkins1225,SPO,LW,3,12,2,10,5,21,12,,0,0,0
+skater,80031,bowey91,PAR,LW,4,11,8,3,4,27,11,,0,0,0
+skater,47029,l Boyle l,VDO,RW,4,11,8,3,3,14,14,,0,0,0
+skater,51827,xxJONx,DRU,LW,2,11,8,3,15,13,3,,0,0,0
+skater,7667,Loki x6x,SHA,C,5,11,7,4,-1,26,6,,0,0,0
+skater,77325,RubA5E5,SAG,RW,6,11,7,4,3,34,14,,0,0,0
+skater,75748,v9xavr,ERI,LW,4,11,7,4,-1,33,38,,0,0,0
+skater,6623,Garis93,SHA,RW,5,11,6,5,-1,24,1,,0,0,0
+skater,5833,Williams x12x,BFD,LW,4,11,6,5,5,16,1,,0,0,0
+skater,57102,MegajerX,ERI,C,4,11,5,6,3,27,26,,0,0,0
+skater,77697,Shaneomac381,HFX,LW,4,11,5,6,5,17,0,,0,0,0
+skater,79411,holsay_fraqgs,SCB,RW,6,11,4,7,2,18,6,,0,0,0
+skater,6516,honesrule,CHI,LW,5,11,4,7,4,17,13,,0,0,0
+skater,74299,ProximalAbyss41,PGC,RW,4,11,4,7,1,15,8,,0,0,0
+skater,12140,LIowkey,NBB,RW,3,11,3,8,1,6,3,,0,0,0
+skater,78365,TSNGURR,SCB,RW,5,11,3,8,-13,19,6,,0,0,0
+skater,12284,A Salty SaiIor,SHA,LW,5,11,1,10,-1,12,2,,0,0,0
+skater,78429,TardoFxks,TCA,LW,4,10,7,3,-4,26,2,,0,0,0
+skater,20808,GBR Dingurz,CHW,RW,2,10,6,4,4,15,3,,0,0,0
+skater,32983,iiCrxshout-,PGC,RW,4,10,6,4,1,34,7,,0,0,0
+skater,47038,KeenanTroy,BFD,LW,4,10,6,4,1,20,13,,0,0,0
+skater,73391,OG-NorthernWreck,MON,RW,3,10,6,4,4,25,2,,0,0,0
+skater,79181,patag00niia,MON,LW,3,10,6,4,4,6,3,,0,0,0
+skater,53928,TripleJ54,DRU,C,2,10,6,4,15,16,18,,0,0,0
+skater,18194,l Saad x 20 l,CHI,C,6,10,4,6,3,24,4,,0,0,0
+skater,55291,Nash--61,TCA,RW,2,10,4,6,7,13,1,,0,0,0
+skater,11403,R xYATESx77,CHI,C,7,10,3,7,0,19,6,,0,0,0
+skater,40786,Al3xro_QC,DRU,LW,2,10,2,8,8,5,1,,0,0,0
+skater,47825,l Fitchett l,VDO,LW,2,10,2,8,2,13,2,,0,0,0
+skater,53170,R0bo,NBB,LD,5,10,0,10,6,5,6,,0,0,0
+skater,57812,DirtyDangler82,BFD,RW,3,9,7,2,-5,18,2,,0,0,0
+skater,76549,D333slau09,NBB,LW,3,9,6,3,1,15,13,,0,0,0
+skater,79234,I Hxntz I,TCA,LW,3,9,6,3,6,15,1,,0,0,0
+skater,79278,malekxx94,HFX,LW,3,9,6,3,3,18,3,,0,0,0
+skater,72495,GOOBER8550,SHE,RW,2,9,5,4,8,9,1,,0,0,0
+skater,33536,McMiller75,BAR,LW,4,9,5,4,5,15,17,,0,0,0
+skater,27681,Pezdemic,SHE,C,2,9,5,4,10,13,7,,0,0,0
+skater,73727,S a u c e x91,SBY,RW,4,9,5,4,1,12,3,,0,0,0
+skater,79373,speed000racer.,HFX,RW,4,9,5,4,2,22,12,,0,0,0
+skater,27115,DatsyukQC13,BLB,C,2,9,4,5,3,13,2,,0,0,0
+skater,75375,Hxllowayy,SSM,RW,4,9,4,5,5,22,4,,0,0,0
+skater,15397,Shobaay,HFX,LW,4,9,4,5,1,7,9,,0,0,0
+skater,74320,STL Jorge,SPO,RW,3,9,4,5,6,10,7,,0,0,0
+skater,42689,EHans--,RDR,C,3,9,3,6,3,15,2,,0,0,0
+skater,67083,Hubbaaa_,ERI,RW,4,9,3,6,-1,18,7,,0,0,0
+skater,62295,Mr_grind09,SAG,RW,6,9,3,6,6,10,13,,0,0,0
+skater,55257,OhhTor,BFD,LW,4,9,3,6,5,7,4,,0,0,0
+skater,79074,TeeKneeWeKnee,SAG,C,7,9,3,6,-3,14,2,,0,0,0
+skater,63377,AddictKiller27,BFD,C,4,9,2,7,1,11,1,,0,0,0
+skater,45254,Roboavenger420,SHE,C,2,9,2,7,10,13,4,,0,0,0
+skater,78302,Rick96049018,SCB,RD,7,9,1,8,6,4,51,,0,0,0
+skater,81063,brqdfqrd,PAR,LW,2,8,5,3,2,15,2,,0,0,0
+skater,63978,MeNoThatGood,QUE,RW,2,8,5,3,2,15,4,,0,0,0
+skater,11902,Rock Lee,NBB,LW,3,8,5,3,1,20,12,,0,0,0
+skater,63107,FellDownAWell04,SBY,C,4,8,4,4,0,31,15,,0,0,0
+skater,55970,FireBolt9188,SHE,LW,2,8,4,4,8,12,0,,0,0,0
+skater,79485,gavin6948,ERI,LW,4,8,4,4,-5,15,0,,0,0,0
+skater,42902,I_Dorito_I,HFX,RW,4,8,4,4,6,18,2,,0,0,0
+skater,80907,iChels,BLB,RW,2,8,4,4,-2,5,2,,0,0,0
+skater,78781,iR0sty,SSM,C,4,8,4,4,5,14,20,,0,0,0
+skater,19093,LtsYoungBoog,SHE,LW,2,8,4,4,10,9,9,,0,0,0
+skater,69835,En3rgetixCave,QUE,C,2,8,3,5,2,7,7,,0,0,0
+skater,11288,K inG x NeymaR,PAR,RW,3,8,3,5,5,15,6,,0,0,0
+skater,63186,Mxlsyy,SAR,RW,3,8,3,5,-4,12,3,,0,0,0
+skater,62563,OMG_Magro,SCB,LW,5,8,3,5,-10,20,12,,0,0,0
+skater,52644,ovi_h84,NBB,RW,5,8,3,5,4,17,26,,0,0,0
+skater,21834,Axdoul i9i,BLB,RW,2,8,2,6,3,9,0,,0,0,0
+skater,79631,soibelrhxc,SCB,LW,5,8,2,6,-15,9,3,,0,0,0
+skater,60981,Mr_Janack12,SHE,RD,2,8,1,7,8,5,3,,0,0,0
+skater,81130,X-DRXGZ-X,QUE,LW,2,8,1,7,2,6,1,,0,0,0
+skater,77796,Austin__Fowler,HFX,RW,4,7,5,2,6,18,4,,0,0,0
+skater,76434,iCLassYxTTV,CHW,LW,2,7,5,2,4,8,3,,0,0,0
+skater,64797,Krxzy x 9,BLB,LW,2,7,4,3,-2,14,12,,0,0,0
+skater,73503,Lil Dekey,CHW,RW,4,7,4,3,-8,16,22,,0,0,0
+skater,11889,Swizz Wrld,SSM,LW,4,7,4,3,5,14,41,,0,0,0
+skater,80096,xzghost_official,EDM,LW,2,7,4,3,0,13,1,,0,0,0
+skater,3028,BigJay x89,PEN,C,3,7,3,4,4,9,1,,0,0,0
+skater,66111,BKwolfgang14,VVL,LW,2,7,3,4,4,5,10,,0,0,0
+skater,8079,GiveMeDaPuck,SAG,C,5,7,3,4,3,13,4,,0,0,0
+skater,9592,Hergy9,SBY,C,4,7,3,4,1,10,4,,0,0,0
+skater,62575,Nxva_Deleted,PGC,LW,3,7,3,4,4,11,6,,0,0,0
+skater,76795,jewpiter,BAR,RD,4,7,2,5,6,4,1,,0,0,0
+skater,37365,Trumpz_Right_Ear,SHE,RW,2,7,2,5,7,4,0,,0,0,0
+skater,80511,TheShortBanana,CBE,C,4,7,1,6,-8,21,22,,0,0,0
+skater,57809,AngelicLlama306,ERI,LD,6,7,0,7,6,0,9,,0,0,0
+skater,72490,Im-Rukia,CHW,C,2,7,0,7,3,4,6,,0,0,0
+skater,65368,RaphieMm4,ERI,RD,4,7,0,7,1,5,1,,0,0,0
+skater,44501,Canadian__Impact,PEN,RW,3,6,4,2,-3,20,5,,0,0,0
+skater,79185,dennney9,TCA,LW,2,6,4,2,2,19,5,,0,0,0
+skater,59797,Flydwin79,BLB,LW,2,6,4,2,3,11,4,,0,0,0
+skater,79224,oettysznn,BAR,RW,3,6,4,2,-2,17,14,,0,0,0
+skater,27373,xii7065,VIC,LW,2,6,4,2,3,17,3,,0,0,0
+skater,78504,Borzy0430,MHT,LW,2,6,3,3,4,9,8,,0,0,0
+skater,38877,Brandflakes29,NBB,RW,3,6,3,3,1,9,1,,0,0,0
+skater,70429,da midge271653,CBE,RW,4,6,3,3,-8,14,17,,0,0,0
+skater,65858,desiredsno3,NBB,C,3,6,3,3,0,9,12,,0,0,0
+skater,49647,FreshCodyDaGoat,CHA,C,2,6,3,3,1,7,2,,0,0,0
+skater,79232,jdowning21.,TCA,LW,4,6,3,3,-4,13,1,,0,0,0
+skater,80399,jxppyy,BAR,LW,3,6,3,3,2,8,4,,0,0,0
+skater,80165,kbryden87,SAR,LW,3,6,3,3,-4,11,8,,0,0,0
+skater,35220,no no touches,CBE,LW,4,6,3,3,-4,17,5,,0,0,0
+skater,73253,SixMantis245663,CHW,LW,4,6,3,3,-8,14,5,,0,0,0
+skater,80249,TTV Behizah,BAR,LW,2,6,3,3,2,8,2,,0,0,0
+skater,41882,Washko86,NBB,C,3,6,3,3,0,12,13,,0,0,0
+skater,8248,xKUUZ,SPO,LW,4,6,3,3,2,15,7,,0,0,0
+skater,25809,Andrew_1up,GUE,LW,3,6,2,4,2,13,1,,0,0,0
+skater,80074,chasepidgeon.,MHT,RW,2,6,2,4,4,4,0,,0,0,0
+skater,78887,cornball73386,CBE,LW,3,6,2,4,-4,26,5,,0,0,0
+skater,66599,Crosby87ox,VVL,RW,3,6,2,4,2,9,9,,0,0,0
+skater,76721,delucadx,PEN,LW,3,6,2,4,-3,11,7,,0,0,0
+skater,17573,ItzChrixx,ERI,RW,4,6,2,4,-5,8,1,,0,0,0
+skater,33137,Justcause17,CHI,LD,6,6,2,4,-4,10,5,,0,0,0
+skater,76923,XRay Banz,PAR,RD,5,6,2,4,18,5,10,,0,0,0
+skater,80577,JJBrewer16,PAR,LD,5,6,1,5,18,5,19,,0,0,0
+skater,59889,LupusArctos95,TCA,C,4,6,1,5,-4,10,4,,0,0,0
+skater,80959,qrxssy,MON,C,2,6,1,5,5,7,1,,0,0,0
+skater,4493,RAMPAGEx91,SAG,LD,6,6,1,5,3,9,9,,0,0,0
+skater,69993,SupremeBannock,SSM,RD,5,6,1,5,14,11,2,,0,0,0
+skater,52683,Dxbuc,BLB,C,2,6,0,6,-2,3,5,,0,0,0
+skater,52734,Heise Goat,CHI,LD,6,6,0,6,3,5,2,,0,0,0
+skater,80913,scrva,SCB,LD,5,6,0,6,9,4,4,,0,0,0
+skater,63618,STusick_05,HFX,LD,4,6,0,6,6,9,5,,0,0,0
+skater,75066,Wickedsnipes6,SAG,LD,6,6,0,6,6,6,14,,0,0,0
+skater,79046,dane3645,CHI,C,6,5,5,0,-9,18,2,,0,0,0
+skater,47182,ItzAverage-,PGC,C,3,5,5,0,2,14,4,,0,0,0
+skater,70959,Dezznikovv,BAR,C,3,5,4,1,6,16,5,,0,0,0
+skater,6747,freestyle iix,MON,C,2,5,4,1,2,12,6,,0,0,0
+skater,75701,Mitts_x_19,VVL,LW,3,5,4,1,2,9,10,,0,0,0
+skater,23134,x-Nasty93-_,SAR,LW,3,5,4,1,2,11,4,,0,0,0
+skater,80614,_phostry_,GUE,LW,3,5,3,2,2,8,9,,0,0,0
+skater,49963,CCLARK1999,CBE,C,4,5,3,2,-2,11,1,,0,0,0
+skater,37467,Hatitosa,SBY,LW,3,5,3,2,-5,17,1,,0,0,0
+skater,36026,IBiggy OtisI,PGC,C,3,5,3,2,4,9,14,,0,0,0
+skater,6438,ScooTz-10,SBY,RW,3,5,3,2,-5,17,3,,0,0,0
+skater,77237,TroySandy92,BRM,LW,3,5,3,2,1,14,0,,0,0,0
+skater,25419,xPhiist,SHA,RW,4,5,3,2,-13,22,14,,0,0,0
+skater,78079,CokeColaJedi87,QUE,C,2,5,2,3,-1,5,2,,0,0,0
+skater,70638,DowZilla96,BRM,LW,3,5,2,3,4,19,7,,0,0,0
+skater,57234,FearUsDubuc,BFD,RW,2,5,2,3,-6,9,0,,0,0,0
+skater,76606,FletchTapBcKDoor,SHA,LW,3,5,2,3,-4,13,4,,0,0,0
+skater,62074,LordBolingoli,CBE,RW,4,5,2,3,-2,7,6,,0,0,0
+skater,77882,Rootez-_-,VIC,LW,2,5,2,3,3,6,2,,0,0,0
+skater,60053,Sauceshow,QUE,RW,2,5,2,3,-1,9,1,,0,0,0
+skater,69916,Shmevinem,BAR,LD,3,5,2,3,6,2,1,,0,0,0
+skater,78993,Sparty_97,PEN,RW,4,5,2,3,0,20,12,,0,0,0
+skater,46265,Trey I67I,BRM,RW,3,5,2,3,1,14,7,,0,0,0
+skater,77326,Bisonn13,SHA,RD,5,5,1,4,-1,5,3,,0,0,0
+skater,9590,Burning Wolves,MON,LW,3,5,1,4,0,13,0,,0,0,0
+skater,10386,Colonel20,SBY,RD,4,5,1,4,-1,6,1,,0,0,0
+skater,77599,Crocoshoe,TCA,C,3,5,1,4,6,8,1,,0,0,0
+skater,29819,Dano702330,CHA,C,2,5,1,4,4,10,0,,0,0,0
+skater,46041,EDGEx22,BFD,C,3,5,1,4,-5,9,6,,0,0,0
+skater,48705,Margo I,HFX,RW,4,5,1,4,7,6,14,,0,0,0
+skater,79540,Mr H Biden,DRU,RD,1,5,1,4,8,2,1,,0,0,0
+skater,42109,Oo-LiiMiiTzz-,RDR,RD,3,5,1,4,3,6,3,,0,0,0
+skater,56060,ShadowGrimace,DRU,C,2,5,1,4,10,3,1,,0,0,0
+skater,58727,xSogaard,BFD,LD,4,5,1,4,5,2,5,,0,0,0
+skater,60148,BDiddyKong,CHI,LD,6,5,0,5,-4,5,15,,0,0,0
+skater,42123,Br0midas,TCA,RW,2,5,0,5,2,9,2,,0,0,0
+skater,73017,JohnVG1124,SAR,RW,2,5,0,5,2,1,2,,0,0,0
+skater,47180,l KingSnips71 l,CHW,C,4,5,0,5,-8,20,6,,0,0,0
+skater,81006,pickmasta,HFX,LD,4,5,0,5,6,2,3,,0,0,0
+skater,69691,Shoot Silas,SAR,C,2,5,0,5,2,7,0,,0,0,0
+skater,33138,stl710goon,VDO,C,4,5,0,5,-10,11,6,,0,0,0
+skater,9884,TheCloud IX,BAR,LD,4,5,0,5,5,6,1,,0,0,0
+skater,47557,xGh0sTx14,BFD,RD,4,5,0,5,1,6,9,,0,0,0
+skater,38611,xHexbz88,GUE,C,3,5,0,5,2,4,0,,0,0,0
+skater,35886,iSHOOTSfromDEEPS,RDR,RW,2,4,4,0,1,12,9,,0,0,0
+skater,63336,Mxtchkov,PEN,RW,4,4,4,0,0,15,6,,0,0,0
+skater,71889,OlimpioA10,SAR,LW,2,4,4,0,-2,9,12,,0,0,0
+skater,24672,oVo Kappy,BRM,LW,3,4,4,0,-3,15,2,,0,0,0
+skater,60578,Zurion413,CBE,RW,4,4,4,0,-4,12,2,,0,0,0
+skater,76363,DemidoV_93_ch,SAR,C,2,4,3,1,-4,5,13,,0,0,0
+skater,80865,ethan155131,MHT,LW,2,4,3,1,4,7,2,,0,0,0
+skater,34831,JBr1j2k,TCA,LW,2,4,3,1,2,7,5,,0,0,0
+skater,52608,jojos-wrld-,SHA,RW,3,4,3,1,-2,13,0,,0,0,0
+skater,53255,JP_029,MHT,RW,2,4,3,1,-3,6,2,,0,0,0
+skater,11444,OMGizmo,KEL,RW,2,4,3,1,0,11,4,,0,0,0
+skater,28479,ROMAN95,KGN,LW,1,4,3,1,2,7,1,,0,0,0
+skater,60491,Sofa_Zone,CHW,LW,3,4,3,1,-4,7,4,,0,0,0
+skater,61780,Wookanomics,SPO,RW,4,4,3,1,2,15,14,,0,0,0
+skater,26592,xGonyou,VVL,LW,2,4,3,1,0,9,8,,0,0,0
+skater,11306,xKillhouse,HFX,C,3,4,3,1,-1,12,4,,0,0,0
+skater,61240,Big Boutchyy,BLB,RW,1,4,2,2,-1,6,1,,0,0,0
+skater,78324,CaptainFrat591,PAR,C,3,4,2,2,1,20,11,,0,0,0
+skater,18755,CGio59,FLT,RW,2,4,2,2,-3,11,10,,0,0,0
+skater,80331,dirtysouthpaw316,VVL,RW,3,4,2,2,-2,8,5,,0,0,0
+skater,38221,GetsxBusy,SPO,C,3,4,2,2,0,9,2,,0,0,0
+skater,63666,Hakimbo1997,EDM,LW,2,4,2,2,3,11,5,,0,0,0
+skater,33546,ii yettii,SSM,RW,4,4,2,2,-16,10,6,,0,0,0
+skater,11470,Magsin EH,KEL,C,2,4,2,2,0,11,0,,0,0,0
+skater,33457,mrmagoo,EDM,C,2,4,2,2,3,7,11,,0,0,0
+skater,30445,Sinksmasher,NBB,RD,5,4,2,2,6,8,2,,0,0,0
+skater,3906,So DooKie,HFX,LW,3,4,2,2,3,8,10,,0,0,0
+skater,48798,TheDacAttac,CHA,RW,2,4,2,2,4,10,0,,0,0,0
+skater,15911,Thomas l18l,GUE,LW,2,4,2,2,-3,10,1,,0,0,0
+skater,80283,willyknifemann,KGN,LW,2,4,2,2,-3,14,5,,0,0,0
+skater,39598,BaronVonBass,CHA,C,2,4,1,3,4,4,0,,0,0,0
+skater,79207,bauernipper30,ERI,C,4,4,1,3,-9,12,11,,0,0,0
+skater,46329,Bruins37,SCB,LD,5,4,1,3,9,6,5,,0,0,0
+skater,53492,darkdany,BLB,LW,1,4,1,3,-1,2,3,,0,0,0
+skater,67437,GibsVsWorld,MHT,LD,2,4,1,3,-3,3,4,,0,0,0
+skater,75292,Gunnar5tahl6480,TCA,RD,3,4,1,3,6,5,1,,0,0,0
+skater,73021,Iconoclast8466,SAG,RD,7,4,1,3,-4,9,4,,0,0,0
+skater,73712,jgav30,PGC,C,4,4,1,3,0,15,0,,0,0,0
+skater,78501,Local Skuzzy,DRU,RW,2,4,1,3,3,14,1,,0,0,0
+skater,63338,Max1973-2002,QUE,LW,2,4,1,3,-1,7,4,,0,0,0
+skater,72892,Mortamur1234,NBB,RD,3,4,1,3,2,1,3,,0,0,0
+skater,37711,old_man_fool,SHE,LD,2,4,1,3,10,6,2,,0,0,0
+skater,41114,Pufski,PEN,RD,3,4,1,3,-3,4,5,,0,0,0
+skater,72433,Rocar-62-,KEL,LW,2,4,1,3,0,3,1,,0,0,0
+skater,57378,smatthew9,BFD,RD,4,4,1,3,5,3,2,,0,0,0
+skater,18308,TheMermanSGT87,VIC,C,2,4,1,3,-5,4,3,,0,0,0
+skater,35969,x-Mando-x-,BRM,RW,2,4,1,3,0,6,1,,0,0,0
+skater,62907,XxJayDunnXx,VVL,RW,2,4,1,3,2,7,2,,0,0,0
+skater,67664,xZainer89,PGC,LW,3,4,1,3,2,18,2,,0,0,0
+skater,75987,AlxSkyes,VDO,LW,3,4,0,4,-10,6,1,,0,0,0
+skater,67659,BlindSuspect,CBE,LD,4,4,0,4,-4,5,0,,0,0,0
+skater,80197,caucasiansensation,TCA,LD,3,4,0,4,7,1,1,,0,0,0
+skater,75653,Codelock,SBY,RW,3,4,0,4,-5,9,5,,0,0,0
+skater,74593,ENB Jigy Wit It,KGN,RW,1,4,0,4,2,9,2,,0,0,0
+skater,34990,FuZe Danglzz,CBE,RD,4,4,0,4,-2,7,7,,0,0,0
+skater,79718,GamingLobster0,PEN,LD,3,4,0,4,-3,2,9,,0,0,0
+skater,47358,OOPSxIxTOOTED,CHW,RW,3,4,0,4,-4,10,4,,0,0,0
+skater,42574,Scarffiie,SCB,RD,6,4,0,4,0,7,14,,0,0,0
+skater,73701,Shadowdawg720,VDO,C,2,4,0,4,1,6,0,,0,0,0
+skater,78161,TexroFN,BAR,RW,2,4,0,4,2,4,2,,0,0,0
+skater,74191,xThorrs-,SAR,RD,3,4,0,4,-4,1,6,,0,0,0
+skater,63389,B_Real1337,EDM,RW,2,3,3,0,-1,6,1,,0,0,0
+skater,77142,Jdon_17,QUE,RW,2,3,3,0,-2,12,3,,0,0,0
+skater,68883,Lemmiwinks17,KGN,C,2,3,3,0,-3,6,1,,0,0,0
+skater,76670,XxCaufieldxX-,VVL,LW,2,3,3,0,-6,5,0,,0,0,0
+skater,80939,xxcrosbyqc,SSM,C,4,3,3,0,-16,14,10,,0,0,0
+skater,79059,diabloqc2600,GUE,RW,2,3,2,1,-2,7,4,,0,0,0
+skater,74282,DrxCheeks,KGN,LW,2,3,2,1,-3,16,7,,0,0,0
+skater,70651,Irish_Qcblueice,EDM,C,2,3,2,1,-1,7,3,,0,0,0
+skater,78470,Local Booz,DRU,LW,1,3,2,1,1,7,7,,0,0,0
+skater,79600,lz0423,KEL,LW,1,3,2,1,-2,4,1,,0,0,0
+skater,75179,mannyxrare,CHW,LD,4,3,2,1,-8,3,3,,0,0,0
+skater,46409,OffensiveLoon,PGC,C,3,3,2,1,4,8,1,,0,0,0
+skater,49077,Saintshockey688,FLT,LW,3,3,2,1,0,12,2,,0,0,0
+skater,79655,skope77,SPO,RW,3,3,2,1,-2,10,3,,0,0,0
+skater,81009,TacoPoulet,EDM,RW,2,3,2,1,-4,7,7,,0,0,0
+skater,40541,vZaire-,VIC,LW,2,3,2,1,-3,12,6,,0,0,0
+skater,41357,xStealthyxQC-_-,VDO,RW,3,3,2,1,-15,9,0,,0,0,0
+skater,73708,AbuBaba98,CHA,RD,1,3,1,2,3,1,0,,0,0,0
+skater,67056,Androgenik,PGC,RD,3,3,1,2,4,2,4,,0,0,0
+skater,53538,Beauregard03,GUE,RW,2,3,1,2,-3,6,8,,0,0,0
+skater,73999,BROLLZ28,CBE,C,4,3,1,2,-4,9,8,,0,0,0
+skater,77696,Dakotzz1809,PAR,C,1,3,1,2,6,5,4,,0,0,0
+skater,10540,Datsyuk709,SBY,C,3,3,1,2,-2,11,1,,0,0,0
+skater,60529,Desainde81,DRU,LW,1,3,1,2,2,3,6,,0,0,0
+skater,10923,Drake0807,SBY,RW,3,3,1,2,-2,16,0,,0,0,0
+skater,17781,Eggman--1,GUE,LD,2,3,1,2,-3,5,0,,0,0,0
+skater,64732,evileclipse_game,HFX,RD,3,3,1,2,-1,3,0,,0,0,0
+skater,76166,HAWK1N5x,RDR,RW,1,3,1,2,2,3,2,,0,0,0
+skater,4947,Hellcatxx,VVL,LW,2,3,1,2,-4,13,1,,0,0,0
+skater,4629,I Damaster I,GUE,LD,3,3,1,2,2,2,1,,0,0,0
+skater,61725,Iam3xotic,KGN,RW,2,3,1,2,-6,5,1,,0,0,0
+skater,65501,Ishyaboibenny,VVL,RD,3,3,1,2,2,1,0,,0,0,0
+skater,36385,iTenny--,GUE,LW,2,3,1,2,-2,9,12,,0,0,0
+skater,59909,Itz-Meech0,SAR,RD,2,3,1,2,2,5,0,,0,0,0
+skater,60573,Kxngsb3rry_,QUE,LD,2,3,1,2,0,1,8,,0,0,0
+skater,12628,l Hogan 76l,PAR,RW,3,3,1,2,0,10,3,,0,0,0
+skater,50671,Lamb_Chopz_27,EDM,C,2,3,1,2,-4,7,4,,0,0,0
+skater,30401,milkymits,SPO,C,3,3,1,2,-2,14,7,,0,0,0
+skater,41859,MJKOO7,MHT,LW,1,3,1,2,0,4,0,,0,0,0
+skater,80324,MrReSniper,MHT,C,1,3,1,2,0,3,1,,0,0,0
+skater,16685,premierplayer,SHA,C,4,3,1,2,-14,5,4,,0,0,0
+skater,76222,Prxnger,CHI,RD,6,3,1,2,-3,9,8,,0,0,0
+skater,10317,Rico Suave TOS,SHA,LD,3,3,1,2,-1,3,5,,0,0,0
+skater,11312,SpruceMoose91,SBY,LW,3,3,1,2,-2,12,0,,0,0,0
+skater,64090,xHussoo,SCB,RD,2,3,1,2,-2,4,3,,0,0,0
+skater,54123,Zkoivu,SHE,RD,2,3,1,2,8,3,4,,0,0,0
+skater,35900,Alpha-33x,GUE,RD,2,3,0,3,-3,0,10,,0,0,0
+skater,47484,Bilal-i96l,SHE,RD,2,3,0,3,10,3,2,,0,0,0
+skater,74547,BuffaloJones310,DRU,RD,2,3,0,3,7,2,16,,0,0,0
+skater,77700,CoachCheek,SSM,LW,4,3,0,3,-16,13,3,,0,0,0
+skater,25306,CroatKing11,EDM,LW,2,3,0,3,-1,4,1,,0,0,0
+skater,71750,DANNYZJ7854,CHW,RD,2,3,0,3,4,1,0,,0,0,0
+skater,79843,DoughboyRacen,VDO,LD,4,3,0,3,-10,1,0,,0,0,0
+skater,29411,ElJuanSimone,ERI,LD,4,3,0,3,-1,4,5,,0,0,0
+skater,51603,Funrun99,SPO,LD,3,3,0,3,6,6,2,,0,0,0
+skater,8150,gunner92987,PAR,LD,1,3,0,3,6,4,3,,0,0,0
+skater,79209,harlem_143rd,SPO,RD,3,3,0,3,3,2,0,,0,0,0
+skater,76573,Hobo 0n Welfare,SSM,LD,5,3,0,3,14,7,4,,0,0,0
+skater,63826,IcyTk,VVL,C,2,3,0,3,-6,2,3,,0,0,0
+skater,80393,ilostmymoose,VDO,RD,4,3,0,3,-5,2,10,,0,0,0
+skater,57545,itzGh0stt__,CHA,RW,2,3,0,3,4,4,5,,0,0,0
+skater,77727,J4Yy-_-y,RDR,C,2,3,0,3,1,2,0,,0,0,0
+skater,39310,JWedgy,BLB,RD,2,3,0,3,3,1,3,,0,0,0
+skater,40605,K-Parks88,FLT,LW,2,3,0,3,-3,1,3,,0,0,0
+skater,76619,kleightus1327,ERI,RD,4,3,0,3,-1,1,3,,0,0,0
+skater,79344,LeagueFreak1807,VIC,RD,2,3,0,3,3,2,1,,0,0,0
+skater,51341,N1_Prospect,EDM,LD,1,3,0,3,-2,2,0,,0,0,0
+skater,78481,Patdemouch,SSM,LD,4,3,0,3,-16,0,1,,0,0,0
+skater,77485,Perc4you,SAG,RD,6,3,0,3,6,4,3,,0,0,0
+skater,10271,Prowsey8,SBY,LD,4,3,0,3,-1,2,1,,0,0,0
+skater,71936,Shylo_Moxii,BFD,RD,4,3,0,3,1,8,3,,0,0,0
+skater,78307,Smokeythepot797,KEL,LD,2,3,0,3,0,0,8,,0,0,0
+skater,51969,SophisticatedX,SSM,RD,4,3,0,3,-1,3,2,,0,0,0
+skater,6625,SuppleCarr0t,KGN,LD,2,3,0,3,-3,1,4,,0,0,0
+skater,77512,Voraxyzz,VIC,RD,2,3,0,3,-2,3,1,,0,0,0
+skater,28270,xBjorn_16,HFX,LD,4,3,0,3,6,2,2,,0,0,0
+skater,44367,XxPasTrnack88,PGC,RD,4,3,0,3,-1,2,3,,0,0,0
+skater,76732,Yvng_Gentry,SAR,RW,2,3,0,3,-2,13,4,,0,0,0
+skater,31602,alexander1032,BLB,C,1,2,2,0,-1,2,1,,0,0,0
+skater,77261,Chrism8771,QUE,LW,1,2,2,0,-1,5,0,,0,0,0
+skater,29924,HellaciousDragon,FLT,C,2,2,2,0,2,10,0,,0,0,0
+skater,77051,Kadokincaid,PEN,LW,2,2,2,0,-3,13,11,,0,0,0
+skater,67993,lI Demonic II,SHE,LW,2,2,2,0,-1,11,11,,0,0,0
+skater,4092,LIVE Jordan,VIC,LW,1,2,2,0,0,4,6,,0,0,0
+skater,79548,SellyShotEm,KGN,RW,2,2,2,0,-9,19,2,,0,0,0
+skater,39974,x-TagarnaK-x,BRM,C,2,2,2,0,0,8,6,,0,0,0
+skater,35049,Fb_DrtyGamin,MHT,LW,2,2,1,1,-8,4,0,,0,0,0
+skater,56221,Heat Daddyy,DRU,RD,2,2,1,1,3,4,6,,0,0,0
+skater,80130,httr2199,CHA,LW,2,2,1,1,3,8,0,,0,0,0
+skater,53832,I2sweat97,GUE,C,2,2,1,1,-3,5,1,,0,0,0
+skater,79758,II BOH1CA II,SAG,LD,7,2,1,1,-3,18,0,,0,0,0
+skater,44068,imnotSHOR,QUE,LW,1,2,1,1,-1,1,8,,0,0,0
+skater,18699,Jlm1410,SHA,C,4,2,1,1,-12,11,7,,0,0,0
+skater,47625,kikara11,FLT,RD,2,2,1,1,-3,1,10,,0,0,0
+skater,79078,kloudzy.,PEN,RW,4,2,1,1,0,17,9,,0,0,0
+skater,67364,McSwassy91,FLT,LW,1,2,1,1,1,3,3,,0,0,0
+skater,76856,OTTGANGG,QUE,RD,2,2,1,1,0,8,10,,0,0,0
+skater,31067,PartyDrew,BRM,RW,2,2,1,1,0,13,3,,0,0,0
+skater,72794,Phaybo,FLT,RW,2,2,1,1,-1,11,3,,0,0,0
+skater,23358,RaYzR--23,CHW,LW,2,2,1,1,-2,7,1,,0,0,0
+skater,57479,Supreme_Team69,MON,LD,2,2,1,1,2,6,2,,0,0,0
+skater,22422,That1Had2Hurt2,EDM,LD,2,2,1,1,3,4,0,,0,0,0
+skater,80626,WassI19I,PGC,RW,3,2,1,1,2,16,0,,0,0,0
+skater,20735,WHYAMISORAW,PGC,LD,4,2,1,1,1,5,1,,0,0,0
+skater,19670,Wizzy LL,QUE,C,1,2,1,1,-1,4,3,,0,0,0
+skater,18817,xKLuTchDoLphiNx,GUE,RD,3,2,1,1,2,5,5,,0,0,0
+skater,81085,Beaumeester022,VIC,RW,2,2,0,2,-2,2,0,,0,0,0
+skater,80517,bgustafson41,CHW,LD,2,2,0,2,4,1,4,,0,0,0
+skater,7126,BigSaveNabokov,SHA,LD,5,2,0,2,-1,1,1,,0,0,0
+skater,40739,Blaven,TCA,RD,2,2,0,2,2,2,7,,0,0,0
+skater,33233,Brunicke,NBB,LD,3,2,0,2,2,4,2,,0,0,0
+skater,49764,brunsy38,TCA,LD,4,2,0,2,-3,3,1,,0,0,0
+skater,43501,Butterov,BRM,RW,2,2,0,2,-2,4,0,,0,0,0
+skater,18698,CFairman7,SHA,LD,4,2,0,2,-13,7,3,,0,0,0
+skater,78795,ChaseWx,BRM,C,2,2,0,2,-2,5,1,,0,0,0
+skater,25182,churchy1707,VDO,RD,4,2,0,2,-9,1,1,,0,0,0
+skater,76930,Chxse-FG,MON,RD,2,2,0,2,2,4,0,,0,0,0
+skater,80303,ClxpNHL,MON,RW,2,2,0,2,2,9,7,,0,0,0
+skater,74537,CopeDevil,CBE,LD,4,2,0,2,-4,3,3,,0,0,0
+skater,62583,CrashOfAether,BFD,LD,3,2,0,2,-5,2,0,,0,0,0
+skater,79462,doubleanklesbg,SSM,LD,1,2,0,2,5,0,0,,0,0,0
+skater,55874,El_Barbu97,QUE,LD,2,2,0,2,-2,1,1,,0,0,0
+skater,59317,Ellustrious,SCB,RD,6,2,0,2,-18,1,3,,0,0,0
+skater,54267,eZ_WiNS-313,VDO,RD,3,2,0,2,-3,2,1,,0,0,0
+skater,52034,Falzax,PGC,LD,3,2,0,2,2,1,1,,0,0,0
+skater,80941,FellaFactory,BAR,LD,2,2,0,2,-2,2,9,,0,0,0
+skater,10206,I Scribbzy I,SHA,LW,2,2,0,2,1,5,2,,0,0,0
+skater,59112,I-KRAZY-GR33K,TCA,RD,4,2,0,2,-4,5,2,,0,0,0
+skater,25157,Illgill89,NBB,RD,3,2,0,2,-2,0,14,,0,0,0
+skater,76099,Iso K4N,MON,LW,2,2,0,2,-1,10,6,,0,0,0
+skater,40380,iTzOutLawDemo-,CHW,RD,2,2,0,2,-2,3,3,,0,0,0
+skater,65973,KFChickenz,ERI,RD,5,2,0,2,3,9,7,,0,0,0
+skater,67342,Klap4596,MON,RD,3,2,0,2,4,1,0,,0,0,0
+skater,79096,kleboldz,BAR,RD,2,2,0,2,1,3,0,,0,0,0
+skater,80244,lepatnelson,EDM,RD,2,2,0,2,-4,12,0,,0,0,0
+skater,8692,lMoreault_x_89l,KGN,C,1,2,0,2,-1,3,1,,0,0,0
+skater,60798,Lx_Math_x87,QUE,LW,1,2,0,2,-1,1,11,,0,0,0
+skater,7714,MikeeTeeze,KGN,RD,1,2,0,2,1,0,0,,0,0,0
+skater,37352,MikeTysonzTiger-,SHE,C,2,2,0,2,-1,3,0,,0,0,0
+skater,80026,morganlynn1996_85689,EDM,RW,2,2,0,2,0,5,4,,0,0,0
+skater,54266,ncs220,VDO,LD,3,2,0,2,2,8,1,,0,0,0
+skater,4837,NHL JL 13,KGN,LW,2,2,0,2,-9,8,0,,0,0,0
+skater,77904,NitrousMorencyy,QUE,RD,2,2,0,2,1,1,7,,0,0,0
+skater,23773,ObliviousLAX,RDR,LD,2,2,0,2,6,0,0,,0,0,0
+skater,39040,oDeletedUser,SAR,RD,2,2,0,2,-2,2,4,,0,0,0
+skater,76952,PeePDub,MHT,LD,2,2,0,2,-1,1,1,,0,0,0
+skater,73381,PettyWap2108,SBY,LD,3,2,0,2,0,6,1,,0,0,0
+skater,10666,RapidCalf217667,SSM,LD,3,2,0,2,0,7,8,,0,0,0
+skater,72783,Real_Fat_M,PGC,LD,3,2,0,2,4,0,3,,0,0,0
+skater,79072,reddaddy69,BRM,RD,3,2,0,2,1,2,4,,0,0,0
+skater,79545,shape420,KGN,RD,2,2,0,2,-6,0,2,,0,0,0
+skater,9276,Sourslap2,SAG,RD,6,2,0,2,3,3,5,,0,0,0
+skater,54597,Styles007Qc,CHI,RD,6,2,0,2,3,12,9,,0,0,0
+skater,71890,Sxsa ot,VIC,RW,2,2,0,2,3,9,1,,0,0,0
+skater,63852,Tatious,RDR,LW,2,2,0,2,-3,2,12,,0,0,0
+skater,75183,Thebrindlebeast,HFX,LD,3,2,0,2,-1,2,4,,0,0,0
+skater,31385,Unh0lyxSn1pe,SPO,RD,4,2,0,2,4,5,6,,0,0,0
+skater,25828,UnhealthySCR,VVL,LD,2,2,0,2,2,1,1,,0,0,0
+skater,7340,W McCauley 4,CBE,LW,4,2,0,2,-2,22,1,,0,0,0
+skater,17032,xPolskaaa--92,PAR,LD,2,2,0,2,3,3,1,,0,0,0
+skater,48606,xScabs-_-,DRU,RD,1,2,0,2,7,1,3,,0,0,0
+skater,55363,zXn-flizxq,BAR,C,2,2,0,2,-2,4,13,,0,0,0
+skater,9578,BosomeMustache,FLT,RW,2,1,1,0,1,8,24,,0,0,0
+skater,80392,burningbadger95,VIC,LW,1,1,1,0,-3,5,1,,0,0,0
+skater,77958,Bybdouce,MHT,LW,2,1,1,0,-8,5,4,,0,0,0
+skater,81081,futtbucker110447,VDO,RW,1,1,1,0,-3,2,2,,0,0,0
+skater,20757,Greeno1822,CHA,LD,1,1,1,0,4,1,1,,0,0,0
+skater,78914,iambigbuck2,CBE,RD,4,1,1,0,-8,5,4,,0,0,0
+skater,37699,Jimbo_Slice093,CBE,LD,4,1,1,0,-2,8,1,,0,0,0
+skater,81312,kaotic_gaming,DRU,LW,1,1,1,0,0,10,0,,0,0,0
+skater,36518,KarlssonIsGod,BRM,LD,2,1,1,0,-2,2,1,,0,0,0
+skater,74161,Khlomov,SAR,LD,2,1,1,0,2,6,8,,0,0,0
+skater,6779,L51lzeus,PEN,RD,1,1,1,0,-4,4,2,,0,0,0
+skater,79253,lumck17,CHA,LW,2,1,1,0,-4,5,0,,0,0,0
+skater,81031,majorbigmeat,RDR,C,1,1,1,0,-3,5,1,,0,0,0
+skater,17148,RunRitzdogg25,KEL,C,1,1,1,0,-2,5,0,,0,0,0
+skater,8204,Seducier,TCA,LW,1,1,1,0,-1,7,7,,0,0,0
+skater,74374,SilvaSpooner,KEL,C,2,1,1,0,-7,5,10,,0,0,0
+skater,70378,Teal A Door7,CHA,LD,2,1,1,0,2,2,2,,0,0,0
+skater,76113,xJarvis24x,KEL,RD,2,1,1,0,0,1,2,,0,0,0
+skater,65719,xKLx Legacy24,KEL,RW,2,1,1,0,-7,4,5,,0,0,0
+skater,71611,A DefiantTurtle,SPO,RD,3,1,0,1,-1,1,5,,0,0,0
+skater,8735,Alienitis,VDO,RD,3,1,0,1,-6,2,2,,0,0,0
+skater,78245,Anti Bouaiben,EDM,LD,2,1,0,1,-1,2,6,,0,0,0
+skater,39163,Arma450,RDR,RD,3,1,0,1,-2,2,0,,0,0,0
+skater,64517,badnews1134,VVL,LD,3,1,0,1,1,0,6,,0,0,0
+skater,76866,Chabxt-,BAR,RD,3,1,0,1,2,1,14,,0,0,0
+skater,34691,CHIPcote57,SCB,LD,2,1,0,1,-9,2,2,,0,0,0
+skater,79551,co co chris o 4,PEN,RW,1,1,0,1,1,1,0,,0,0,0
+skater,73963,DaFannMann,KEL,RD,1,1,0,1,-2,4,0,,0,0,0
+skater,75552,Donreg92,SAG,C,2,1,0,1,-2,5,6,,0,0,0
+skater,70686,Eagleeee141,PAR,RD,3,1,0,1,1,3,5,,0,0,0
+skater,46861,EazyBreezy_91,CHA,RD,2,1,0,1,-1,7,0,,0,0,0
+skater,80903,edspecial.,MHT,RD,2,1,0,1,4,1,0,,0,0,0
+skater,11930,GeeReeDoh,SBY,RD,3,1,0,1,0,0,0,,0,0,0
+skater,80890,govols817,PEN,RD,4,1,0,1,0,8,0,,0,0,0
+skater,12849,GR1ZZI03I,FLT,LD,3,1,0,1,1,0,3,,0,0,0
+skater,62110,H3 SprX,SAR,LD,2,1,0,1,-4,0,2,,0,0,0
+skater,51245,harkov,BLB,RD,2,1,0,1,-2,8,0,,0,0,0
+skater,11448,Haze2513,VIC,RW,1,1,0,1,-3,6,2,,0,0,0
+skater,78237,HR2_crash12,PEN,C,2,1,0,1,-3,2,0,,0,0,0
+skater,46442,I Minsky I,SAR,LD,3,1,0,1,-2,0,0,,0,0,0
+skater,74456,IckyyVicky,MON,LD,3,1,0,1,-3,5,7,,0,0,0
+skater,81115,Im Ruddy,SBY,RD,3,1,0,1,-6,1,13,,0,0,0
+skater,79340,IVcrwIV,VVL,RD,2,1,0,1,2,3,3,,0,0,0
+skater,16902,Kingfromqueens78,KEL,LD,2,1,0,1,-7,6,0,,0,0,0
+skater,47199,KnightLax27,SHE,LD,2,1,0,1,-1,5,1,,0,0,0
+skater,77256,Kxprizovvv,SAR,C,2,1,0,1,-2,1,5,,0,0,0
+skater,79062,lamonte0812_21192,SPO,LW,4,1,0,1,2,16,16,,0,0,0
+skater,61568,littlepinguu,MHT,RD,1,1,0,1,-5,0,5,,0,0,0
+skater,52767,ll LAX94 ll,SSM,RD,4,1,0,1,-10,5,2,,0,0,0
+skater,80268,lLittleNicky12l,MHT,C,1,1,0,1,-5,1,1,,0,0,0
+skater,8082,lukydouky,MON,LD,2,1,0,1,5,3,1,,0,0,0
+skater,12856,MAnders0n2,KEL,LD,1,1,0,1,-2,0,1,,0,0,0
+skater,56924,Mcflyyyyy4401,DRU,LD,2,1,0,1,8,0,2,,0,0,0
+skater,42429,MillaTime11029,EDM,RD,2,1,0,1,0,2,1,,0,0,0
+skater,56712,moose98,TCA,LD,2,1,0,1,1,2,1,,0,0,0
+skater,67147,Nickiscool28,RDR,LD,2,1,0,1,1,1,1,,0,0,0
+skater,21158,Oceebee,BLB,RD,1,1,0,1,-2,0,7,,0,0,0
+skater,77188,PuppetMastahIII,FLT,RD,2,1,0,1,-3,3,9,,0,0,0
+skater,65554,RougeCore,BLB,LD,1,1,0,1,-1,2,0,,0,0,0
+skater,72396,RuthlessHUTCH,VIC,LD,2,1,0,1,-2,1,4,,0,0,0
+skater,66483,Shaun1126,BRM,RD,2,1,0,1,-2,2,0,,0,0,0
+skater,21603,Society787PR,GUE,LD,2,1,0,1,-2,2,4,,0,0,0
+skater,58615,SoulinHockey,CHA,C,2,1,0,1,-4,6,0,,0,0,0
+skater,77928,Spicy-Big-Dad-9,DRU,LD,2,1,0,1,3,2,11,,0,0,0
+skater,60683,Sploodle,SHA,RD,3,1,0,1,-2,2,1,,0,0,0
+skater,31982,sportsfreakxxii,RDR,RW,1,1,0,1,-3,1,1,,0,0,0
+skater,16041,Stayy Sidewayys,MHT,RD,2,1,0,1,-3,1,0,,0,0,0
+skater,54764,Stealth2308,KGN,RD,1,1,0,1,-1,4,2,,0,0,0
+skater,28646,Sunz,PAR,LD,3,1,0,1,1,4,4,,0,0,0
+skater,73516,SwizzDekes,BFD,LD,3,1,0,1,-5,2,4,,0,0,0
+skater,36063,SWRV Phantom,SBY,LD,3,1,0,1,-5,3,0,,0,0,0
+skater,80287,teddy2442,CHW,C,1,1,0,1,-2,2,0,,0,0,0
+skater,52427,TFL Holiday,BRM,LD,3,1,0,1,1,2,2,,0,0,0
+skater,31039,Thebaldeagle69,VVL,RD,2,1,0,1,-6,3,10,,0,0,0
+skater,70655,ThePigeon09,PAR,C,1,1,0,1,-4,0,0,,0,0,0
+skater,64671,Therealjohncandy,DRU,C,1,1,0,1,0,0,7,,0,0,0
+skater,78850,ThorLeSoir,QUE,RD,2,1,0,1,-2,6,2,,0,0,0
+skater,24666,Tibbytwo,PGC,RD,3,1,0,1,4,2,11,,0,0,0
+skater,78411,TJ JOHNSON08611,VVL,RW,1,1,0,1,-1,2,0,,0,0,0
+skater,29860,Treffeisen96,FLT,LD,2,1,0,1,-1,2,10,,0,0,0
+skater,79200,tthehorse,KGN,LD,2,1,0,1,-6,1,0,,0,0,0
+skater,7133,Westy x88x,PEN,LD,2,1,0,1,-3,1,4,,0,0,0
+skater,70939,X KING REIGN X,KEL,LW,2,1,0,1,-7,6,11,,0,0,0
+skater,59543,xW3RMZx,SHE,C,2,1,0,1,-1,3,2,,0,0,0
+skater,5817,Xxx rj xxx,MHT,LD,1,1,0,1,0,1,1,,0,0,0
+skater,48502,zEDMz,KEL,RW,1,1,0,1,-2,5,2,,0,0,0
+skater,43704,aCanadianGamer,BRM,LD,2,0,0,0,0,2,1,,0,0,0
+skater,59241,Babayaka4420,RDR,LD,1,0,0,0,-3,4,1,,0,0,0
+skater,29643,beastkid558,VDO,G,4,0,0,0,0,0,0,,0,0,0
+skater,47036,BeerxCaptain71,SPO,LD,3,0,0,0,2,2,1,,0,0,0
+skater,25402,big_tony666,SHA,LW,1,0,0,0,-3,2,0,,0,0,0
+skater,33400,blackbelt5693,CHA,G,2,0,0,0,0,0,0,,0,0,0
+skater,57392,Blake1288,CHA,RD,2,0,0,0,1,4,0,,0,0,0
+skater,31998,Blitzburgh_31,CBE,LD,4,0,0,0,-8,9,6,,0,0,0
+skater,70523,BolSaKiee,EDM,G,4,0,0,0,0,0,0,,0,0,0
+skater,79653,BowmanMentallity,VVL,G,4,0,0,0,0,0,0,,0,0,0
+skater,51589,Brevonious,HFX,G,6,0,0,0,0,0,0,,0,0,0
+skater,81238,burz08,CHW,LD,3,0,0,0,-4,4,14,,0,0,0
+skater,40257,Butcher73_Qc,SAR,G,2,0,0,0,0,0,0,,0,0,0
+skater,73234,BuzzFerda69,FLT,G,4,0,0,0,0,0,0,,0,0,0
+skater,21393,Canate,ERI,G,5,0,0,0,0,0,0,,0,0,0
+skater,6385,Chel Guy,HFX,RD,4,0,0,0,6,4,7,,0,0,0
+skater,44860,Chillzman,CHA,RD,2,0,0,0,-2,2,3,,0,0,0
+skater,57444,Cormsby88,BRM,RD,2,0,0,0,0,1,0,,0,0,0
+skater,73374,Cpt McCoral,RDR,G,2,0,0,0,0,0,0,,0,0,0
+skater,62253,Crawford 50x,TCA,G,4,0,0,0,0,0,0,,0,0,0
+skater,71493,Creamy7268,MON,RD,2,0,0,0,-2,0,6,,0,0,0
+skater,81251,DeadlyBeren,HFX,G,2,0,0,0,0,0,0,,0,0,0
+skater,34590,Deno x 51,SHA,RD,4,0,0,0,-13,8,9,,0,0,0
+skater,70847,disgraziiatooo,CHW,G,4,0,0,0,0,0,0,,0,0,0
+skater,74270,Doc_Plonker,VVL,G,3,0,0,0,0,0,0,,0,0,0
+skater,14255,DUCAS I8I,MON,G,2,0,0,0,0,0,0,,0,0,0
+skater,77315,DuncanTheWalrus,CBE,G,8,0,0,0,0,0,0,,0,0,0
+skater,80443,dunzy9510,SPO,G,2,0,0,0,0,0,0,,0,0,0
+skater,67180,Eclipse I90I,KEL,G,2,0,0,0,0,0,0,,0,0,0
+skater,78407,EgregiousMonke,SAG,G,6,0,0,0,0,0,0,,0,0,0
+skater,15980,EVO Volcano,CHA,G,4,0,0,0,0,0,0,,0,0,0
+skater,43329,eXecuti0n80,GUE,RD,2,0,0,0,-2,3,0,,0,0,0
+skater,79201,fcj727,PAR,G,1,0,0,0,0,0,0,,0,0,0
+skater,21527,Fedorov91X,SAR,G,5,0,0,0,0,0,0,,0,0,0
+skater,75303,Ferland52,QUE,G,4,0,0,0,0,0,0,,0,0,0
+skater,73474,Fil x 8,BAR,G,4,0,0,0,0,0,0,,0,0,0
+skater,64300,FINSeRe,DRU,G,3,0,0,0,0,0,0,,0,0,0
+skater,58230,Fire ghoost7445,CHI,G,6,0,0,0,0,0,0,,0,0,0
+skater,78999,firemedic203,SCB,LD,1,0,0,0,-6,0,0,,0,0,0
+skater,78288,Freedoms_A_Must1,RDR,G,4,0,0,0,0,0,0,,0,0,0
+skater,75590,Froggy9682,FLT,LW,1,0,0,0,-2,3,0,,0,0,0
+skater,70871,Gottabedre006,CHW,G,2,0,0,0,-6,1,0,,0,0,0
+skater,11287,hairydawg05,CBE,G,2,0,0,0,0,0,0,,0,0,0
+skater,77220,HAWK8TUAH,CHW,G,5,0,0,0,0,0,0,,0,0,0
+skater,40409,Heedlessjem420,GUE,C,2,0,0,0,-2,3,1,,0,0,0
+skater,74425,Hull n Oates234,CBE,RD,1,0,0,0,-4,1,2,,0,0,0
+skater,50294,hully17,SHA,G,5,0,0,0,0,0,0,,0,0,0
+skater,77171,Huskroo,GUE,G,4,0,0,0,0,0,0,,0,0,0
+skater,73168,I Kolosov I,PEN,G,2,0,0,0,0,0,0,,0,0,0
+skater,68174,I WeaponX I1958,KEL,RD,2,0,0,0,-7,0,4,,0,0,0
+skater,79349,ianthegr81,CHW,RD,3,0,0,0,-4,1,4,,0,0,0
+skater,57283,Its WannaBe,DRU,G,2,0,0,0,0,0,0,,0,0,0
+skater,44374,itsjust2RUG,FLT,RD,2,0,0,0,-1,4,0,,0,0,0
+skater,36288,iTzDeezTendy31,SCB,G,5,0,0,0,0,0,0,,0,0,0
+skater,16691,J_Carlos_96,KGN,RD,2,0,0,0,-6,2,0,,0,0,0
+skater,74104,Jaymo171717,BFD,G,2,0,0,0,0,0,0,,0,0,0
+skater,80994,jayric2,BFD,G,5,0,0,0,0,0,0,,0,0,0
+skater,44085,jheymac,SHE,RD,2,0,0,0,-1,0,0,,0,0,0
+skater,62823,JohnEWalker,SHE,G,2,0,0,0,0,0,0,,0,0,0
+skater,66999,KrunchyKow,RDR,RD,1,0,0,0,-3,2,1,,0,0,0
+skater,40991,l9lPLAYMAKERl9l,MHT,G,2,0,0,0,0,0,0,,0,0,0
+skater,72460,ladiesigodown2,VIC,G,3,0,0,0,0,0,0,,0,0,0
+skater,76626,LIL_Dawso,CHA,C,2,0,0,0,-1,6,2,,0,0,0
+skater,50128,magic fluffy,FLT,LD,3,0,0,0,1,3,1,,0,0,0
+skater,79499,mattd_55,VIC,RD,2,0,0,0,3,0,1,,0,0,0
+skater,78814,Moossiahh,KEL,G,3,0,0,0,0,0,0,,0,0,0
+skater,64497,NABOKOVx1995,CHI,G,9,0,0,0,0,0,0,,0,0,0
+skater,70399,Nackers_71,CHI,RD,6,0,0,0,-4,6,2,,0,0,0
+skater,9221,nbeast1,VDO,LW,1,0,0,0,-3,1,2,,0,0,0
+skater,79607,NBK1016,VIC,G,2,0,0,0,0,0,0,,0,0,0
+skater,73693,Newellski,NBB,LD,3,0,0,0,-2,2,0,,0,0,0
+skater,37214,NigelFromTinder,SBY,G,6,0,0,0,0,0,0,,0,0,0
+skater,79505,nothargi4200,BLB,G,2,0,0,0,0,0,0,,0,0,0
+skater,48069,NYfrijoles,VVL,LD,1,0,0,0,-3,1,0,,0,0,0
+skater,41413,oNitrate,NBB,G,5,0,0,0,0,0,0,,0,0,0
+skater,59812,PapaDimez,KGN,G,3,0,0,0,0,0,0,,0,0,0
+skater,70676,pat_lafontaine16,EDM,G,2,0,0,0,0,0,0,,0,0,0
+skater,60301,PDubss-,CHA,LD,2,0,0,0,1,2,6,,0,0,0
+skater,78368,PeakzReturn,PEN,G,7,0,0,0,0,0,0,,0,0,0
+skater,28003,pemm,MON,G,5,0,0,0,0,0,0,,0,0,0
+skater,9713,Philliesgreat08,SSM,G,5,0,0,0,0,0,0,,0,0,0
+skater,13445,pmh50xx,GUE,G,3,0,0,0,0,0,0,,0,0,0
+skater,15490,PRKz_Jugg,SPO,G,4,0,0,0,0,0,0,,0,0,0
+skater,31711,Psych_Funk19,EDM,RD,2,0,0,0,2,0,3,,0,0,0
+skater,62640,Pxrekh,BLB,LD,2,0,0,0,3,0,4,,0,0,0
+skater,76522,RAMER5440,BRM,G,3,0,0,0,0,0,0,,0,0,0
+skater,67542,raph_dubois16,SSM,G,4,0,0,0,0,0,0,,0,0,0
+skater,65334,Rshawzie,PGC,G,4,0,0,0,0,0,0,,0,0,0
+skater,37464,Sabreshockey716,VDO,LW,2,0,0,0,-12,9,3,,0,0,0
+skater,77437,Sharp-laugh,SPO,LD,3,0,0,0,-1,0,0,,0,0,0
+skater,54633,Shrubbrother,BLB,G,3,0,0,0,0,0,0,,0,0,0
+skater,67452,slang07,PEN,C,2,0,0,0,-10,5,0,,0,0,0
+skater,71528,SlipperyPuppy3,MON,C,2,0,0,0,-2,11,2,,0,0,0
+skater,69915,snaekesq,BFD,C,1,0,0,0,-3,10,1,,0,0,0
+skater,13966,SnapBackJesus,FLT,C,2,0,0,0,-4,5,8,,0,0,0
+skater,74337,Snipperjbird,EDM,LW,1,0,0,0,-2,3,1,,0,0,0
+skater,40426,spacejay7,ERI,G,9,0,0,0,0,0,0,,0,0,0
+skater,7919,Stith00,PAR,LD,1,0,0,0,-4,0,0,,0,0,0
+skater,78425,Stolikerr,PAR,G,4,0,0,0,0,0,0,,0,0,0
+skater,33710,Stoogs-,BLB,RD,2,0,0,0,-2,1,2,,0,0,0
+skater,74201,Strachan73,FLT,G,2,0,0,0,0,0,0,,0,0,0
+skater,55526,T0L_L4NGL01S95,QUE,G,2,0,0,0,0,0,0,,0,0,0
+skater,80611,t_soap49,FLT,RD,1,0,0,0,-2,1,0,,0,0,0
+skater,80560,TBizzy_15,VIC,RD,1,0,0,0,-3,1,2,,0,0,0
+skater,80982,terryeh23,TCA,G,5,0,0,0,0,0,0,,0,0,0
+skater,62041,The Dude5993,ERI,LD,4,0,0,0,-5,4,1,,0,0,0
+skater,52850,The16thgunner,VDO,G,7,0,0,0,0,0,0,,0,0,0
+skater,19367,ToughCutsYT,MON,RW,2,0,0,0,-2,6,7,,0,0,0
+skater,54783,TreeEE5,NBB,G,5,0,0,0,0,0,0,,0,0,0
+skater,65771,Triniboi2003,SCB,G,8,0,0,0,0,0,0,,0,0,0
+skater,77795,Trixinity1,BAR,G,1,0,0,0,0,0,0,,0,0,0
+skater,8123,Und3rSh0t4487,SBY,G,4,0,0,0,0,0,0,,0,0,0
+skater,40528,VeryBadAtChel-X-,KGN,G,2,0,0,0,0,0,0,,0,0,0
+skater,77782,Vincethehammer,VIC,LD,1,0,0,0,-3,3,2,,0,0,0
+skater,66906,vlexx21,SAG,G,9,0,0,0,0,0,0,,0,0,0
+skater,79421,west1ns,PGC,G,2,0,0,0,0,0,0,,0,0,0
+skater,50400,xBlaknite,DRU,C,1,0,0,0,0,3,0,,0,0,0
+skater,44733,xFrankxLegiTx,QUE,LD,2,0,0,0,1,0,4,,0,0,0
+skater,65575,xSchxefxrl48l,ERI,RD,1,0,0,0,-3,1,2,,0,0,0
+skater,79315,XxGuentzel59xX,BRM,G,4,0,0,0,0,0,0,,0,0,0
+skater,66649,XxVaughnX36,MHT,G,3,0,0,0,0,0,0,,0,0,0
+skater,79184,Yhasis,PEN,LD,4,0,0,0,0,2,5,,0,0,0
+skater,30281,Zeus_Zwick,SHA,G,7,0,0,0,0,0,0,,0,0,0
+skater,80008,zombi3_4_lif3,SHE,G,4,0,0,0,0,0,0,,0,0,0
+goalie,80443,dunzy9510,SPO,G,6,0,0,0,0,0,0,0.913,104,9,1
+goalie,15980,EVO Volcano,CHA,G,4,0,0,0,0,0,0,0.912,57,5,2
+goalie,13445,pmh50xx,GUE,G,3,0,0,0,0,0,0,0.907,43,4,0
+goalie,57283,Its WannaBe,DRU,G,2,0,0,0,0,0,0,0.905,21,2,1
+goalie,64300,FINSeRe,DRU,G,3,0,0,0,0,0,0,0.902,41,4,1
+goalie,74201,Strachan73,FLT,G,2,0,0,0,0,0,0,0.897,39,4,0
+goalie,51589,Brevonious,HFX,G,7,0,0,0,0,0,0,0.893,122,13,1
+goalie,65334,Rshawzie,PGC,G,6,0,0,0,0,0,0,0.890,100,11,0
+goalie,64497,NABOKOVx1995,CHI,G,9,0,0,0,0,0,0,0.882,161,19,2
+goalie,8123,Und3rSh0t4487,SBY,G,4,0,0,0,0,0,0,0.882,68,8,0
+goalie,79653,BowmanMentallity,VVL,G,4,0,0,0,0,0,0,0.875,64,8,0
+goalie,80008,zombi3_4_lif3,SHE,G,4,0,0,0,0,0,0,0.872,47,6,2
+goalie,76522,RAMER5440,BRM,G,3,0,0,0,0,0,0,0.871,62,8,0
+goalie,78425,Stolikerr,PAR,G,8,0,0,0,0,0,0,0.867,90,12,2
+goalie,79315,XxGuentzel59xX,BRM,G,4,0,0,0,0,0,0,0.862,65,9,0
+goalie,78407,EgregiousMonke,SAG,G,6,0,0,0,0,0,0,0.855,83,12,1
+goalie,73168,I Kolosov I,PEN,G,2,0,0,0,0,0,0,0.854,41,6,0
+goalie,33400,blackbelt5693,CHA,G,2,0,0,0,0,0,0,0.848,33,5,0
+goalie,28003,pemm,MON,G,5,0,0,0,0,0,0,0.847,85,13,0
+goalie,62253,Crawford 50x,TCA,G,4,0,0,0,0,0,0,0.846,65,10,0
+goalie,62823,JohnEWalker,SHE,G,2,0,0,0,0,0,0,0.846,26,4,0
+goalie,66906,vlexx21,SAG,G,13,0,0,0,0,0,0,0.845,168,26,3
+goalie,15490,PRKz_Jugg,SPO,G,4,0,0,0,0,0,0,0.844,64,10,1
+goalie,54783,TreeEE5,NBB,G,5,0,0,0,0,0,0,0.843,102,16,1
+goalie,72460,ladiesigodown2,VIC,G,3,0,0,0,0,0,0,0.837,43,7,0
+goalie,79421,west1ns,PGC,G,4,0,0,0,0,0,0,0.837,49,8,0
+goalie,77315,DuncanTheWalrus,CBE,G,8,0,0,0,0,0,0,0.835,121,20,2
+goalie,9713,Philliesgreat08,SSM,G,9,0,0,0,0,0,0,0.832,167,28,1
+goalie,40257,Butcher73_Qc,SAR,G,2,0,0,0,0,0,0,0.830,47,8,0
+goalie,11287,hairydawg05,CBE,G,2,0,0,0,0,0,0,0.829,35,6,1
+goalie,77795,Trixinity1,BAR,G,5,0,0,0,0,0,0,0.828,64,11,0
+goalie,37214,NigelFromTinder,SBY,G,6,0,0,0,0,0,0,0.827,104,18,0
+goalie,73374,Cpt McCoral,RDR,G,2,0,0,0,0,0,0,0.821,28,5,0
+goalie,79607,NBK1016,VIC,G,2,0,0,0,0,0,0,0.821,39,7,0
+goalie,21527,Fedorov91X,SAR,G,5,0,0,0,0,0,0,0.819,94,17,0
+goalie,67180,Eclipse I90I,KEL,G,2,0,0,0,0,0,0,0.816,38,7,0
+goalie,81251,DeadlyBeren,HFX,G,4,0,0,0,0,0,0,0.812,64,12,1
+goalie,70847,disgraziiatooo,CHW,G,4,0,0,0,0,0,0,0.810,63,12,0
+goalie,65771,Triniboi2003,SCB,G,12,0,0,0,0,0,0,0.810,210,40,0
+goalie,77220,HAWK8TUAH,CHW,G,5,0,0,0,0,0,0,0.805,87,17,0
+goalie,75303,Ferland52,QUE,G,4,0,0,0,0,0,0,0.803,71,14,0
+goalie,78368,PeakzReturn,PEN,G,7,0,0,0,0,0,0,0.802,96,19,0
+goalie,30281,Zeus_Zwick,SHA,G,7,0,0,0,0,0,0,0.802,101,20,0
+goalie,14255,DUCAS I8I,MON,G,2,0,0,0,0,0,0,0.800,25,5,0
+goalie,80982,terryeh23,TCA,G,5,0,0,0,0,0,0,0.800,80,16,1
+goalie,73234,BuzzFerda69,FLT,G,4,0,0,0,0,0,0,0.797,64,13,0
+goalie,73474,Fil x 8,BAR,G,4,0,0,0,0,0,0,0.795,73,15,1
+goalie,41413,oNitrate,NBB,G,5,0,0,0,0,0,0,0.795,83,17,0
+goalie,70523,BolSaKiee,EDM,G,4,0,0,0,0,0,0,0.793,58,12,0
+goalie,21393,Canate,ERI,G,5,0,0,0,0,0,0,0.793,92,19,1
+goalie,40426,spacejay7,ERI,G,9,0,0,0,0,0,0,0.790,124,26,1
+goalie,66649,XxVaughnX36,MHT,G,3,0,0,0,0,0,0,0.790,62,13,0
+goalie,54633,Shrubbrother,BLB,G,3,0,0,0,0,0,0,0.788,52,11,0
+goalie,52850,The16thgunner,VDO,G,7,0,0,0,0,0,0,0.788,132,28,0
+goalie,67542,raph_dubois16,SSM,G,4,0,0,0,0,0,0,0.780,41,9,0
+goalie,74104,Jaymo171717,BFD,G,6,0,0,0,0,0,0,0.779,86,19,0
+goalie,55526,T0L_L4NGL01S95,QUE,G,2,0,0,0,0,0,0,0.767,30,7,0
+goalie,58230,Fire ghoost7445,CHI,G,9,0,0,0,0,0,0,0.755,155,38,0
+goalie,77171,Huskroo,GUE,G,4,0,0,0,0,0,0,0.754,57,14,0
+goalie,59812,PapaDimez,KGN,G,3,0,0,0,0,0,0,0.754,57,14,0
+goalie,74270,Doc_Plonker,VVL,G,3,0,0,0,0,0,0,0.750,48,12,0
+goalie,79201,fcj727,PAR,G,2,0,0,0,0,0,0,0.741,27,7,1
+goalie,78288,Freedoms_A_Must1,RDR,G,4,0,0,0,0,0,0,0.740,50,13,0
+goalie,40991,l9lPLAYMAKERl9l,MHT,G,2,0,0,0,0,0,0,0.738,42,11,0
+goalie,70676,pat_lafontaine16,EDM,G,2,0,0,0,0,0,0,0.737,38,10,0
+goalie,78814,Moossiahh,KEL,G,3,0,0,0,0,0,0,0.729,59,16,0
+goalie,80994,jayric2,BFD,G,5,0,0,0,0,0,0,0.721,61,17,1
+goalie,40528,VeryBadAtChel-X-,KGN,G,2,0,0,0,0,0,0,0.719,32,9,0
+goalie,50294,hully17,SHA,G,5,0,0,0,0,0,0,0.718,85,24,0
+goalie,58220,Ohboy_shy03,SAG,G,1,,,,,,,0.714,7,2,0
+goalie,29643,beastkid558,VDO,G,4,0,0,0,0,0,0,0.699,73,22,0
+goalie,36288,iTzDeezTendy31,SCB,G,6,0,0,0,0,0,0,0.694,98,30,0
+goalie,79505,nothargi4200,BLB,G,2,0,0,0,0,0,0,0.658,38,13,0

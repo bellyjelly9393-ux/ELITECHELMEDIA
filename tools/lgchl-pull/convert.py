@@ -4,7 +4,12 @@ from datetime import datetime, timezone
 
 RAW, OUT = sys.argv[1], sys.argv[2]
 SP = os.path.dirname(os.path.abspath(__file__)) + '/'
-teams = {int(r['id']): r for r in csv.DictReader(open(SP + 'teams.csv'))}
+# TEAMS / LEAGUE / LEAGUE_ID / SEASON / SCHEDULED env vars let the same converter handle LG World Juniors.
+teams = {int(r['id']): r for r in csv.DictReader(open(os.environ.get('TEAMS') or SP + 'teams.csv'))}
+LEAGUE = os.environ.get('LEAGUE', 'LGCHL')
+LEAGUE_ID = int(os.environ.get('LEAGUE_ID', '39'))
+SEASON = int(os.environ.get('SEASON', '55'))
+SCHEDULED = int(os.environ.get('SCHEDULED', '93'))
 sched = {int(r['gid']): (int(r['away']), int(r['home'])) for r in csv.DictReader(open(os.environ['SCHED']))}
 URL = 'https://www.leaguegaming.com/forums/index.php?leaguegaming/league&action=league&page=game&gameid={}'
 NOTES = [
@@ -113,7 +118,7 @@ def convert(raw):
     if raw.get('edit'):
         m = re.search(r'Edited (\d+) time\(s\) The Last edit was by (.*) on (.*)$', raw['edit'])
         if m: edits = dict(count=int(m.group(1)), last_by=m.group(2), last_at=m.group(3))
-    return dict(schema='lg-game-capture-v1', league='LGCHL', league_id=39, season=55, lg_game_id=gid, status=status,
+    return dict(schema='lg-game-capture-v1', league=LEAGUE, league_id=LEAGUE_ID, season=SEASON, lg_game_id=gid, status=status,
                 played_at_text=played, source_url=URL.format(gid), captured_at=raw['captured_at'],
                 away=side['away'], home=side['home'], team_stats=ts, possession_seconds_by_position=poss,
                 skaters=skaters, goalies=goalies, ea_parts=ea, lag_out=len(ea) > 1, edits=edits, notes=NOTES)
@@ -149,8 +154,8 @@ def main():
         for g in games:
             for x in g['goalies']:
                 w.writerow([g['lg_game_id']] + [x[k] for k in gl_cols])
-    cap = dict(league='LGCHL', league_id=39, season=55, game_night=os.environ.get('NIGHT','2026-10-27'), games_scheduled=93, games_included=len(games),
-               complete=len(games) == 93, converted_at=datetime.now(timezone.utc).isoformat(),
+    cap = dict(league=LEAGUE, league_id=LEAGUE_ID, season=SEASON, game_night=os.environ.get('NIGHT','2026-10-27'), games_scheduled=SCHEDULED, games_included=len(games),
+               complete=len(games) == SCHEDULED, converted_at=datetime.now(timezone.utc).isoformat(),
                source="Public LG game pages, read one at a time with 20-25 second gaps in the user's own Chrome; LG game-page data only (no EA part detail)")
     json.dump(cap, open(OUT + '/capture.json', 'w'), indent=1)
     for f in FLAGS: print('FLAG', f)

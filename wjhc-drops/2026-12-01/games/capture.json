@@ -1,0 +1,38 @@
+{
+ "league": "LG World Junior Championships",
+ "league_id": 77,
+ "season": 33,
+ "game_night": "2026-12-01",
+ "games_scheduled": 12,
+ "games_included": 12,
+ "complete": true,
+ "converted_at": "2026-12-02T05:13:21.468855+00:00",
+ "source": "Public LG game pages, read one at a time with 20-25 second gaps in the user's own Chrome; LG game-page data only (no EA part detail)",
+ "flags": [
+  {
+   "lg_game_id": 923977,
+   "side": "both",
+   "note": "Forfeit: LG shows a 1-0 final with no player, goalie or team stats. Use the result only."
+  },
+  {
+   "lg_game_id": 923978,
+   "side": "both",
+   "note": "Forfeit: LG shows a 1-0 final with no player, goalie or team stats. Use the result only."
+  },
+  {
+   "lg_game_id": 923980,
+   "side": "both",
+   "note": "Forfeit: LG shows a 1-0 final with no player, goalie or team stats. Use the result only."
+  },
+  {
+   "lg_game_id": 923983,
+   "side": "both",
+   "note": "Forfeit: LG shows a 1-0 final with no player, goalie or team stats. Use the result only."
+  },
+  {
+   "lg_game_id": 923986,
+   "side": "both",
+   "note": "Forfeit: LG shows a 1-0 final with no player, goalie or team stats. Use the result only."
+  }
+ ]
+}

@@ -20,6 +20,13 @@
    "home": {
     "id": 1079,
     "name": "Slovakia"
+   },
+   "result": {
+    "status": "final",
+    "away": 1,
+    "home": 2,
+    "decidedIn": "OT",
+    "forfeit": false
    }
   },
   {
@@ -33,6 +40,13 @@
    "home": {
     "id": 343,
     "name": "Sweden"
+   },
+   "result": {
+    "status": "final",
+    "away": 2,
+    "home": 1,
+    "decidedIn": "OT",
+    "forfeit": false
    }
   },
   {
@@ -46,6 +60,13 @@
    "home": {
     "id": 532,
     "name": "Germany"
+   },
+   "result": {
+    "status": "final",
+    "away": 2,
+    "home": 3,
+    "decidedIn": "REG",
+    "forfeit": false
    }
   },
   {
@@ -59,6 +80,13 @@
    "home": {
     "id": 341,
     "name": "Canada"
+   },
+   "result": {
+    "status": "final",
+    "away": 3,
+    "home": 2,
+    "decidedIn": "REG",
+    "forfeit": false
    }
   },
   {
@@ -72,6 +100,13 @@
    "home": {
     "id": 344,
     "name": "Finland"
+   },
+   "result": {
+    "status": "final",
+    "away": 1,
+    "home": 9,
+    "decidedIn": "REG",
+    "forfeit": false
    }
   },
   {
@@ -85,6 +120,13 @@
    "home": {
     "id": 404,
     "name": "Switzerland"
+   },
+   "result": {
+    "status": "final",
+    "away": 3,
+    "home": 4,
+    "decidedIn": "OT",
+    "forfeit": false
    }
   },
   {
@@ -98,6 +140,13 @@
    "home": {
     "id": 532,
     "name": "Germany"
+   },
+   "result": {
+    "status": "final",
+    "away": 4,
+    "home": 3,
+    "decidedIn": "REG",
+    "forfeit": false
    }
   },
   {
@@ -111,6 +160,13 @@
    "home": {
     "id": 345,
     "name": "Czechia"
+   },
+   "result": {
+    "status": "final",
+    "away": 1,
+    "home": 6,
+    "decidedIn": "REG",
+    "forfeit": false
    }
   },
   {
@@ -124,6 +180,13 @@
    "home": {
     "id": 341,
     "name": "Canada"
+   },
+   "result": {
+    "status": "final",
+    "away": 3,
+    "home": 2,
+    "decidedIn": "OT",
+    "forfeit": false
    }
   },
   {
@@ -137,6 +200,13 @@
    "home": {
     "id": 344,
     "name": "Finland"
+   },
+   "result": {
+    "status": "final",
+    "away": 5,
+    "home": 4,
+    "decidedIn": "OT",
+    "forfeit": false
    }
   },
   {
@@ -150,6 +220,13 @@
    "home": {
     "id": 342,
     "name": "USA"
+   },
+   "result": {
+    "status": "final",
+    "away": 5,
+    "home": 6,
+    "decidedIn": "OT",
+    "forfeit": false
    }
   },
   {
@@ -163,6 +240,13 @@
    "home": {
     "id": 1079,
     "name": "Slovakia"
+   },
+   "result": {
+    "status": "final",
+    "away": 2,
+    "home": 5,
+    "decidedIn": "REG",
+    "forfeit": false
    }
   },
   {
@@ -176,6 +260,13 @@
    "home": {
     "id": 341,
     "name": "Canada"
+   },
+   "result": {
+    "status": "final",
+    "away": 1,
+    "home": 2,
+    "decidedIn": "REG",
+    "forfeit": false
    }
   },
   {
@@ -189,6 +280,13 @@
    "home": {
     "id": 343,
     "name": "Sweden"
+   },
+   "result": {
+    "status": "final",
+    "away": 2,
+    "home": 6,
+    "decidedIn": "REG",
+    "forfeit": false
    }
   },
   {
@@ -202,6 +300,13 @@
    "home": {
     "id": 345,
     "name": "Czechia"
+   },
+   "result": {
+    "status": "final",
+    "away": 10,
+    "home": 2,
+    "decidedIn": "REG",
+    "forfeit": false
    }
   },
   {
@@ -215,6 +320,13 @@
    "home": {
     "id": 342,
     "name": "USA"
+   },
+   "result": {
+    "status": "final",
+    "away": 2,
+    "home": 3,
+    "decidedIn": "REG",
+    "forfeit": false
    }
   },
   {
@@ -228,6 +340,13 @@
    "home": {
     "id": 344,
     "name": "Finland"
+   },
+   "result": {
+    "status": "final",
+    "away": 1,
+    "home": 2,
+    "decidedIn": "REG",
+    "forfeit": false
    }
   },
   {
@@ -241,6 +360,13 @@
    "home": {
     "id": 1079,
     "name": "Slovakia"
+   },
+   "result": {
+    "status": "final",
+    "away": 2,
+    "home": 4,
+    "decidedIn": "REG",
+    "forfeit": false
    }
   },
   {
@@ -254,6 +380,13 @@
    "home": {
     "id": 345,
     "name": "Czechia"
+   },
+   "result": {
+    "status": "final",
+    "away": 4,
+    "home": 5,
+    "decidedIn": "OT",
+    "forfeit": false
    }
   },
   {
@@ -267,6 +400,13 @@
    "home": {
     "id": 532,
     "name": "Germany"
+   },
+   "result": {
+    "status": "final",
+    "away": 3,
+    "home": 8,
+    "decidedIn": "REG",
+    "forfeit": false
    }
   },
   {
@@ -280,6 +420,13 @@
    "home": {
     "id": 532,
     "name": "Germany"
+   },
+   "result": {
+    "status": "final",
+    "away": 5,
+    "home": 6,
+    "decidedIn": "OT",
+    "forfeit": false
    }
   },
   {
@@ -293,6 +440,13 @@
    "home": {
     "id": 344,
     "name": "Finland"
+   },
+   "result": {
+    "status": "final",
+    "away": 4,
+    "home": 5,
+    "decidedIn": "REG",
+    "forfeit": false
    }
   },
   {
@@ -306,6 +460,13 @@
    "home": {
     "id": 404,
     "name": "Switzerland"
+   },
+   "result": {
+    "status": "final",
+    "away": 6,
+    "home": 2,
+    "decidedIn": "REG",
+    "forfeit": false
    }
   },
   {
@@ -319,6 +480,13 @@
    "home": {
     "id": 341,
     "name": "Canada"
+   },
+   "result": {
+    "status": "final",
+    "away": 3,
+    "home": 2,
+    "decidedIn": "OT",
+    "forfeit": false
    }
   },
   {
@@ -332,6 +500,13 @@
    "home": {
     "id": 341,
     "name": "Canada"
+   },
+   "result": {
+    "status": "final",
+    "away": 1,
+    "home": 0,
+    "decidedIn": "REG",
+    "forfeit": true
    }
   },
   {
@@ -345,6 +520,13 @@
    "home": {
     "id": 342,
     "name": "USA"
+   },
+   "result": {
+    "status": "final",
+    "away": 0,
+    "home": 1,
+    "decidedIn": "REG",
+    "forfeit": true
    }
   },
   {
@@ -358,6 +540,13 @@
    "home": {
     "id": 343,
     "name": "Sweden"
+   },
+   "result": {
+    "status": "final",
+    "away": 2,
+    "home": 1,
+    "decidedIn": "REG",
+    "forfeit": false
    }
   },
   {
@@ -371,6 +560,13 @@
    "home": {
     "id": 345,
     "name": "Czechia"
+   },
+   "result": {
+    "status": "final",
+    "away": 0,
+    "home": 1,
+    "decidedIn": "REG",
+    "forfeit": true
    }
   },
   {
@@ -384,6 +580,13 @@
    "home": {
     "id": 1079,
     "name": "Slovakia"
+   },
+   "result": {
+    "status": "final",
+    "away": 0,
+    "home": 3,
+    "decidedIn": "REG",
+    "forfeit": false
    }
   },
   {
@@ -397,6 +600,13 @@
    "home": {
     "id": 532,
     "name": "Germany"
+   },
+   "result": {
+    "status": "final",
+    "away": 4,
+    "home": 1,
+    "decidedIn": "REG",
+    "forfeit": false
    }
   },
   {
@@ -410,6 +620,13 @@
    "home": {
     "id": 404,
     "name": "Switzerland"
+   },
+   "result": {
+    "status": "final",
+    "away": 0,
+    "home": 1,
+    "decidedIn": "REG",
+    "forfeit": true
    }
   },
   {
@@ -423,6 +640,13 @@
    "home": {
     "id": 345,
     "name": "Czechia"
+   },
+   "result": {
+    "status": "final",
+    "away": 4,
+    "home": 5,
+    "decidedIn": "OT",
+    "forfeit": false
    }
   },
   {
@@ -436,6 +660,13 @@
    "home": {
     "id": 344,
     "name": "Finland"
+   },
+   "result": {
+    "status": "final",
+    "away": 0,
+    "home": 4,
+    "decidedIn": "REG",
+    "forfeit": false
    }
   },
   {
@@ -449,6 +680,13 @@
    "home": {
     "id": 1079,
     "name": "Slovakia"
+   },
+   "result": {
+    "status": "final",
+    "away": 0,
+    "home": 1,
+    "decidedIn": "REG",
+    "forfeit": true
    }
   },
   {
@@ -462,6 +700,13 @@
    "home": {
     "id": 343,
     "name": "Sweden"
+   },
+   "result": {
+    "status": "final",
+    "away": 4,
+    "home": 3,
+    "decidedIn": "OT",
+    "forfeit": false
    }
   },
   {
@@ -475,6 +720,13 @@
    "home": {
     "id": 532,
     "name": "Germany"
+   },
+   "result": {
+    "status": "final",
+    "away": 3,
+    "home": 5,
+    "decidedIn": "REG",
+    "forfeit": false
    }
   }
  ]

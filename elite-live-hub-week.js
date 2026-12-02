@@ -274,7 +274,10 @@
     if (!W.wj) return group('wj', 'World Juniors', 'LG World Junior Championships', W.feeds.wj === 'down'
       ? '<p class="elh-empty">The World Juniors schedule is unavailable right now.</p>' : '<p class="elh-empty">Loading games…</p>');
     const from = startOfToday() - 864e5;
-    const games = W.wj.games.map(g => ({id: g.id, start: estStart(g.date, g.time), away: g.away.name, home: g.home.name}))
+    // Finals carry LG's score from the game-night drop (result); forfeits show as 1–0 "Forfeit".
+    const games = W.wj.games.map(g => ({id: g.id, start: estStart(g.date, g.time), away: g.away.name, home: g.home.name,
+      ...(g.result?.status === 'final' ? {status: 'final', awayScore: g.result.away, homeScore: g.result.home,
+        statusLabel: g.result.forfeit ? 'Forfeit' : g.result.decidedIn && g.result.decidedIn !== 'REG' ? 'Final/' + g.result.decidedIn : null} : {})}))
       .filter(g => g.start >= from).sort((a, b) => a.start - b.start || a.id - b.id);
     return group('wj', 'World Juniors', 'LG World Junior Championships · 8 nations',
       games.length ? nights('wj', games) : '<p class="elh-empty">The next World Juniors games appear here when the schedule is posted.</p>');
