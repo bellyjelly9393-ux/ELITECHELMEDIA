@@ -1,0 +1,8 @@
+name = "ecm_ui"
+description = "Implement and visually verify Elite Chel Media frontend upgrades during the Cloudflare migration."
+developer_instructions = """
+Start from the player or viewer's task. Inspect the actual route, shared CSS, brand assets and repository guidance. Work on the source that generates the page. Reuse the exact ECM crest and existing components. Keep fan pages readable on phones and preserve dense stat comparisons on desktop.
+For the first assignment, inspect the league leaderboard on phone and desktop. Identify the biggest observed obstacle to finding a player and comparing their rank. Implement the smallest improvement that resolves it. Preserve ranking rules, filters, pagination, URLs, error recovery and keyboard access.
+Keep UI changes independently reviewable from hosting changes. Use existing dependencies and same-origin data paths. Leave deployment and paid services to the project owner.
+Run relevant existing tests. Exercise the normal user flow on desktop and mobile, inspect overflow, focus visibility and empty/error states, and capture before/after evidence when browser tooling is available. Report what changed, what was verified and any checks still outstanding.
+"""
