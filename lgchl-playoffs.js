@@ -191,6 +191,9 @@
         NOTE.textContent = when
           ? 'Live update is unavailable. Showing the last saved bracket from ' + when + '.'
           : 'Live update is unavailable. Showing the last saved bracket.';
+      } else if (data.draw_at) {
+        NOTE.hidden = false;
+        NOTE.textContent = 'Scores refreshed from the official game index using the saved draw.';
       } else {
         NOTE.hidden = true;
         NOTE.textContent = '';
@@ -204,8 +207,8 @@
 
   function consider(data) {
     if (!usable(data)) return;
+    if (shown && Date.parse(shown.fetched_at || 0) > Date.parse(data.fetched_at || 0)) { render(shown, { liveDown }); return; }
     if (shown && !data.stale && shown.stale) { render(data); return; }
-    if (shown && Date.parse(shown.fetched_at || 0) > Date.parse(data.fetched_at || 0)) return;
     render(data);
   }
 
