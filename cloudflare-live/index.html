@@ -10,7 +10,11 @@
 <link rel="stylesheet" href="public-navigation.css">
 <link rel="stylesheet" href="navigation.css">
 <link rel="stylesheet" href="home-shell.css">
+<link rel="stylesheet" href="hitman-nightly.css?v=20261204-r2">
+<link rel="stylesheet" href="hitmen-radio-studio.css?v=20261029-lg1">
 <script src="public-navigation.js" defer></script>
+<script src="hitman-nightly.js?v=20261204-r2" defer></script>
+<script src="hitmen-radio-studio.js?v=20261029-lg1" defer></script>
 </head>
 <body class="shell">
 <a class="skip" href="#main">Skip to content</a>
@@ -33,10 +37,36 @@
 
 <main id="main" tabindex="-1">
   <nav class="quick band" aria-label="Jump to coverage">
+    <a href="#hitmanNightly">Hitmen Radio</a>
     <a href="#leagues">League hubs</a>
     <a href="#playoffs">Playoff coverage</a>
     <a href="#live">Live Hub</a>
   </nav>
+
+
+  <section class="hn band" id="hitmanNightly" aria-labelledby="hnTitle" data-alias="radio" data-manifest="assets/hitman-radio/nightly/episodes.json?v=20261204-r2">
+    <span class="hrs-wall" aria-hidden="true"></span><span class="hrs-wall hrs-wall-right" aria-hidden="true"></span>
+    <div class="hrs-sign" aria-label="Hitmen Radio studio"><span class="hrs-name">HITMEN <b>RADIO</b></span><span class="hrs-meter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="hrs-status" data-hrs-status>READY TO PLAY</span></div>
+    <div class="hn-in">
+      <div class="hn-frame">
+        <video class="hn-video" controls playsinline preload="metadata" width="1280" height="720" aria-label="Hitmen Radio nightly show video">
+          Your browser does not support HTML5 video.
+        </video>
+        <p class="hn-credit" data-hn-credits hidden></p>
+        <p class="hn-credit" data-hn-fallback hidden>Episode list unavailable right now. <a href="lgchl-media.html#lgRadioSec">Listen on the LGCHL desk</a>.</p>
+      </div>
+      <div class="hn-copy">
+        <div class="hn-head"><img class="hn-mark" src="assets/brand/elitechel-mark-48@2x.png" width="36" height="36" alt=""><span class="hn-brand">EliteChel Media</span></div>
+        <h2 class="hn-title" id="hnTitle">Hitmen Radio <em>— Nightly Show</em></h2>
+        <span class="hn-date"><i aria-hidden="true"></i><span data-hn-date>Latest episode</span></span>
+        <p class="hn-headline" data-hn-headline></p>
+        <p>The night around the LGCHL, called by Hitmen Radio.</p>
+        <div class="hn-ctas"><a class="hn-cta" href="lgchl-media.html#lgRadioSec">Full LGCHL desk player <span aria-hidden="true">→</span></a>
+        <a class="hn-cta hn-cta-ghost" data-hn-featured hidden href="#hitmanNightly">Latest episode</a></div>
+      </div>
+    </div>
+    <div class="hn-arch" data-hn-archive hidden></div>
+  </section>
 
   <section class="latest band" id="latest" aria-labelledby="latest-title">
     <p class="eyebrow">Latest coverage</p>
@@ -50,7 +80,7 @@
       <li><img src="assets/hitman-radio/nightly/2026-11-27-lg-world-juniors-week1-review-poster.jpg" alt="" width="1280" height="720"><p class="kicker">LG World Juniors recap &middot; <time datetime="2026-11-27">Nov 27, 2026</time></p><h3>Nine-for-Nine: Finland Runs the Table in Week 1 of the LG World Juniors</h3></li>
       <li><img src="assets/hitman-radio/nightly/2026-11-27-season55-round2-review-poster.jpg" alt="" width="1280" height="720"><p class="kicker">LGCHL playoffs recap &middot; <time datetime="2026-11-27">Nov 27, 2026</time></p><h3>Nine of Twelve: Rested Teams Rule LGCHL Round 2, but Three Survivors Break Through</h3></li>
     </ul>
-    <p class="note">Dated coverage: the newest story here is from Nov 29, 2026. New episodes: the Dec 2 double feature, <a href="lgchl-media.html#ep-2026-12-02-season55-round3-recap">Hitmen Radio LGCHL Playoffs Round 3 Recap</a> and <a href="lgchl-media.html#ep-2026-12-02-lg-world-juniors-week2-review">EliteChel Media LG World Juniors Week 2 Review</a>.</p>
+    <p class="note">Dated coverage: the newest story cards here are from Nov 29, 2026. The Dec 2 double feature plays in the Hitmen Radio player above: <a href="#hitmanNightly">watch on this page</a>, or on the <a href="lgchl-media.html#ep-2026-12-02-season55-round3-recap">LGCHL Playoffs Round 3 Recap</a> and <a href="lgchl-media.html#ep-2026-12-02-lg-world-juniors-week2-review">LG World Juniors Week 2 Review</a> desk pages.</p>
   </section>
 
   <section class="block band" id="leagues" aria-labelledby="leagues-title">
