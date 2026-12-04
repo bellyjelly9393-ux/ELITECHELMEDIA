@@ -1,0 +1,232 @@
+{
+  "openapi": "3.0.4",
+  "info": {
+    "title": "Elite Chel Media Public API",
+    "version": "0.1.0",
+    "description": "Source-derived pilot contract for the legacy LGCHL playoff bracket handler. Not a live service or a Cloudflare deployment guarantee. Only public read operations are in scope."
+  },
+  "servers": [
+    {
+      "url": "http://localhost:3000",
+      "description": "Example local development origin; start a compatible runtime before trying requests."
+    }
+  ],
+  "tags": [
+    {
+      "name": "LGCHL"
+    }
+  ],
+  "paths": {
+    "/api/lgchl-playoffs": {
+      "get": {
+        "tags": [
+          "LGCHL"
+        ],
+        "operationId": "getLgchlPlayoffBracket",
+        "summary": "Read the Season 55 LGCHL playoff bracket",
+        "description": "Returns a public bracket from upstream data or a saved snapshot. Freshness must be checked using stale, stale_reason and fetched_at. A successful response does not establish that all scores are current.",
+        "responses": {
+          "200": {
+            "description": "Bracket data. May be a stale snapshot; check stale before presenting as current.",
+            "headers": {
+              "Cache-Control": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PlayoffBracket"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Neither live sources nor a usable snapshot are available.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Unavailable"
+                }
+              }
+            }
+          }
+        }
+      },
+      "head": {
+        "tags": [
+          "LGCHL"
+        ],
+        "operationId": "headLgchlPlayoffBracket",
+        "summary": "Check bracket availability without a response body",
+        "responses": {
+          "200": {
+            "description": "Bracket available, possibly stale.",
+            "headers": {
+              "Cache-Control": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Bracket unavailable."
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "PlayoffBracket": {
+        "type": "object",
+        "description": "Public payload; internal matchups and bracket fields are removed by the source serializer. Nested structures are intentionally permissive pending fixture validation.",
+        "required": [
+          "leagues"
+        ],
+        "properties": {
+          "ok": {
+            "type": "boolean"
+          },
+          "stale": {
+            "type": "boolean"
+          },
+          "stale_reason": {
+            "type": "string",
+            "nullable": true
+          },
+          "season": {
+            "type": "integer",
+            "example": 55
+          },
+          "league_id": {
+            "type": "integer",
+            "example": 39
+          },
+          "fetched_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "source_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "source": {
+            "type": "string"
+          },
+          "refresh_seconds": {
+            "type": "integer"
+          },
+          "teams": {
+            "type": "object",
+            "additionalProperties": {
+              "$ref": "#/components/schemas/Team"
+            }
+          },
+          "leagues": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "$ref": "#/components/schemas/League"
+            }
+          },
+          "championship": {
+            "type": "object",
+            "additionalProperties": true
+          }
+        },
+        "additionalProperties": true
+      },
+      "Team": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer"
+          },
+          "name": {
+            "type": "string"
+          },
+          "nick": {
+            "type": "string"
+          },
+          "abbr": {
+            "type": "string"
+          },
+          "logo": {
+            "type": "string"
+          },
+          "league": {
+            "type": "string"
+          },
+          "conference": {
+            "type": "string"
+          },
+          "seed": {
+            "type": "integer"
+          },
+          "group": {
+            "type": "string"
+          },
+          "hitmen": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": true
+      },
+      "League": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "conferences": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": true
+            }
+          },
+          "final": {
+            "type": "object",
+            "nullable": true,
+            "additionalProperties": true
+          }
+        },
+        "additionalProperties": true
+      },
+      "Unavailable": {
+        "type": "object",
+        "required": [
+          "ok",
+          "error",
+          "source_url"
+        ],
+        "properties": {
+          "ok": {
+            "type": "boolean",
+            "enum": [
+              false
+            ]
+          },
+          "error": {
+            "type": "string",
+            "enum": [
+              "playoff_bracket_unavailable"
+            ]
+          },
+          "source_url": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "additionalProperties": true
+      }
+    }
+  }
+}
