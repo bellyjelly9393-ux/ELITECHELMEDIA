@@ -235,7 +235,7 @@
     const {current, team} = cupStages(W.cup);
     const stale = W.feeds.cup !== 'ok' || W.cup.stale;
     const stamp = Number.isFinite(Date.parse(W.cup.fetched_at)) ? dayFmt.format(new Date(W.cup.fetched_at)) + ' · ' + etTime(new Date(W.cup.fetched_at)) : 'Unknown date';
-    const status = `<div class="elh-wk-feed"><span>${stale ? 'Saved / unverified bracket' : 'Bracket feed refreshed'} · ${esc(stamp)}${!stale && W.cup.draw_at ? ' · Scores synced from saved draw' : ''}</span><a href="playoff-central.html">Full playoff bracket ↗</a></div>`;
+    const status = `<div class="elh-wk-feed"><span>${stale ? 'Saved / unverified bracket' : 'Bracket feed refreshed'} · ${esc(stamp)}${!stale && W.cup.draw_at ? ' · Scores synced from saved draw' : ''}</span><a href="playoff-hq.html#playoffs">Full playoff bracket ↗</a></div>`;
 
     const sub = current[0] ? (current[0].cup ? 'Memorial Cup' : current[0].leagueFinal ? 'League finals' : current[0].round === current[0].rounds ? 'Conference finals' : 'Round ' + current[0].round) : '';
     const order = ['WHL', 'OHL', 'QMJHL'];
