@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { mergeRoundTwoGames } from '../lib/lgchl-playoff.mjs';
+import { mergeRoundTwoGames, advanceRounds, refreshFromSources } from '../lib/lgchl-playoff.mjs';
 
 const match=(a,b)=>({kind:'series',sides:[{team_id:a,seed:a===413||a===420?1:3},{team_id:b,seed:5}],score:[0,0],games:[],winner_id:null,clinched:false});
 const board=(crossed=false)=>({
@@ -103,4 +103,21 @@ test('production queries the official game index; homepage does not infer LIVE f
   assert.doesNotMatch(home,/if \(now < t \+ 35 \* 60 \* 1000\) return 'live'/);
   assert.match(home,/game\.status === 'live'/);
   assert.match(central,/round: 'R2'/);
+});
+
+test('Dec 4 real game index reconstructs the current S55 playoff round', async () => {
+  const fixture=JSON.parse(readFileSync(new URL('./fixtures/lgchl-s55-postseason-2026-12-04.json',import.meta.url),'utf8'));
+  const rows=fixture.games.map(values=>Object.fromEntries(fixture.fields.map((k,i)=>[k,values[i]])));
+  const snapshot=JSON.parse(readFileSync(new URL('../assets/lgchl/playoffs/s55.json',import.meta.url),'utf8'));
+  const index=new Map(rows.map(r=>[Number(r.lg_game_id),r]));
+  const base=await refreshFromSources({snapshot,now:Date.parse('2026-12-04T22:00:00Z'),
+    fetchHtml:async()=>{throw Error('fixture offline');},
+    loadScores:async ids=>new Map(ids.filter(id=>index.has(Number(id))).map(id=>[id,index.get(Number(id))]))});
+  const result=advanceRounds(mergeRoundTwoGames(base,rows),rows);
+  const slots=result.leagues.flatMap(l=>[...l.conferences.flatMap(c=>c.rounds.flatMap(r=>r.slots)),l.final]).concat(result.championship?.semi,result.championship?.final).filter(Boolean);
+  const finals=new Set(slots.flatMap(s=>(s.games||[]).filter(g=>g.status==='final').map(g=>Number(g.id))));
+  const missing=rows.filter(r=>r.status==='final'&&!finals.has(Number(r.lg_game_id)));
+  assert.deepEqual(missing.map(r=>r.lg_game_id),[], 'All 173 official finals must be represented');
+  const upcoming=slots.flatMap(s=>s.clinched?[]:(s.games||[])).filter(g=>g.status==='scheduled'&&Date.parse(g.at)>=Date.parse('2026-12-04T22:00:00Z'));
+  assert.equal(new Set(upcoming.map(g=>g.id)).size,21,'All 21 upcoming games must be attached to active series');
 });

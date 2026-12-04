@@ -681,3 +681,26 @@ body[data-air=off] .elh-ticker-tag{background:linear-gradient(180deg,#3a3c44,#24
 .elh-strip-load{margin:0;color:var(--e-mute);font:600 13px var(--f-body)}
 .elh-strip-note{margin:0 0 14px}
 @media (prefers-reduced-motion:reduce){.elh-arena-strip{scroll-behavior:auto}}
+
+/* Live Hub: clean top navigation and restrained weekly scoreboard. */
+.elh-body > .top {position:relative;top:auto}
+.elh .elh-tabs {position:relative;top:auto;background:#0b0c0e;border-bottom:1px solid #302b20;backdrop-filter:none}
+.elh .elh-tabs-in {padding-left:0;gap:6px}
+.elh section[id],.elh .elh-stage-row {scroll-margin-top:18px}
+.elh .elh-goal {position:relative;top:auto}
+.elh .elh-week {background:#0d0f12;border:1px solid #373229;box-shadow:0 8px 24px rgba(0,0,0,.25);backdrop-filter:none}
+.elh .elh-week::before,.elh .elh-week::after {display:none}
+.elh .elh-week .elh-3d {color:#f0f1f3;background:none;filter:none;line-height:1.1}
+.elh .elh-wk-box {background:#14161a;border:1px solid #2d3035;box-shadow:none;padding:12px;gap:8px}
+.elh .elh-wk-box::before {display:none}
+.elh .elh-wk-team {background:#1b1e23;padding:7px 9px;grid-template-columns:34px minmax(0,1fr) auto}
+.elh .elh-wk-team img,.elh .elh-wk-tbd-crest {width:34px;height:34px}
+.elh .elh-wk-team b {white-space:normal;overflow-wrap:anywhere;font-size:16px;line-height:1.1}
+.elh .elh-wk-feed {display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding:10px 12px;margin:0 0 12px;border:1px solid #453b29;background:#151619;border-radius:8px;color:#c8cbd0;font-size:13px}
+.elh .elh-wk-feed a {color:var(--e-gold-hi);font-weight:700}
+.elh .elh-wk-history {border-top:1px solid #303239;padding-top:8px}
+.elh .elh-wk-history summary {cursor:pointer;color:var(--e-gold-hi);font-size:13px;line-height:1.5}
+.elh .elh-wk-history[open] .elh-wk-games {margin-top:8px}
+.elh .elh-wk-pucks i.is-won {box-shadow:none}
+.elh .elh-week .elh-seg button[aria-pressed=true] {background:#e3b54a;box-shadow:none}
+@media(max-width:760px){.elh .elh-wk-grid{grid-template-columns:minmax(0,1fr)}.elh .elh-wk-feed{font-size:12px}}
