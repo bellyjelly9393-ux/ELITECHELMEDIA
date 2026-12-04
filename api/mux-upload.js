@@ -23,7 +23,7 @@ export default async function handler(req, res) {
     }
 
     const origin = String(req.headers.origin || ("https://" + (req.headers.host || "")));
-    const corsOrigin = /^https?:\/\//i.test(origin) ? origin : "https://wildmanhockey-esportshub.vercel.app";
+    const corsOrigin = /^https?:\/\//i.test(origin) ? origin : "https://elitechelmedia.app";
 
     const upload = await muxFetch("/video/v1/uploads", {
       method: "POST",

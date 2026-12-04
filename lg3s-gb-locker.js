@@ -10,6 +10,7 @@ try{
   const candidate=new URL(raw);
   if(candidate.protocol==='https:' &&
      (/^elitechel-gb-locker(?:-[a-z0-9-]+)?\.vercel\.app$/i.test(candidate.hostname)
+      || candidate.hostname==='gb-locker.elitechelmedia.app'
       || candidate.hostname==='gb-locker.wildmanhockey-elitechelmedia.app')
       && candidate.pathname==='/' && !candidate.search && !candidate.hash){
     base=candidate.origin+'/';
