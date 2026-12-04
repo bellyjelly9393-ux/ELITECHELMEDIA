@@ -19,6 +19,8 @@
   }
   var dual = null; // { cards: [{ el, video, ep }] } when 2+ episodes are featured together
   function playDual(ep, scroll) {
+    // Episodes whose video is not hosted on this site never replace a featured card.
+    if (ep.unavailable) return;
     var c = dual.cards.filter(function (x) { return key(x.ep) === key(ep); })[0];
     if (!c) { c = dual.cards.filter(function (x) { return (x.ep.type || 'nightly') === (ep.type || 'nightly'); })[0] || dual.cards[0]; fill(c, ep); }
     s.querySelectorAll('.hn-ep').forEach(function (b) { b.setAttribute('aria-current', dual.cards.some(function (x) { return key(x.ep) === b.dataset.ep; }) ? 'true' : 'false'); });
@@ -64,7 +66,7 @@
     if (scroll) s.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
   function defEp() { var want = s.dataset.default; return (want && eps.filter(function (e) { return key(e) === want; })[0]) || eps[0]; }
-  function byHash() { var m = /^#ep-(\d{4}-\d{2}-\d{2}(?:-[a-z0-9-]+)?)$/.exec(location.hash); return m && eps.filter(function (e) { return key(e) === m[1]; })[0]; }
+  function byHash() { var m = /^#ep-(\d{4}-\d{2}-\d{2}(?:-[a-z0-9-]+)?)$/.exec(location.hash); return m && eps.filter(function (e) { return key(e) === m[1] && !e.unavailable; })[0]; }
   function render() {
     var def = defEp(), past = eps.filter(function (e) { return dual ? !dual.cards.some(function (c) { return c.ep === e; }) : e !== def; }); if (!past.length) { arch.hidden = true; return; }
     var groups = [], cur = null;
@@ -74,7 +76,8 @@
       var end = new Date(g.w); end.setDate(end.getDate() + 6);
       html += '<div class="hn-week"' + (i >= WEEKS ? ' data-older hidden' : '') + '><p class="hn-week-lbl">Week of ' + fmt(new Date(g.w)) + ' – ' + fmt(end) + '</p><div class="hn-row">';
       g.list.forEach(function (e) {
-        html += '<a class="hn-ep" href="#ep-' + esc(key(e)) + '" data-ep="' + esc(key(e)) + '"><img src="' + esc(e.poster) + '" alt="" loading="lazy" width="320" height="180"><span><b>' + esc(e.label || e.date) + '</b><small>' + esc(e.headline || '') + '</small></span></a>';
+        if (e.unavailable) html += '<span class="hn-ep hn-ep-unavailable" data-ep="' + esc(key(e)) + '" aria-disabled="true"><img src="' + esc(e.poster) + '" alt="" loading="lazy" width="320" height="180"><span><b>' + esc(e.label || e.date) + '</b><small>' + esc(e.headline || '') + '</small><small class="hn-ep-note">Video not on this site yet</small></span></span>';
+        else html += '<a class="hn-ep" href="#ep-' + esc(key(e)) + '" data-ep="' + esc(key(e)) + '"><img src="' + esc(e.poster) + '" alt="" loading="lazy" width="320" height="180"><span><b>' + esc(e.label || e.date) + '</b><small>' + esc(e.headline || '') + '</small></span></a>';
       });
       html += '</div></div>';
     });

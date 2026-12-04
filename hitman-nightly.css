@@ -62,3 +62,8 @@
 @media (max-width: 860px) { .hn-dual-grid { grid-template-columns: 1fr; gap: 28px; } }
 .hn-solo .hn-dual-grid { grid-template-columns: minmax(0, 1fr); max-width: 980px; }
 .hn-card-preview .hn-kind { color: #e8c15a; }
+
+/* Older episodes whose video is not hosted on this site yet: listed, but not clickable. */
+.hn-ep-unavailable { opacity: .6; cursor: default; }
+.hn-ep-unavailable:hover { background: linear-gradient(160deg, rgba(255,255,255,.08), rgba(255,255,255,.02)); }
+.hn-ep .hn-ep-note { font-style: italic; color: #c9a24b; }
