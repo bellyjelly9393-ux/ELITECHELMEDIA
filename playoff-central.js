@@ -3,7 +3,7 @@
 (() => {
   'use strict';
   const $ = (id) => document.getElementById(id);
-  const state = { bracket: null, league: 'ALL', round: 'R2', series: [], picks: new Map(), saved: new Map(), dbReady: false };
+  const state = { bracket: null, league: 'ALL', round: 'R2', series: [], picks: new Map(), saved: new Map(), dbReady: false, roundChosen: false };
   // HTML data-* attributes are strings, while Supabase can return numeric series IDs.
   // Use one key type for draft picks and saved picks so rerenders preserve changes.
   const seriesKey = (id) => String(id);
@@ -100,16 +100,27 @@
       if (!res.ok) throw new Error('live unavailable');
       const data = await res.json();
       if (!data.leagues?.length) throw new Error('no bracket');
-      state.bracket = data;
-      if (notice) notice.textContent = data.stale ? 'Live updates unavailable. Showing the most recent saved bracket.' : '';
+      if (!state.bracket || Date.parse(data.fetched_at) >= Date.parse(state.bracket.fetched_at)) state.bracket = data;
+      if (!state.roundChosen) {
+        const all = slots().filter(s => s.kind === 'series');
+        const upcoming = all.filter(s => !s.clinched && (s.games || []).some(g => g.status === 'live' || g.status === 'in_progress' || (g.status === 'scheduled' && Date.parse(g.at) >= Date.now())));
+        const current = upcoming[0] || all.find(s => !s.clinched) || all.at(-1);
+        if (current) { state.round = current.round; if ($('pcScoreRound')) $('pcScoreRound').value = current.round; }
+      }
+      if (notice) notice.textContent = data.stale ? 'Live updates unavailable. Showing the most recent saved bracket.' : data.draw_at ? 'Scores refreshed from the official game index using the saved draw.' : '';
       if ($('pcUpdated')) $('pcUpdated').textContent = (data.stale ? 'Saved bracket' : 'Bracket refreshed') + ' · ' + et(data.fetched_at);
     } catch {
       try {
+        if (state.bracket) {
+          if ($('pcUpdated')) $('pcUpdated').textContent = 'Saved bracket · ' + et(state.bracket.fetched_at);
+          if (notice) notice.textContent = 'League feed unavailable. Showing the last available bracket.';
+        } else {
         const res = await fetch('assets/lgchl/playoffs/s55.json', {cache:'no-cache'});
         if (!res.ok) throw new Error('no snapshot');
         state.bracket = await res.json();
         if ($('pcUpdated')) $('pcUpdated').textContent = 'Saved bracket · ' + et(state.bracket.fetched_at);
         if (notice) notice.textContent = 'League feed unavailable. Showing a saved snapshot, which may be out of date.';
+        }
       } catch {
         if (notice) notice.textContent = 'Unable to load the league bracket. Use the official LeagueGaming link above.';
       }
@@ -257,7 +268,7 @@
     document.querySelectorAll('#scoreboard [data-league]').forEach(b=>b.classList.toggle('is-on',b===button));
     renderScoreboard();
   }));
-  $('pcScoreRound')?.addEventListener('change',e=>{state.round=e.target.value;renderScoreboard();});
+  $('pcScoreRound')?.addEventListener('change',e=>{state.roundChosen=true;state.round=e.target.value;renderScoreboard();});
   $('pcPickRound').addEventListener('change',()=>{state.picks.clear();renderBallot();});
   $('pcLeaderRound').addEventListener('change',loadLeaderboard);
   $('pcSubmit').addEventListener('click',submitBallot);
