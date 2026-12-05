@@ -121,3 +121,27 @@ test('Dec 4 real game index reconstructs the current S55 playoff round', async (
   const upcoming=slots.flatMap(s=>s.clinched?[]:(s.games||[])).filter(g=>g.status==='scheduled'&&Date.parse(g.at)>=Date.parse('2026-12-04T22:00:00Z'));
   assert.equal(new Set(upcoming.map(g=>g.id)).size,21,'All 21 upcoming games must be attached to active series');
 });
+
+// Byes (or any cross-wired draw) with series shorter than seven games.
+const played=(id,a,b,n,index)=>Array.from({length:n},(_,i)=>row(id+i,a,b,1,4,'final',index+i));
+
+test('a cross-wired draw is repaired from short series without folding in the next round',()=>{
+  const out=mergeRoundTwoGames(board(true),[
+    ...played(930000,2981,420,4,0),   // 420 sweeps
+    ...played(930100,399,422,5,0),    // 422 wins 4 of 5
+    ...played(930200,420,422,2,20),   // later meeting: the next round
+  ]);
+  assert.deepEqual(slot(out,0).sides.map(x=>x.team_id),[420,2981]);
+  assert.deepEqual(slot(out,0).score,[4,0]);
+  assert.equal(slot(out,0).games.length,4);
+  assert.deepEqual(slot(out,1).sides.map(x=>x.team_id),[399,422]);
+  assert.equal(slot(out,1).games.some(g=>g.id>=930200),false);
+  assert.equal(slot(out,1).winner_id,422);
+});
+
+test('a draw is not rewritten while one pairing is still unknown, or when it already matches',()=>{
+  const half=board(true);
+  assert.equal(mergeRoundTwoGames(half,played(930000,2981,420,3,0)),half);
+  const matching=board(true);
+  assert.equal(mergeRoundTwoGames(matching,[...played(930000,420,399,4,0),...played(930100,2981,422,4,0)]),matching);
+});
