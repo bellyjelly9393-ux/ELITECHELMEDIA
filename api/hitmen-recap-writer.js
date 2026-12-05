@@ -53,7 +53,7 @@ async function openRouter(prompt) {
   const r = await fetch(base + '/chat/completions', {
     method: 'POST',
     headers: { Authorization: 'Bearer ' + key, 'Content-Type': 'application/json',
-      'HTTP-Referer': 'https://wildmanhockey-elitechelmedia.app', 'X-Title': 'Elitechel Media · Hitmen recap writer' },
+      'HTTP-Referer': 'https://elitechelmedia.app', 'X-Title': 'Elitechel Media · Hitmen recap writer' },
     body: JSON.stringify({ model, messages: [{ role: 'system', content: STYLE }, { role: 'user', content: prompt }],
       response_format: { type: 'json_object' }, temperature: 0.4, max_tokens: 2500 }),
     signal: AbortSignal.timeout(90000),

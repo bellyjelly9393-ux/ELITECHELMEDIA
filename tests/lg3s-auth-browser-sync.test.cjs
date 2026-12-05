@@ -68,6 +68,8 @@ test('bookmarklet fetches only approved, user-requested game IDs and never sends
   assert(fetched.every(x=>x.url.startsWith('https://www.leaguegaming.com/forums/index.php?')));
   assert(messages.filter(x=>x.data.type==='ECM_LG3S_ERROR').length===2);
   assert(messages.every(x=>x.origin==='https://wildmanhockey-elitechelmedia.app'));
+  assert.match(server, /https:\/\/elitechelmedia\.app/);
+  assert.match(server, /https:\/\/wildmanhockey-elitechelmedia\.app/);
   assert(messages.every(x=>!JSON.stringify(x.data).includes('fake-test-jwt')));
 });
 

@@ -25,7 +25,7 @@
     },
     // Twitch only plays inside pages whose host is listed in the embed's parent= params.
     // The current host is added at runtime too, so Vercel preview URLs and localhost also work.
-    twitchParents:['wildmanhockey-elitechelmedia.app','www.wildmanhockey-elitechelmedia.app']
+    twitchParents:['elitechelmedia.app','www.elitechelmedia.app','wildmanhockey-elitechelmedia.app','www.wildmanhockey-elitechelmedia.app']
   };
   window.WM_OBS_CONFIG.defaultFeedFor=function(channel){
     return window.WM_OBS_CONFIG.defaultFeeds[String(channel||'')]||'';

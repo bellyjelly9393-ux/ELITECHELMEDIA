@@ -77,7 +77,7 @@
         var w=window.open('about:blank','_blank');
         if(!w){alert('Allow popups once, then run Send Market to Elitechel again.');return;}
         w.name='WILDMAN_CHELSCOUT_MARKET:'+JSON.stringify(payload);
-        w.location='https://wildmanhockey-esportshub.vercel.app/hitmen-workspace.html#chelscout-market-import';
+        w.location='https://elitechelmedia.app/hitmen-workspace.html#chelscout-market-import';
       }catch(e){alert('Could not capture the ChelScout Market page.');}
     }
     return 'javascript:('+collector.toString()+')();';
