@@ -212,6 +212,11 @@
               <input id="obsAwayScore" type="number" min="0" value="0" hidden>
             </div>
           </div>
+          <label>Official game record<select id="obsRecordTable" class="select-field"><option value="">None (score stays provisional)</option><option value="lgchl_games">LeagueGaming LGCHL game</option><option value="lg3s_public_games">LeagueGaming LG3s game</option><option value="esports_games">ECM tournament game</option></select></label>
+          <label>Game ID<input id="obsRecordId" class="field" autocomplete="off" placeholder="From the game record"></label>
+          <label>Sides in the record<select id="obsRecordSides" class="select-field"><option value="same">Same home and away</option><option value="swapped">Our home is their away</option></select></label>
+          <label>ECM tournament result<select id="obsRecordConfirm" class="select-field"><option value="">Not confirmed</option><option value="yes">I confirm this result is final</option></select></label>
+          <p id="obsScoreStanding" role="status">Score: provisional</p>
 
           <div class="obs-field-grid two">
             <label>Period<input id="obsPeriod" class="field" placeholder="1ST"></label>
@@ -453,6 +458,7 @@
 <script src="obs-scenes.js?v=20261118-pregame"></script>
 <script src="czechia-pregame-feed.js?v=2"></script>
 <script src="obs-teams.js?v=1"></script>
-<script src="obs-control.js?v=obs-team-branding-1"></script>
+<script src="score-authority.js?v=1"></script>
+<script src="obs-control.js?v=20261204-records"></script>
 </body>
 </html>

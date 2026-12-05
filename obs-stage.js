@@ -250,9 +250,13 @@
     var note=renderFeed(p,row.scene||'game',row.brand||'wildman');
     setStatus((row.scene||'game').toUpperCase()+' · '+channel.toUpperCase()+(note?' · '+note:''));
   }
+  // Counts what has been drawn, so a reply that was overtaken is dropped.
+  var drawn=0;
   async function refresh(){
+    var asked=drawn;
     try{
       var result=await db.from('obs_broadcast_state').select(STATE_COLUMNS).eq('channel',channel).maybeSingle();
+      if(asked!==drawn)return;
       if(result.error)throw result.error;
       if(!result.data){
         if(CFG.defaultFeedFor(channel)&&!lastRowKey){lastRowKey='default';render({scene:'game',brand:'wildman',payload:{}});}
@@ -261,6 +265,7 @@
       var key=String(result.data.updated_at||'')+'|'+String(result.data.scene||'');
       if(key===lastRowKey)return;
       lastRowKey=key;
+      drawn++;
       render(result.data);
     }catch(err){
       setStatus('RETRYING');
@@ -280,7 +285,7 @@
   }
   var realtime=db.channel('obs-stage-'+channel)
     .on('postgres_changes',{event:'*',schema:'public',table:'obs_broadcast_state',filter:'channel=eq.'+channel},function(evt){
-      if(evt&&evt.new&&evt.new.payload){lastRowKey=String(evt.new.updated_at||'')+'|'+String(evt.new.scene||'');render(evt.new);}
+      if(evt&&evt.new&&evt.new.payload){lastRowKey=String(evt.new.updated_at||'')+'|'+String(evt.new.scene||'');drawn++;render(evt.new);}
       else refresh();
     })
     .subscribe(function(state){

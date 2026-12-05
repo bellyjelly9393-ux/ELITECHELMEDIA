@@ -29,6 +29,7 @@
   var previewMode='program';
   var stateRequest=0;
   var channelReady=false;
+  var scoreLog=[];        // score history carried in the channel row
   var editCount=0;        // bumps on every manual edit; protects unsaved typing from auto refills
   var savedEditCount=0;
   var publishing=false;
@@ -38,6 +39,8 @@
   var gbrGoalTrigger='';
   var gbrStarsUntil='';
   var gbrRinkVisible=true;
+  var formGame='';        // Czechia matchup the score boxes belong to
+  var formNames='';       // team names the score boxes belong to, on other setups
 
   function byId(id){return document.getElementById(id);}
   function val(id){return (byId(id)?.value||'').trim();}
@@ -178,7 +181,39 @@
     });
     rows.append(table);
   }
+  // Score, period, clock, stats and cues belong to one game. Nothing is sent from here.
+  function resetForNewGame(){
+    ['obsHomeScore','obsAwayScore'].forEach(function(id){setValue(id,0);});
+    // The record belongs to the previous game. Its history lines stay.
+    ['obsRecordTable','obsRecordId','obsRecordConfirm'].forEach(function(id){setValue(id,'');});setValue('obsRecordSides','same');
+    setValue('obsPeriod','1ST');
+    setClockFromPayload({clock:'20:00',clockRate:clockState.rate});
+    ['IntShots','IntHits','IntFaceoffs','FinalShots','FinalPp','FinalSaves'].forEach(function(stat){setValue('obs'+stat+'Home','');setValue('obs'+stat+'Away','');});
+    setValue('obsMessage','');
+    setValue('czechIntermissionImage','');
+    setValue('obsPlayerName','PLAYER');setValue('obsPlayerNumber','00');setValue('obsPlayerRole','PLAYER');
+    gbrGoalTrigger='';gbrStarsUntil='';
+    editCount++;
+    updateScoreDisplay();
+    setStatus('New matchup: score, clock and stats cleared. Not sent yet');
+  }
+  function syncMatchup(){
+    var game=czechiaGame();
+    if(!game)return;
+    if(formGame&&formGame!==game)resetForNewGame();
+    formGame=game;
+  }
+  function matchupNames(){return (val('obsHomeName')+'|'+val('obsAwayName')).toUpperCase();}
+  function namesChanged(){
+    if(isCzechia())return;
+    var next=matchupNames();
+    if(next===formNames)return;
+    formNames=next;
+    var played=numberVal('obsHomeScore')||numberVal('obsAwayScore')||clockSecondsNow()!==1200;
+    if(played&&window.confirm('New matchup? OK clears the score, clock and stats. Cancel if you only fixed a name.'))resetForNewGame();
+  }
   function updateCzechiaSource(){
+    syncMatchup();
     var game=czechiaGame();
     var url=czechiaUrl();
     var input=byId('obsCzechiaCarbonUrl');
@@ -210,7 +245,9 @@
       czechiaFixtures=games;
       select.replaceChildren(...games.map(function(game){return new Option(game.time+' · '+game.opponent,game.key);}));
       if(!games.length)select.add(new Option('No game listed tonight',''));
-      if(games.some(function(game){return game.key===previous;}))select.value=previous;
+      // The saved matchup wins, so reloading the desk mid-game keeps its score.
+      var keep=[formGame,previous].find(function(key){return games.some(function(game){return game.key===key;});});
+      if(keep)select.value=keep;
       select.disabled=!games.length;
       status.textContent=(snapshot.usingSeed?'Saved schedule · ':'LeagueGaming · ')+
         (games.length?games.length+' '+(games.length===1?'matchup':'matchups')+' tonight. Posted lineups refresh at 11 a.m. ET.':'No Czechia game is listed tonight.');
@@ -512,6 +549,11 @@
     byId('obsPeriod').value=p.period||'1ST';
     setClockFromPayload(p);
     byId('obsRecord').value=p.record||'';
+    var link=p.gameRecord||{};
+    setValue('obsRecordTable',link.table||'');setValue('obsRecordId',link.id||'');
+    setValue('obsRecordSides',link.swapped?'swapped':'same');setValue('obsRecordConfirm',link.operatorConfirmed?'yes':'');
+    scoreLog=Array.isArray(p.scoreLog)?p.scoreLog:[];
+    showStanding(p.scoreStatus,p.scoreSource);
     byId('obsMessage').value=p.message||'';
     byId('obsIntShotsHome').value=p.intShotsHome||'';
     byId('obsIntShotsAway').value=p.intShotsAway||'';
@@ -547,6 +589,14 @@
     byId('obsToggleGbrRink').setAttribute('aria-pressed',String(gbrRinkVisible));
     updatePublished(row);
     savedEditCount=editCount;
+    formNames=matchupNames();
+    formGame=isCzechia()?String(p.gameKey||''):'';
+    var matchup=byId('obsCzechiaGame');
+    // While the schedule is still loading, loadCzechiaGames does this instead.
+    if(formGame&&matchup&&!matchup.disabled){
+      if(Array.from(matchup.options).some(function(option){return option.value===formGame;}))matchup.value=formGame;
+      updateCzechiaSource();
+    }
   }
   function collectPayload(){
     var streamUrl=val('obsStreamUrl');
@@ -623,11 +673,48 @@
       if(request===stateRequest)updateDeskActions();
     }
   }
+  // The schedule's opponent for the selected Czechia matchup, else the typed away name.
+  function confirmedOpponent(){
+    var game=isCzechia()&&czechiaFixtures.find(function(item){return item.key===czechiaGame();});
+    var name=String((isCzechia()?game&&game.opponent:val('obsAwayName'))||'').trim();
+    return /^(|OPPONENT|TEAM|TBD|TBA|[?]+|-+|—)$/i.test(name)?'':name;
+  }
+  function recordLink(){
+    var table=val('obsRecordTable'),id=String(val('obsRecordId')||'').trim();
+    return window.EcmScore.TABLES[table]&&/^[A-Za-z0-9-]{1,64}$/.test(id)
+      ?{table:table,id:id,swapped:val('obsRecordSides')==='swapped',operatorConfirmed:val('obsRecordConfirm')==='yes'}:null;
+  }
+  function showStanding(status,source){
+    var node=byId('obsScoreStanding');
+    if(node)node.textContent=status==='confirmed'?'Score: confirmed from '+source:'Score: provisional';
+  }
+  // Reads the linked record (never writes it) and settles which score goes out.
+  async function settleScore(link,payload){
+    var typed={home:payload.homeScore,away:payload.awayScore},record=null,problem='';
+    if(link){
+      try{
+        var found=await window.VVHLBackend.db.from(link.table).select('*').eq(window.EcmScore.TABLES[link.table].id,link.id).maybeSingle();
+        if(found.error)throw found.error;
+        record=found.data;
+        if(!record)problem='No game with that ID. Sent as provisional';
+      }catch(err){problem='Record not read. Sent as provisional';}
+    }
+    var score=window.EcmScore.resolve(link,record,typed,Boolean(link&&link.operatorConfirmed));
+    payload.homeScore=score.home;payload.awayScore=score.away;
+    payload.gameRecord=link;payload.scoreStatus=score.status;payload.scoreSource=score.source;
+    payload.scoreLog=scoreLog=window.EcmScore.logScore(scoreLog,{at:new Date().toISOString(),game:link?link.table+':'+link.id:payload.homeName+' v '+payload.awayName,
+      home:score.home,away:score.away,typedHome:typed.home,typedAway:typed.away,status:score.status,source:score.source});
+    return {score:score,note:problem||(score.differs?'Official result '+score.home+'-'+score.away+' replaced the typed '+typed.home+'-'+typed.away:'')};
+  }
   async function publish(sceneOverride){
     if(!channelReady||!stateRef?.user||!allowedTeamIds(stateRef).includes(currentTeamId))return;
     if(sceneOverride)currentScene=sceneOverride;
     currentScene=currentScene||'game';
     setSceneButtons();
+    if(currentScene==='final'&&!confirmedOpponent()){
+      setStatus('Final not sent: '+(isCzechia()?'the selected matchup has no confirmed opponent':'type the opponent first'),true);
+      return;
+    }
     if(publishing){publishQueued=true;return;}
     publishing=true;
     var channelAtSend=currentTeamId;
@@ -651,12 +738,18 @@
       updated_at:new Date().toISOString()
     };
     try{
+      // The form is captured above; only the score can change while the record is read.
+      var settled=await settleScore(recordLink(),row.payload);
+      if(channelAtSend===currentTeamId&&requestAtSend===stateRequest&&editsAtSend===editCount){
+        if(settled.score.differs){setValue('obsHomeScore',settled.score.home);setValue('obsAwayScore',settled.score.away);updateScoreDisplay();}
+        showStanding(settled.score.status,settled.score.source);
+      }
       var result=await window.VVHLBackend.db.from('obs_broadcast_state').upsert(row,{onConflict:'channel'}).select('channel,updated_at').single();
       if(channelAtSend!==currentTeamId||requestAtSend!==stateRequest)return;
       if(result.error)throw result.error;
       savedEditCount=editsAtSend;
       updatePublished({...row,updated_at:result.data?.updated_at||row.updated_at});
-      setStatus(isDirty()?'Unpublished changes':'Published');
+      setStatus(isDirty()?'Unpublished changes':settled.note?'Published. '+settled.note:'Published');
     }catch(err){
       if(channelAtSend===currentTeamId&&requestAtSend===stateRequest)setStatus('Publish failed · '+(err?.message||'network'),true);
     }finally{
@@ -769,6 +862,7 @@
     byId('refreshCzechiaFixtures')?.addEventListener('click',function(){loadCzechiaGames(++stateRequest);});
     byId('copyCzechiaFeedUrl').addEventListener('click',function(){copyText('obsCzechiaFeedUrl',val('obsCzechiaFeedUrl'));});
     byId('obsCzechiaGame').addEventListener('change',updateCzechiaSource);
+    ['obsHomeName','obsAwayName'].forEach(function(id){byId(id).addEventListener('change',namesChanged);});
     var homeSelect=byId('obsHomeTeam');
     if(homeSelect&&window.ECMTeams){
       homeSelect.replaceChildren(...window.ECMTeams.list().map(function(team){return new Option(team.name,team.name);}));
