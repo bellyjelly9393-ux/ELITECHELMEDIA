@@ -1,0 +1,500 @@
+{
+  "source": "c45dd38ac82f5e774d070c65520ade84b492f345",
+  "assets": [
+    {
+      "path": "league-leaderboard.html",
+      "bytes": 4687,
+      "sha256": "c9dcbc28ca6221918e1a57f219e8ab54fd7ad4927a3a7a6b6d13c87dea0b2df6"
+    },
+    {
+      "path": "wildman-home.css",
+      "bytes": 43110,
+      "sha256": "91425998d2da964b39af9f7bc812f7789d712857d56b6c2ca6af22e86d057e32"
+    },
+    {
+      "path": "live-hub-home-nav.css",
+      "bytes": 2722,
+      "sha256": "8bdbcf3462e047b6cbe133be888cc7ce8277e924fe3d53d548cbe92fa96c605b"
+    },
+    {
+      "path": "league-leaderboards.css",
+      "bytes": 3507,
+      "sha256": "b7f9da07becbcefaaa9abde77cb2aabcb020bdb0d14fa003e18c62758483e937"
+    },
+    {
+      "path": "public-navigation.css",
+      "bytes": 1967,
+      "sha256": "da1e4d890b1b92d972d1de69ad1294ca8d2e71d0c95a4e45115c02e82342cd61"
+    },
+    {
+      "path": "player-card-entry-links.css",
+      "bytes": 586,
+      "sha256": "00c4237db2eedb05aa23ef09c0886ac1952ff2580ddcd9e18b25983c9732ef81"
+    },
+    {
+      "path": "league-broadcast.css",
+      "bytes": 6971,
+      "sha256": "91a4e9d5d99d55400106dd6ed8d84c65eeed6261c19ca73232357a34f05eb0f1"
+    },
+    {
+      "path": "league-nav.js",
+      "bytes": 1704,
+      "sha256": "11a64d2fe5e118143a125dd7d3b58073732b344d46855083359431d10b8e408e"
+    },
+    {
+      "path": "public-navigation.js",
+      "bytes": 3423,
+      "sha256": "67842054ff50bb843f18cc41d6ac77fe45b8c985771c5290f1849489d787edc5"
+    },
+    {
+      "path": "league-leaderboards.js",
+      "bytes": 11103,
+      "sha256": "55732b57a6c95e54060d44540a887e89943206ebb43dffff48c33183768c6ce5"
+    },
+    {
+      "path": "assets/brand/ecm-crest.webp",
+      "bytes": 36646,
+      "sha256": "3f8e52bb2b37dfae38bc8ce70b766f4f2622bd3d39f785b467cd65ea97a8483f"
+    },
+    {
+      "path": "assets/lg3s/art/lg3s-crest-96.webp",
+      "bytes": 3924,
+      "sha256": "225c1df8aa92c7e15fceda9b59cc15a7ca8b1adcd0d2f6645e4b44d2d6ae49b2"
+    },
+    {
+      "path": "assets/broadcast/arena-tunnel.webp",
+      "bytes": 48972,
+      "sha256": "d081b2cd20894c91aa791c6dc7946058462a949138bd34fec58fdc7b312687b1"
+    },
+    {
+      "path": "assets/fonts/Anton.woff",
+      "bytes": 27328,
+      "sha256": "2dacc5e8245e6447a53ae59833e37aef57ae5c7f36d1509d96c950110ee21682"
+    },
+    {
+      "path": "assets/fonts/Kanit-BlackItalic.woff",
+      "bytes": 27180,
+      "sha256": "69ae7b68ae982c9f9818ce96181a342f6719af4b5601c9deda3d82bb1b1975e6"
+    },
+    {
+      "path": "assets/fonts/Teko.woff",
+      "bytes": 18568,
+      "sha256": "61dfc890b05fa832c5563a5c0bb113b0044e542fc41ed207da78b671a50a3fae"
+    },
+    {
+      "path": "assets/fonts/BarlowSemiCondensed-Medium.woff",
+      "bytes": 29972,
+      "sha256": "2d2b35988f8974dc9a914c25603d331c9acfc290d21ad8164a1e21f2f79c2983"
+    },
+    {
+      "path": "assets/fonts/BarlowSemiCondensed-SemiBold.woff",
+      "bytes": 31112,
+      "sha256": "2d02e6d94eeff6fe42c04ecab9121267fd9829e93a49dd90c914a81520848446"
+    },
+    {
+      "path": "assets/fonts/BarlowSemiCondensed-Bold.woff",
+      "bytes": 31420,
+      "sha256": "956a1321128c6cd15a1c90b90028537fd7ff9022b589be5fbd4835e6779c91db"
+    },
+    {
+      "path": "assets/wildman/home/franchise.webp",
+      "bytes": 146264,
+      "sha256": "ecbcda346315b55dbace9e8f65d06b08e3edda34102776b7b48d3523947329a9"
+    },
+    {
+      "path": "assets/wildman/home/hut.webp",
+      "bytes": 232252,
+      "sha256": "88ef050cf6a4021ab684b425244c08607824759ce49838aaac9e0e0d10365ad4"
+    },
+    {
+      "path": "assets/wildman/home/arena.webp",
+      "bytes": 171446,
+      "sha256": "ced2c0dfa114e69db0505fea61ba6799cd4dbbce4a1c19799a470ab26349e6f2"
+    },
+    {
+      "path": "assets/wildman/home/hitmen.webp",
+      "bytes": 182804,
+      "sha256": "394133608897366b6ba6b57124d8fd5b31fcbc40711c24a9127bd503cff2b55d"
+    },
+    {
+      "path": "assets/wildman/home/ice.webp",
+      "bytes": 179636,
+      "sha256": "d813113c946ff0f5af88910190e0e21bce74506bd27110d637ee38dce8642ad6"
+    },
+    {
+      "path": "assets/lgchl/s55/team412.png",
+      "bytes": 13191,
+      "sha256": "94f957f3f938473a68a3176b8cea00e42154b9fcf13848674ac8d32dd6488123"
+    },
+    {
+      "path": "league-leaderboards.html",
+      "bytes": 4284,
+      "sha256": "8516a077612d860f49109f5fcaf68eef9e852e798cdf8c2781621df0988e780c"
+    },
+    {
+      "path": "assets/lg3s/art/nation-canada.webp",
+      "bytes": 187412,
+      "sha256": "3034166c2fb8936017ba5bc6147df65eb17ac4c9422a078a793f0dddbc35dc2b"
+    },
+    {
+      "path": "assets/lg3s/art/nation-germany.webp",
+      "bytes": 198280,
+      "sha256": "76cfe8fdc00acce672b74431e39618dfa2166a0c853cb804a08a553b57fe3eb9"
+    },
+    {
+      "path": "assets/lg3s/art/nation-great-britain.webp",
+      "bytes": 210562,
+      "sha256": "01e1ec28b1a110c5a5061c64672d9a1825aa9997b2c410610223d17f7ecc5567"
+    },
+    {
+      "path": "assets/lg3s/art/nation-italy.webp",
+      "bytes": 200290,
+      "sha256": "e6e8074fcb8e1845cdc8d63e2eecb05260ee66275d0087c4aa3cbbdafbdd5d77"
+    },
+    {
+      "path": "assets/lg3s/art/nation-japan.webp",
+      "bytes": 203604,
+      "sha256": "041c1350b4e3582585b96cf0d2751d8b8c68db04ad9763627bbdfabe50fde09a"
+    },
+    {
+      "path": "assets/lg3s/art/nation-kazakhstan.webp",
+      "bytes": 264852,
+      "sha256": "3ffc31779fcd46595e5dbb39db729d0e03466196e861f67b54b137dc026fc1c3"
+    },
+    {
+      "path": "assets/lg3s/art/nation-latvia.webp",
+      "bytes": 165816,
+      "sha256": "3226f54f5d5dec3094c18e58a9caf8421045d108c6efd8a3a7ff455d6f0241c8"
+    },
+    {
+      "path": "assets/lg3s/art/nation-poland.webp",
+      "bytes": 193992,
+      "sha256": "1b5d3276e888e903fa82cc10c933b4002ac3f5a44d2c400913bd457ef54bd4e3"
+    },
+    {
+      "path": "assets/lg3s/art/nation-slovakia.webp",
+      "bytes": 193430,
+      "sha256": "602dfcea750faf7890504b85c7ec57c826fd1f41807848aaaa55f38fada999a0"
+    },
+    {
+      "path": "assets/lg3s/art/nation-sweden.webp",
+      "bytes": 234350,
+      "sha256": "2b98c3eca977f01cf51b48f7b276513243f1f33b9ad8176a5d3e80c148cb994d"
+    },
+    {
+      "path": "assets/lg3s/art/nation-switzerland.webp",
+      "bytes": 173282,
+      "sha256": "7b8306e4f7e8e057d62ad807670e43d35255d6050f5c4ccb85fa5d5c7242fc72"
+    },
+    {
+      "path": "assets/lg3s/art/nation-usa.webp",
+      "bytes": 231268,
+      "sha256": "311c935dc32496122cad871ce0548e8fbcf1a60a118cbbe0c607fcb6ac407921"
+    },
+    {
+      "path": "assets/lgchl/s55/team2604.png",
+      "bytes": 16730,
+      "sha256": "1991cd83d857a074898e3b99a2203ed2af5cbcb7853806d008cd268eddd99ac9"
+    },
+    {
+      "path": "assets/lgchl/s55/team2981.png",
+      "bytes": 12572,
+      "sha256": "8a7f6019a8d7ca840e66ac4e1b58be9c992a6a233763817b556a5f33a057da37"
+    },
+    {
+      "path": "assets/lgchl/s55/team2982.png",
+      "bytes": 13319,
+      "sha256": "5220a6646875bb6c0b8469527a82d799028fb833ca9cb039a2e3f28dee0ea9e0"
+    },
+    {
+      "path": "assets/lgchl/s55/team2983.png",
+      "bytes": 13370,
+      "sha256": "5a1d043f687b25521fb8bb57021b52ff712a42ed3991dfa481d5acce67f9e70b"
+    },
+    {
+      "path": "assets/lgchl/s55/team306.png",
+      "bytes": 15486,
+      "sha256": "8e61622086462a08cfb58ad3d187b27bd86ee18e5395707138e8adfbe3c774b9"
+    },
+    {
+      "path": "assets/lgchl/s55/team364.png",
+      "bytes": 10959,
+      "sha256": "266a498c55a35921231fe32f3777da15bd2b3c26e4274404951b7c4333c65919"
+    },
+    {
+      "path": "assets/lgchl/s55/team365.png",
+      "bytes": 11934,
+      "sha256": "e0400efcd17fc959b02fe92b91132408456edc2e3e7c5dca03ff07790581fd4e"
+    },
+    {
+      "path": "assets/lgchl/s55/team370.png",
+      "bytes": 12079,
+      "sha256": "6a9e4ecea2a9d8d8dfd1f483ecf597f954c5ec0098f6171871c2ce4d7340550a"
+    },
+    {
+      "path": "assets/lgchl/s55/team375.png",
+      "bytes": 13071,
+      "sha256": "9839c276c3fb9723461d6414cfd056a90e879599f08e7df420c6c2c184f7790d"
+    },
+    {
+      "path": "assets/lgchl/s55/team377.png",
+      "bytes": 11560,
+      "sha256": "505465e4be81d14d7213aa810350054bdcd260709d7f63c4be4a8d99a6ce520a"
+    },
+    {
+      "path": "assets/lgchl/s55/team379.png",
+      "bytes": 12483,
+      "sha256": "aa02a9b2b46c08aed43e3d2d567cb0fe5123ae35ba08fa7145dcff6278e6ac2c"
+    },
+    {
+      "path": "assets/lgchl/s55/team380.png",
+      "bytes": 16885,
+      "sha256": "3be21e8c34076b24a48aa2b03330256815b13fab969aacee20e10e4e2bd9fa0a"
+    },
+    {
+      "path": "assets/lgchl/s55/team381.png",
+      "bytes": 11648,
+      "sha256": "5a6bf3bda0032e470314d8890fe976dd536068d5645bd2887a5910271e317764"
+    },
+    {
+      "path": "assets/lgchl/s55/team382.png",
+      "bytes": 17111,
+      "sha256": "f96a7fc4df7a7bac42f40b7b12bbca83162dfc8d049b37269c837d23bc3bc879"
+    },
+    {
+      "path": "assets/lgchl/s55/team383.png",
+      "bytes": 16241,
+      "sha256": "35cdbf3c4ba456f4890de08531993193d84284b5b22e650d15ee699b354d708a"
+    },
+    {
+      "path": "assets/lgchl/s55/team385.png",
+      "bytes": 14902,
+      "sha256": "a785ae2c00eeb5a9a53ec35692ebbc0817c9427fa92e3556865a6f7146a329ed"
+    },
+    {
+      "path": "assets/lgchl/s55/team386.png",
+      "bytes": 11330,
+      "sha256": "6e6071d3a7fc38b6efa4b5bee09451a021a5c6c626806d6c7a528da1d7eb8f7d"
+    },
+    {
+      "path": "assets/lgchl/s55/team397.png",
+      "bytes": 11104,
+      "sha256": "f958700342bfcf590d083ddfb32873ba397454f19720b541edf945a728d5088d"
+    },
+    {
+      "path": "assets/lgchl/s55/team398.png",
+      "bytes": 12944,
+      "sha256": "690ff97194be97870bdf937bb8e0a1ddb91ef25417c4df99a5720ab26d1e60da"
+    },
+    {
+      "path": "assets/lgchl/s55/team399.png",
+      "bytes": 10061,
+      "sha256": "7ab0584eebb30d20f36ce848ba733991658ba00921d8530398ab4e6f76d97eb0"
+    },
+    {
+      "path": "assets/lgchl/s55/team400.png",
+      "bytes": 14771,
+      "sha256": "2f5de71601d52d659ca41ee58dd0c8ae5474a7b95e6f68641fe6f2bb61e31d6e"
+    },
+    {
+      "path": "assets/lgchl/s55/team401.png",
+      "bytes": 10293,
+      "sha256": "f86748acd68f1acf335fbf863b1555e869c3cb09e51c61efe433b8674619fc15"
+    },
+    {
+      "path": "assets/lgchl/s55/team402.png",
+      "bytes": 17613,
+      "sha256": "fd71b3382def9ac3b3a4d1a2016635b2fcb00300ecd536317f74268032114db3"
+    },
+    {
+      "path": "assets/lgchl/s55/team408.png",
+      "bytes": 12204,
+      "sha256": "4c3dfb16f0f713838430c7c3c21d45b62eb0df61deb931eb5421b6c09251e5e8"
+    },
+    {
+      "path": "assets/lgchl/s55/team409.png",
+      "bytes": 13675,
+      "sha256": "590fc4ea2e374d8a3f2c600f6f25e4e6aedaaa5741beb779698e9115fdbf3210"
+    },
+    {
+      "path": "assets/lgchl/s55/team411.png",
+      "bytes": 9650,
+      "sha256": "a02baaebcbdf781ccc302c40bdce3ae69e627afed1a88d1efb56b81b09a6f153"
+    },
+    {
+      "path": "assets/lgchl/s55/team413.png",
+      "bytes": 9333,
+      "sha256": "cf69d2fcdb142fef93552d2df3455b965103ed266d59a2ad85043cc9ea4495cf"
+    },
+    {
+      "path": "assets/lgchl/s55/team414.png",
+      "bytes": 10644,
+      "sha256": "b4989d212e3eea968ac76e1a180081449a8ba0ba7dee2fa125b7c8feb134fdef"
+    },
+    {
+      "path": "assets/lgchl/s55/team415.png",
+      "bytes": 10937,
+      "sha256": "508625294de7df8ed95dd8e2dc6684a266d5d827adfe3f064726eed86acbbf59"
+    },
+    {
+      "path": "assets/lgchl/s55/team416.png",
+      "bytes": 15820,
+      "sha256": "3d2b3fb63b159e4c4d4ee9357ea17be49f93d07db26f19dfd30120ae96588c60"
+    },
+    {
+      "path": "assets/lgchl/s55/team418.png",
+      "bytes": 10239,
+      "sha256": "385b3ede8b0898555030c63eef107fec0f605e610b67d1d85c78dc85bfe26c48"
+    },
+    {
+      "path": "assets/lgchl/s55/team419.png",
+      "bytes": 11599,
+      "sha256": "451bda71f5d50c6eceec43ec04c3fae9179e9a5bbc407c10379761ecb93f71b1"
+    },
+    {
+      "path": "assets/lgchl/s55/team420.png",
+      "bytes": 8887,
+      "sha256": "4c6e4c3eb8a80bf5732dfc7686322f000da100dbf39cdb9639c85d2eaf2e6680"
+    },
+    {
+      "path": "assets/lgchl/s55/team421.png",
+      "bytes": 10001,
+      "sha256": "f4b10e50ecf9664beb78dec034d34cd833417919e3acb73e2ccc549833b69363"
+    },
+    {
+      "path": "assets/lgchl/s55/team422.png",
+      "bytes": 12505,
+      "sha256": "51c387fb9e0fdd9a18efa98b7862de61d61f0bfd15114d03f7817cc3df4408e0"
+    },
+    {
+      "path": "assets/lgchl/s55/team423.png",
+      "bytes": 9774,
+      "sha256": "5d7344f3d7b602195fb36d8d0937de806117e47863936c921c40eaa6798e499e"
+    },
+    {
+      "path": "assets/lgchl/s55/team444.png",
+      "bytes": 7814,
+      "sha256": "875cd9aeffa67a16937403e2fd418d8244f6d9c768661e7f61d94c0a7d79d0d8"
+    },
+    {
+      "path": "assets/lgchl/s55/team445.png",
+      "bytes": 8522,
+      "sha256": "4f313226a7b2a0d0978b1580662307ffa181889ef3002e149733c0409b24c580"
+    },
+    {
+      "path": "assets/lgchl/s55/team446.png",
+      "bytes": 7428,
+      "sha256": "af459bc9547c12d64707105cf1457a4eb2e9864bf2ed2e9b3530f1b9fa356b38"
+    },
+    {
+      "path": "assets/lgchl/s55/team447.png",
+      "bytes": 12111,
+      "sha256": "3408e86f31373f4598fb2131a82a8a754f73f41df25ad038b21b7cc983befcc6"
+    },
+    {
+      "path": "assets/lgchl/s55/team448.png",
+      "bytes": 13274,
+      "sha256": "d26020c069890271d5e372c7bebe8fda0cb9539a0da03d85d4fcc6ea97affc78"
+    },
+    {
+      "path": "assets/lgchl/s55/team449.png",
+      "bytes": 15875,
+      "sha256": "88339a0f8c90ee9769e3c82ee34db70482afe12882d792249a7292389265fe25"
+    },
+    {
+      "path": "assets/lgchl/s55/team450.png",
+      "bytes": 11942,
+      "sha256": "5ee52bfdfbda195c41708a8c7702909ea0e616be741460f15dfee2001fe9c75f"
+    },
+    {
+      "path": "assets/lgchl/s55/team451.png",
+      "bytes": 12501,
+      "sha256": "c169b4934c0aa47171767f9a71a76406e672a81d8dd84dd40b492ab41ef579d8"
+    },
+    {
+      "path": "assets/lgchl/s55/team452.png",
+      "bytes": 13053,
+      "sha256": "401bb1debb80a93be63c17f14af1f1cb5b60a1d16c650e85300700eac2eb426a"
+    },
+    {
+      "path": "assets/lgchl/s55/team453.png",
+      "bytes": 11722,
+      "sha256": "4b9fcc4f5b0acba31925cb6dbbde96c45af0c7abcdc261b2daf4e657aae3421d"
+    },
+    {
+      "path": "assets/lgchl/s55/team454.png",
+      "bytes": 10392,
+      "sha256": "8e7eb16a5b9a4f6e6d5e7970ed4c65a7427d8d016316265861e7028df671142d"
+    },
+    {
+      "path": "assets/lgchl/s55/team455.png",
+      "bytes": 10491,
+      "sha256": "e4d495a3b4fb7b6f313eba147f5acd84591e8a01ef26da03e0f08fad3f2eb850"
+    },
+    {
+      "path": "assets/lgchl/s55/team457.png",
+      "bytes": 13478,
+      "sha256": "0cc63f033ba235bdab121f0cecd4e149e6a82eaa3f80344017870458d2f3c46e"
+    },
+    {
+      "path": "assets/lgchl/s55/team458.png",
+      "bytes": 10445,
+      "sha256": "341cda1994099c40b315a4f24a08558fc040ab7b06faaccb57a038a925e5949c"
+    },
+    {
+      "path": "assets/lgchl/s55/team459.png",
+      "bytes": 10788,
+      "sha256": "33f75b753b5e41569c2bee535b2fecf8ebb7d6bc16a427f828f9bee3b340666e"
+    },
+    {
+      "path": "assets/lgchl/s55/team460.png",
+      "bytes": 9072,
+      "sha256": "20880cc6781d328ea664d9f24959dc2898f52c6a111b8f1e82be6272e3364a9f"
+    },
+    {
+      "path": "assets/lgchl/s55/team461.png",
+      "bytes": 11838,
+      "sha256": "1b47dcac1851ac79364a800c41f342099c0523a7572b246726a9d91101d2e814"
+    },
+    {
+      "path": "assets/lgchl/s55/team462.png",
+      "bytes": 17170,
+      "sha256": "77bb369539eb1b104bc9c21e93fd0e1f21ce84f52ecf2d0f183400e6a00ef875"
+    },
+    {
+      "path": "assets/lgchl/s55/team463.png",
+      "bytes": 12901,
+      "sha256": "3fb44d6b6f90dce0f0eade0fd38b2c54be3be5f8dcbc5af6547c2b696ea1197d"
+    },
+    {
+      "path": "assets/lgchl/s55/team465.png",
+      "bytes": 11135,
+      "sha256": "95105609f2cbddc10779d5373912d50f5b54b39cb1436a4355fdce9c0bf31955"
+    },
+    {
+      "path": "assets/lgchl/s55/team466.png",
+      "bytes": 12011,
+      "sha256": "833de42f7d13b3511a087664de11349199becc20ff9d0e7247319d4c0de47ea2"
+    },
+    {
+      "path": "assets/lgchl/s55/team467.png",
+      "bytes": 14959,
+      "sha256": "7ce97014052eaa192b9c9ae053acc1391528c253cd00e3c6bb90aa49ca90bb93"
+    },
+    {
+      "path": "assets/lgchl/s55/team468.png",
+      "bytes": 12406,
+      "sha256": "e532ae6394ee07dfb7a01eead7aa1013250d9daa66d2c1dfca75f8903621d897"
+    },
+    {
+      "path": "assets/lgchl/s55/team469.png",
+      "bytes": 18015,
+      "sha256": "b7c3efa81e03a4fbbc5c78eacf88f5a355c9b72c3507e7345105f28596b3dc65"
+    },
+    {
+      "path": "assets/lgchl/s55/team514.png",
+      "bytes": 12487,
+      "sha256": "66d070e1888341189243b66912e109b165c20e52f50a144437cb41616fc7896d"
+    }
+  ]
+}
