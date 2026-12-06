@@ -1072,8 +1072,40 @@
       "opponent": "Germany",
       "opponentId": 532,
       "source": "https://www.leaguegaming.com/forums/index.php?leaguegaming/league&action=league&page=game&gameid=923990",
+      "away": [
+        {
+          "position": "LW",
+          "gamertag": "DIXON l35l",
+          "lgUserId": 7152
+        },
+        {
+          "position": "C",
+          "gamertag": "Rocky x44",
+          "lgUserId": 50195
+        },
+        {
+          "position": "RW",
+          "gamertag": "El Jaacho",
+          "lgUserId": 72699
+        },
+        {
+          "position": "LD",
+          "gamertag": "SuppleCarr0t",
+          "lgUserId": 6625
+        },
+        {
+          "position": "RD",
+          "gamertag": "LilRiptGitch69",
+          "lgUserId": 76747
+        },
+        {
+          "position": "G",
+          "gamertag": "Moossiahh",
+          "lgUserId": 78814
+        }
+      ],
       "czech": [],
-      "away": []
+      "lineupDate": "2026-12-06"
     },
     {
       "id": 923994,
@@ -1083,7 +1115,8 @@
       "opponentId": 1079,
       "source": "https://www.leaguegaming.com/forums/index.php?leaguegaming/league&action=league&page=game&gameid=923994",
       "czech": [],
-      "away": []
+      "away": [],
+      "lineupDate": "2026-12-06"
     },
     {
       "id": 923997,
@@ -1092,8 +1125,9 @@
       "opponent": "Switzerland",
       "opponentId": 404,
       "source": "https://www.leaguegaming.com/forums/index.php?leaguegaming/league&action=league&page=game&gameid=923997",
+      "away": [],
       "czech": [],
-      "away": []
+      "lineupDate": "2026-12-06"
     },
     {
       "id": 924002,
