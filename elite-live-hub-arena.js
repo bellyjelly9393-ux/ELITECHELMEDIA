@@ -8,6 +8,10 @@
  * hears back when the rink is ready. If Carbon cannot start, the public 3D rink and hockey cards
  * for the same matchup are shown instead.
  *
+ * Any other World Juniors or LGCHL game tonight (from /api/live-lineups) opens Carbon's matchup
+ * mode instead: /carbon/match/<wjhc|lgchl>-<LG game id>/broadcast.html, with arena-graphics.html
+ * as its lineup layer. Same viewer pass, cameras and spotlight; sides are 'home' and 'away'.
+ *
  * Demo mode (a local three.js rink with sample players) runs only when the viewer picks it.
  * The schedule and lineups arrive from elite-live-hub.js through `elh:arena-data`.
  */
@@ -38,6 +42,15 @@ const A = {data: null, key: null, picked: false, demo: false, mode: 'loading', c
 let demoApi = null;
 
 const game = () => A.data?.games.find(g => g.key === A.key) || null;
+// Matchup games: every World Juniors game without Czechia (those use the Czechia view) and every
+// LGCHL game in tonight's lineup feed. Keys match Carbon's fixtures: wjhc-<id> / lgchl-<id>.
+const MATCH_KEY = /^(?:wjhc|lgchl)-[1-9]\d{0,9}$/;
+const isMatchKey = k => MATCH_KEY.test(k || '');
+const matchKey = g => (g.league === 'LGCHL' ? 'lgchl-' : 'wjhc-') + g.id;
+const hasCzechia = g => [g.home, g.away].some(t => String(t?.id) === '345' || /^czechia$/i.test(t?.name || ''));
+const matchGames = () => L.games.filter(g => g.league === 'LGCHL' || (g.league === 'WJHC' && !hasCzechia(g)));
+const matchGame = () => isMatchKey(A.key) ? matchGames().find(g => matchKey(g) === A.key) || null : null;
+const asSidePlayer = p => ({position: p.position, name: p.gamertag, jersey: p.jersey});
 const byPosition = list => [...(list || [])].sort((a, b) => ORDER.indexOf(a.position) - ORDER.indexOf(b.position));
 
 function showMsg(text) { msg.textContent = text; msg.hidden = !text; }
@@ -49,8 +62,8 @@ function setMode(mode) {
 }
 
 /* ---------- Sidebar ---------- */
-function teamBlock(side, name, players, home) {
-  const crest = flag(name);
+function teamBlock(side, name, players, home, mark) {
+  const crest = mark ?? flag(name);
   const head = `<h3>${crest ? `<img src="${esc(crest)}" alt="" width="22" height="15">` : ''}${esc(name)}</h3>`;
   if (!players.length) return `<section class="elh-arena-team ${home ? 'is-home' : 'is-away'}">${head}<p class="elh-arena-pending">Lineup pending</p></section>`;
   const canSpot = A.mode === 'carbon' || A.mode === 'loading' || A.mode === 'demo';
@@ -73,8 +86,21 @@ function renderSide() {
     renderCards();
     return;
   }
-  const g = game();
+  const m = matchGame();
   full.hidden = !fullOK();
+  if (m) {
+    const lg = m.league === 'LGCHL';
+    label.textContent = m.away.name + ' at ' + m.home.name;
+    when.textContent = [lg ? (m.label || 'LGCHL playoffs') : 'World Juniors', L.date ? dayLabel.format(new Date(L.date + 'T12:00:00Z')) : '', clock(m.time)].filter(Boolean).join(' · ');
+    const mark = t => lg ? (t.id ? `/assets/lgchl/s55/team${t.id}.png` : '') : undefined;
+    roster.innerHTML = teamBlock('home', m.home.name, byPosition(m.home.players.map(asSidePlayer)), true, mark(m.home)) +
+      teamBlock('away', m.away.name, byPosition(m.away.players.map(asSidePlayer)), false, mark(m.away));
+    if (A.spotlight) showSpotCard();
+    renderCards();
+    spotlightCard();
+    return;
+  }
+  const g = game();
   if (!g) {
     renderCards();
     label.textContent = 'Starting lineups';
@@ -93,15 +119,18 @@ function renderSide() {
 function showSpotCard() {
   const s = A.spotlight;
   if (!s) { card.hidden = true; return; }
-  const team = s.side === 'czech' ? 'Czechia' : s.side === 'away' ? game()?.opponent : s.side;
+  const m = matchGame();
+  const team = m ? (s.side === 'home' ? m.home.name : m.away.name)
+    : s.side === 'czech' ? 'Czechia' : s.side === 'away' ? game()?.opponent : s.side;
   const note = A.demo ? 'Spotlight on' : A.mode !== 'carbon' ? 'Applies when the 3D rink is ready'
-    : s.side === 'czech' ? 'Follow cam on' : 'Highlighted on the ice';
+    : s.side === 'czech' || m ? 'Follow cam on' : 'Highlighted on the ice';
   card.hidden = false;
   card.innerHTML = `<span class="elh-pos">${esc(s.position)}</span><b>${esc(s.name)}</b><small>${esc(team || '')} · ${esc(note)}</small>`;
 }
 
 function renderHint() {
   hint.textContent = A.demo ? 'Demo rink. Drag to orbit, scroll or pinch to zoom, pick a player to spotlight them.'
+    : A.mode === 'carbon' && isMatchKey(A.key) ? 'Pick any player for the follow cam. Pick again to clear.'
     : A.mode === 'carbon' ? 'Pick a Czechia player for the follow cam, or an opponent to highlight them. Pick again to clear.'
     : A.mode === 'public' ? 'Showing the standard pregame rink. Camera and spotlight controls need the 3D Carbon view.'
     : A.mode === 'loading' ? 'Loading the 3D rink…' : '';
@@ -120,12 +149,34 @@ function gameState(g) {
   return etDay.format(new Date(g.start)) === etDay.format(new Date()) ? 'tonight' : 'upcoming';
 }
 const STATE_LABEL = {live: 'On now', played: 'Played', tonight: 'Tonight', upcoming: ''};
+// Tonight's other games, after the Czechia nights: one group for World Juniors, one for LGCHL.
+const shortName = name => ABBR[String(name).toLowerCase()] || String(name).split(/\s+/).pop();
+function etStart(date, time) {
+  const [y, mo, d] = String(date || '').split('-').map(Number), [h, mi] = String(time || '').split(':').map(Number);
+  if (![y, mo, d, h].every(Number.isFinite)) return NaN;
+  const guess = Date.UTC(y, mo - 1, d, h, mi || 0);
+  const parts = Object.fromEntries(new Intl.DateTimeFormat('en-US', {timeZone: 'America/Toronto', hourCycle: 'h23', year: 'numeric', month: 'numeric', day: 'numeric', hour: 'numeric', minute: 'numeric'})
+    .formatToParts(guess).map(p => [p.type, p.value]));
+  return guess - (Date.UTC(+parts.year, parts.month - 1, +parts.day, +parts.hour, +parts.minute) - guess);
+}
+function matchGroups() {
+  const all = matchGames();
+  const day = L.date ? nightLabel.format(new Date(L.date + 'T12:00:00Z')) + ' · ' : '';
+  return [['World Juniors', all.filter(g => g.league === 'WJHC')], ['LGCHL', all.filter(g => g.league === 'LGCHL')]]
+    .filter(([, list]) => list.length).map(([name, list]) => `<div class="elh-strip-night"><span class="elh-strip-day">${esc(day + name)}</span><div class="elh-strip-games">${list.map(g => {
+      const key = matchKey(g), state = gameState({start: etStart(L.date, g.time)}), on = !A.demo && key === A.key;
+      const what = `${g.away.name} at ${g.home.name}${g.label && g.league === 'LGCHL' ? ', ' + g.label : ''}`;
+      return `<button type="button" class="elh-strip-game is-${state}" data-game="${esc(key)}" aria-pressed="${on}" aria-label="${esc(what)}, ${esc(clock(g.time))}${STATE_LABEL[state] ? ', ' + STATE_LABEL[state] : ''}${g.posted ? '' : ', lineups pending'}">
+        <b>${esc(shortName(g.away.name))} @ ${esc(shortName(g.home.name))}</b><small>${state === 'live' ? '<i class="elh-dot"></i>' : ''}${esc(STATE_LABEL[state] || clock(g.time).replace(/\s*ET$/, ''))}</small></button>`;
+    }).join('')}</div></div>`).join('');
+}
 function renderPicker() {
   const games = A.data?.games || [];
+  const extra = matchGroups();
+  const demo = `<button type="button" class="elh-strip-demo" data-game="demo" aria-pressed="${A.demo}">Demo rink</button>`;
   if (!games.length) {
-    strip.innerHTML = `<p class="elh-strip-load">${A.data?.feed === 'down' ? 'The World Juniors schedule is unavailable right now.' : A.data?.feed === 'loading' || !A.data ? 'Loading games…' : 'No Czechia game posted yet.'}</p>` +
-      '<button type="button" class="elh-strip-demo" data-game="demo" aria-pressed="' + A.demo + '">Demo rink</button>';
-    return;
+    strip.innerHTML = (extra ? '' : `<p class="elh-strip-load">${A.data?.feed === 'down' ? 'The World Juniors schedule is unavailable right now.' : A.data?.feed === 'loading' || !A.data ? 'Loading games…' : 'No game posted yet.'}</p>`) + extra + demo;
+    return centerStrip();
   }
   const nights = new Map();
   for (const g of games) (nights.get(g.date) || nights.set(g.date, []).get(g.date)).push(g);
@@ -133,7 +184,10 @@ function renderPicker() {
     const state = gameState(g), f = flag(g.opponent), on = !A.demo && g.key === A.key;
     return `<button type="button" class="elh-strip-game is-${state}" data-game="${esc(g.key)}" aria-pressed="${on}" aria-label="Czechia vs ${esc(g.opponent)}, ${esc(nightLabel.format(new Date(g.date + 'T12:00:00Z')))} ${esc(g.time)}${STATE_LABEL[state] ? ', ' + STATE_LABEL[state] : ''}">
       ${f ? `<img src="${esc(f)}" width="24" height="16" alt="">` : ''}<b>vs ${esc(ABBR[String(g.opponent).toLowerCase()] || g.opponent)}</b><small>${state === 'live' ? '<i class="elh-dot"></i>' : ''}${esc(STATE_LABEL[state] || String(g.time).replace(/\s*ET$/, ''))}</small></button>`;
-  }).join('')}</div></div>`).join('') + `<button type="button" class="elh-strip-demo" data-game="demo" aria-pressed="${A.demo}">Demo rink</button>`;
+  }).join('')}</div></div>`).join('') + extra + demo;
+  centerStrip();
+}
+function centerStrip() {
   const on = strip.querySelector('[aria-pressed="true"]');
   if (on) strip.scrollLeft = Math.max(0, on.offsetLeft - strip.clientWidth / 2 + on.offsetWidth / 2);
 }
@@ -224,31 +278,50 @@ function mountPublic(g, token) {
   renderSide();
 }
 
-async function mountCarbon(g) {
+// Matchup fallback: the lineup graphics on their own, without the 3D rink.
+function mountMatchPublic(m, token) {
+  if (token !== A.token) return;
+  teardown();
+  showMsg('');
+  A.frame = frameFor('/arena-graphics.html?' + new URLSearchParams({game: matchKey(m)}),
+    m.away.name + ' at ' + m.home.name + ' · starting lineups', 'elh-arena-frame is-public');
+  A.spotlight = null;
+  setMode('public');
+  renderSide();
+}
+
+function mountCarbon(g) {
+  return openCarbon({base: '/czechia/arena/' + encodeURIComponent(g.key) + '/', team: 'czechia', key: g.key,
+    title: 'Carbon Arena pregame · Czechia vs ' + g.opponent, fallback: token => mountPublic(g, token)});
+}
+function mountMatch(m) {
+  const key = matchKey(m);
+  return openCarbon({base: '/carbon/match/' + key + '/', team: 'match', key,
+    title: 'Carbon Arena pregame · ' + m.away.name + ' at ' + m.home.name, fallback: token => mountMatchPublic(m, token)});
+}
+async function openCarbon({base, team, key, title, fallback}) {
   const token = ++A.token;
   teardown();
   setMode('loading');
   renderSide();
   showMsg('Loading Carbon Arena…');
-  if (!webglOK()) return mountPublic(g, token);
-  const base = '/czechia/arena/' + encodeURIComponent(g.key) + '/';
+  if (!webglOK()) return fallback(token);
   try {
     const pass = await fetch(base + 'viewer-session', {method: 'POST', cache: 'no-store', credentials: 'same-origin'});
     if (!pass.ok) throw new Error('viewer pass ' + pass.status);
   } catch {
-    return mountPublic(g, token);
+    return fallback(token);
   }
   if (token !== A.token) return;
-  A.frame = frameFor(base + 'broadcast.html?' + new URLSearchParams({team: 'czechia', game: g.key}),
-    'Carbon Arena pregame · Czechia vs ' + g.opponent, 'elh-arena-frame');
-  // Carbon shows its own error line if WebGL fails to start; switch to the standard rink then.
+  A.frame = frameFor(base + 'broadcast.html?' + new URLSearchParams({team, game: key}), title, 'elh-arena-frame');
+  // Carbon shows its own error line if WebGL fails to start; switch to the fallback then.
   A.probe = setInterval(() => {
     try {
       const err = A.frame?.contentDocument?.getElementById('arenaError');
-      if (err && !err.hidden) mountPublic(g, token);
+      if (err && !err.hidden) fallback(token);
     } catch { /* not loaded yet */ }
   }, 1000);
-  A.timer = setTimeout(() => { if (A.mode !== 'carbon') mountPublic(g, token); }, READY_TIMEOUT);
+  A.timer = setTimeout(() => { if (A.mode !== 'carbon') fallback(token); }, READY_TIMEOUT);
 }
 
 /* ---------- Demo ---------- */
@@ -367,16 +440,18 @@ function feedStats(p) {
   }
   return null;
 }
+function clock(t) { const c = cardsTime(t); return c ? c + ' ET' : ''; }
 function cardsTime(t) {
   const [h, m] = String(t || '').split(':').map(Number);
   return Number.isFinite(h) ? `${(h % 12) || 12}:${String(m).padStart(2, '0')} ${h < 12 ? 'AM' : 'PM'}` : '';
 }
 function renderCardsPicker() {
   if (!cardsPick) return;
-  const arena = !A.demo && game();
+  const arena = !A.demo && (matchGame() || game());
   const lg = L.games.filter(g => g.league === 'LGCHL'), wj = L.games.filter(g => g.league === 'WJHC'), threes = L.games.filter(g => g.league === 'LG3S');
   const opt = g => `<option value="${esc(g.id)}"${String(L.choice) === String(g.id) ? ' selected' : ''}>${esc([g.date || (g.league === 'LGCHL' ? L.date : ''), g.label || cardsTime(g.time)].filter(Boolean).join(' · '))} · ${esc(g.away.name)} at ${esc(g.home.name)}${g.posted ? '' : ' (lineups pending)'}</option>`;
-  cardsPick.innerHTML = (arena ? `<option value=""${L.choice ? '' : ' selected'}>Follow the arena · Czechia vs ${esc(arena.opponent)}</option>` : '') +
+  const arenaName = arena && (arena.opponent ? 'Czechia vs ' + arena.opponent : arena.away.name + ' at ' + arena.home.name);
+  cardsPick.innerHTML = (arena ? `<option value=""${L.choice ? '' : ' selected'}>Follow the arena · ${esc(arenaName)}</option>` : '') +
     (lg.length ? `<optgroup label="LGCHL playoffs / games">${lg.map(opt).join('')}</optgroup>` : '') +
     (wj.length ? `<optgroup label="World Juniors">${wj.map(opt).join('')}</optgroup>` : '') +
     (threes.length ? `<optgroup label="LG3s International">${threes.map(opt).join('')}</optgroup>` : '');
@@ -391,15 +466,19 @@ async function loadLineupFeed() {
     L.games = d.games;
     L.date = d.date || '';
     if (L.choice && !feedGame(L.choice)) L.choice = null;
-    if (!L.choice && !(A.data?.games || []).length) L.choice = (d.games.find(g => g.posted) || d.games[0])?.id ?? null;
+    if (!L.choice && !isMatchKey(A.key) && !(A.data?.games || []).length) L.choice = (d.games.find(g => g.posted) || d.games[0])?.id ?? null;
     renderCardsPicker();
-    renderCards();
+    renderPicker();
+    if (isMatchKey(A.key) && !A.demo) {
+      // A matchup picked (or linked) before the feed arrived opens now; later refreshes only redraw.
+      if (A.mode === 'empty' && matchGame()) mount(); else renderSide();
+    } else renderCards();
   } catch { /* keep the last lineups we had */ }
 }
 cardsPick?.addEventListener('change', () => { L.choice = cardsPick.value || null; C.sig = ''; renderCards(); });
 
 function renderCards() {
-  const picked = !A.demo && L.choice && feedGame(L.choice);
+  const picked = !A.demo && ((L.choice && feedGame(L.choice)) || matchGame());
   const g = !A.demo && !picked && game();
   if (!picked && !g) { cardsBox.hidden = true; if (L.games.length && !A.demo) { L.choice = L.games[0].id; renderCardsPicker(); return renderCards(); } C.sig = ''; return; }
   const withStats = list => byPosition(list).filter(p => p.name).map(p => p.stats ? p : {...p, stats: feedStats(p)});
@@ -430,9 +509,10 @@ function renderCards() {
 function spotlightCard() {
   const s = A.spotlight;
   if (!s || A.demo || L.choice) return;
-  const side = C.sides[s.side];
+  // Matchup cards: the left slot holds the away team, the right slot the home team.
+  const side = C.sides[isMatchKey(A.key) ? (s.side === 'home' ? 'away' : 'czech') : s.side];
   const i = side?.players.findIndex(p => p.position === s.position && p.name === s.name) ?? -1;
-  if (i >= 0 && i !== side.index) showCard(s.side, i);
+  if (i >= 0 && i !== side.index) showCard(isMatchKey(A.key) ? (s.side === 'home' ? 'away' : 'czech') : s.side, i);
 }
 
 function rotateCards() {
@@ -480,6 +560,14 @@ cardsBox.querySelectorAll('.elh-pcard').forEach(card => {
 function mount() {
   if (!A.near) return;
   if (A.demo) return mountDemo();
+  if (isMatchKey(A.key)) {
+    const m = matchGame();
+    if (m) return mountMatch(m);
+    teardown();
+    setMode('empty');
+    renderSide();
+    return showMsg(L.games.length ? 'That game is not on tonight\'s schedule. Pick another game above.' : 'Loading tonight\'s lineups…');
+  }
   const g = game();
   if (g) return mountCarbon(g);
   teardown();
@@ -508,8 +596,8 @@ window.addEventListener('elh:arena-data', e => {
   A.data = e.detail;
   renderPicker();
   if (A.demo) { renderSide(); return; }
-  if (!A.picked && linkedGame && A.data.games.some(g => g.key === linkedGame)) { A.picked = true; A.key = null; return select(linkedGame, false); }
-  const keep = A.picked && A.data.games.some(g => g.key === A.key);
+  if (!A.picked && linkedGame && (isMatchKey(linkedGame) || A.data.games.some(g => g.key === linkedGame))) { A.picked = true; A.key = null; return select(linkedGame, false); }
+  const keep = A.picked && (isMatchKey(A.key) || A.data.games.some(g => g.key === A.key));
   const key = keep ? A.key : A.data.nextKey;
   if (key !== A.key || first || (!key && A.mode !== 'empty')) select(key, false);
   else renderSide();
@@ -535,8 +623,8 @@ roster.addEventListener('click', e => {
     const players = A.data?.demo?.players || [];
     const i = players.findIndex(p => p.team === s.side && p.position === s.position && p.name === s.name);
     if (!same && i >= 0) demoApi?.spotlight(i);
-  } else if (s.side === 'czech' && !same) {
-    A.camera = 'orbit'; // Carbon's follow cam tracks Czechia skaters in orbit view.
+  } else if ((s.side === 'czech' || isMatchKey(A.key)) && !same) {
+    A.camera = 'orbit'; // Carbon's follow cam: Czechia skaters, or either team in a matchup.
   } else if (A.camera === 'orbit') {
     A.camera = 'ice';
   }

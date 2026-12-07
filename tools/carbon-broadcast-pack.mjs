@@ -16,6 +16,7 @@ const paths = {
   'src/broadcast.js': 'src/broadcast.js',
   'src/arenaBuilder.js': 'src/arenaBuilder.js',
   'src/hockeyAvatars.js': 'src/hockeyAvatars.js',
+  'src/teamKits.js': 'src/teamKits.js',
   'src/characters/pregameArt.js': 'src/characters/pregameArt.js',
   'src/characters/pregameGear.js': 'src/characters/pregameGear.js',
   'src/characters/skaterPipeline.js': 'src/characters/skaterPipeline.js',

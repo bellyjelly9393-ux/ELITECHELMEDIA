@@ -1,0 +1,844 @@
+{
+ "schema": "ecm-team-kits-v1",
+ "note": "Home = dark kit, away = white kit. LGCHL colours are read from the jersey art; edit a team here to override.",
+ "wjhc": {
+  "341": {
+   "name": "Canada",
+   "home": {
+    "primary": "#c82237",
+    "secondary": "#8e1526",
+    "stripe": "#f8fafc",
+    "number": "#ffffff",
+    "helmet": "#c82237",
+    "pants": "#172030"
+   },
+   "away": {
+    "primary": "#f8fafc",
+    "secondary": "#dce2eb",
+    "stripe": "#c82237",
+    "number": "#c82237",
+    "helmet": "#e8e9ef",
+    "pants": "#172030"
+   }
+  },
+  "342": {
+   "name": "USA",
+   "home": {
+    "primary": "#163c79",
+    "secondary": "#11234d",
+    "stripe": "#f3f6fb",
+    "number": "#ffffff",
+    "helmet": "#163c79",
+    "pants": "#172030"
+   },
+   "away": {
+    "primary": "#f6f8fb",
+    "secondary": "#dce2eb",
+    "stripe": "#163c79",
+    "number": "#b31942",
+    "helmet": "#e8ebf0",
+    "pants": "#172030"
+   }
+  },
+  "343": {
+   "name": "Sweden",
+   "home": {
+    "primary": "#f2c327",
+    "secondary": "#b58b11",
+    "stripe": "#1a478a",
+    "number": "#143661",
+    "helmet": "#214a86",
+    "pants": "#172030"
+   },
+   "away": {
+    "primary": "#1a478a",
+    "secondary": "#123366",
+    "stripe": "#f2c327",
+    "number": "#f2c327",
+    "helmet": "#1a478a",
+    "pants": "#172030"
+   }
+  },
+  "344": {
+   "name": "Finland",
+   "home": {
+    "primary": "#18488b",
+    "secondary": "#10325f",
+    "stripe": "#f6f9ff",
+    "number": "#ffffff",
+    "helmet": "#18488b",
+    "pants": "#172030"
+   },
+   "away": {
+    "primary": "#f6f9ff",
+    "secondary": "#dae7f6",
+    "stripe": "#18488b",
+    "number": "#18488b",
+    "helmet": "#eaf1fc",
+    "pants": "#172030"
+   }
+  },
+  "345": {
+   "name": "Czechia",
+   "home": {
+    "primary": "#b91d3b",
+    "secondary": "#7c1025",
+    "stripe": "#eaf3ff",
+    "number": "#ffffff",
+    "helmet": "#a51a34",
+    "pants": "#172030"
+   },
+   "away": {
+    "primary": "#f6f8fb",
+    "secondary": "#dfe4ec",
+    "stripe": "#b91d3b",
+    "number": "#1b3f8b",
+    "helmet": "#e8e9ef",
+    "pants": "#172030"
+   }
+  },
+  "404": {
+   "name": "Switzerland",
+   "home": {
+    "primary": "#e12a3b",
+    "secondary": "#a01b29",
+    "stripe": "#f8f9fb",
+    "number": "#ffffff",
+    "helmet": "#e12a3b",
+    "pants": "#172030"
+   },
+   "away": {
+    "primary": "#f8f9fb",
+    "secondary": "#dce2eb",
+    "stripe": "#e12a3b",
+    "number": "#b91d3b",
+    "helmet": "#e8e9ef",
+    "pants": "#172030"
+   }
+  },
+  "532": {
+   "name": "Germany",
+   "home": {
+    "primary": "#21242a",
+    "secondary": "#111318",
+    "stripe": "#f4c845",
+    "number": "#ffffff",
+    "helmet": "#22242a",
+    "pants": "#172030"
+   },
+   "away": {
+    "primary": "#f6f7f9",
+    "secondary": "#dfe2e8",
+    "stripe": "#21242a",
+    "number": "#21242a",
+    "helmet": "#e8ebf0",
+    "pants": "#172030"
+   }
+  },
+  "1079": {
+   "name": "Slovakia",
+   "home": {
+    "primary": "#153869",
+    "secondary": "#102744",
+    "stripe": "#f5f7fd",
+    "number": "#ffffff",
+    "helmet": "#173a71",
+    "pants": "#172030"
+   },
+   "away": {
+    "primary": "#f6f8fb",
+    "secondary": "#dce2eb",
+    "stripe": "#153869",
+    "number": "#153869",
+    "helmet": "#e8ebf0",
+    "pants": "#172030"
+   }
+  }
+ },
+ "lgchl": {
+  "306": {
+   "home": {
+    "primary": "#222225",
+    "secondary": "#151517",
+    "stripe": "#f99d05",
+    "number": "#ffffff",
+    "helmet": "#222225",
+    "pants": "#151a24"
+   },
+   "away": {
+    "primary": "#f4f6fa",
+    "secondary": "#d9dee7",
+    "stripe": "#222225",
+    "number": "#222225",
+    "helmet": "#e8ebf0",
+    "pants": "#222225"
+   },
+   "name": "Brantford Bulldogs"
+  },
+  "364": {
+   "home": {
+    "primary": "#062e2c",
+    "secondary": "#041d1b",
+    "stripe": "#ba061c",
+    "number": "#ffffff",
+    "helmet": "#062e2c",
+    "pants": "#151a24"
+   },
+   "away": {
+    "primary": "#f4f6fa",
+    "secondary": "#d9dee7",
+    "stripe": "#062e2c",
+    "number": "#ba061c",
+    "helmet": "#e8ebf0",
+    "pants": "#062e2c"
+   },
+   "name": "Halifax Mooseheads"
+  },
+  "365": {
+   "home": {
+    "primary": "#26219f",
+    "secondary": "#181463",
+    "stripe": "#ad1325",
+    "number": "#ffffff",
+    "helmet": "#26219f",
+    "pants": "#151a24"
+   },
+   "away": {
+    "primary": "#f4f6fa",
+    "secondary": "#d9dee7",
+    "stripe": "#26219f",
+    "number": "#ad1325",
+    "helmet": "#e8ebf0",
+    "pants": "#26219f"
+   },
+   "name": "Moncton Wildcats"
+  },
+  "377": {
+   "home": {
+    "primary": "#1c5b36",
+    "secondary": "#113821",
+    "stripe": "#14214d",
+    "number": "#ffffff",
+    "helmet": "#1c5b36",
+    "pants": "#151a24"
+   },
+   "away": {
+    "primary": "#f4f6fa",
+    "secondary": "#d9dee7",
+    "stripe": "#1c5b36",
+    "number": "#1c5b36",
+    "helmet": "#e8ebf0",
+    "pants": "#0d2918"
+   },
+   "name": "Swift Current Broncos"
+  },
+  "382": {
+   "home": {
+    "primary": "#e5b223",
+    "secondary": "#8e6e16",
+    "stripe": "#1a2648",
+    "number": "#111318",
+    "helmet": "#e5b223",
+    "pants": "#151a24"
+   },
+   "away": {
+    "primary": "#f4f6fa",
+    "secondary": "#d9dee7",
+    "stripe": "#e5b223",
+    "number": "#1a2648",
+    "helmet": "#e8ebf0",
+    "pants": "#675010"
+   },
+   "name": "Shawinigan Cataractes"
+  },
+  "383": {
+   "home": {
+    "primary": "#171627",
+    "secondary": "#0e0e18",
+    "stripe": "#ba864d",
+    "number": "#ffffff",
+    "helmet": "#171627",
+    "pants": "#151a24"
+   },
+   "away": {
+    "primary": "#f4f6fa",
+    "secondary": "#d9dee7",
+    "stripe": "#171627",
+    "number": "#171627",
+    "helmet": "#e8ebf0",
+    "pants": "#171627"
+   },
+   "name": "Erie Otters"
+  },
+  "385": {
+   "home": {
+    "primary": "#161515",
+    "secondary": "#0e0d0d",
+    "stripe": "#760f1d",
+    "number": "#ffffff",
+    "helmet": "#161515",
+    "pants": "#151a24"
+   },
+   "away": {
+    "primary": "#f4f6fa",
+    "secondary": "#d9dee7",
+    "stripe": "#161515",
+    "number": "#760f1d",
+    "helmet": "#e8ebf0",
+    "pants": "#161515"
+   },
+   "name": "Red Deer Rebels"
+  },
+  "399": {
+   "home": {
+    "primary": "#0a1127",
+    "secondary": "#060b18",
+    "stripe": "#a3081b",
+    "number": "#ffffff",
+    "helmet": "#0a1127",
+    "pants": "#151a24"
+   },
+   "away": {
+    "primary": "#f4f6fa",
+    "secondary": "#d9dee7",
+    "stripe": "#0a1127",
+    "number": "#a3081b",
+    "helmet": "#e8ebf0",
+    "pants": "#0a1127"
+   },
+   "name": "Tri City Americans"
+  },
+  "400": {
+   "home": {
+    "primary": "#d11e1e",
+    "secondary": "#821313",
+    "stripe": "#151415",
+    "number": "#ffffff",
+    "helmet": "#d11e1e",
+    "pants": "#151a24"
+   },
+   "away": {
+    "primary": "#f4f6fa",
+    "secondary": "#d9dee7",
+    "stripe": "#d11e1e",
+    "number": "#151415",
+    "helmet": "#e8ebf0",
+    "pants": "#5e0e0e"
+   },
+   "name": "Kelowna Rockets"
+  },
+  "402": {
+   "home": {
+    "primary": "#101841",
+    "secondary": "#0a0f28",
+    "stripe": "#f4f6fa",
+    "number": "#ffffff",
+    "helmet": "#101841",
+    "pants": "#151a24"
+   },
+   "away": {
+    "primary": "#f4f6fa",
+    "secondary": "#d9dee7",
+    "stripe": "#101841",
+    "number": "#101841",
+    "helmet": "#e8ebf0",
+    "pants": "#101841"
+   },
+   "name": "Brampton Steelheads"
+  },
+  "408": {
+   "home": {
+    "primary": "#283468",
+    "secondary": "#192040",
+    "stripe": "#e4354a",
+    "number": "#ffffff",
+    "helmet": "#283468",
+    "pants": "#151a24"
+   },
+   "away": {
+    "primary": "#f4f6fa",
+    "secondary": "#d9dee7",
+    "stripe": "#283468",
+    "number": "#e4354a",
+    "helmet": "#e8ebf0",
+    "pants": "#12172f"
+   },
+   "name": "Saginaw Spirit"
+  },
+  "413": {
+   "home": {
+    "primary": "#205a31",
+    "secondary": "#14381e",
+    "stripe": "#a79b73",
+    "number": "#ffffff",
+    "helmet": "#205a31",
+    "pants": "#151a24"
+   },
+   "away": {
+    "primary": "#f4f6fa",
+    "secondary": "#d9dee7",
+    "stripe": "#205a31",
+    "number": "#205a31",
+    "helmet": "#e8ebf0",
+    "pants": "#0e2816"
+   },
+   "name": "Prince Albert Raiders"
+  },
+  "415": {
+   "home": {
+    "primary": "#b31212",
+    "secondary": "#6f0b0b",
+    "stripe": "#133470",
+    "number": "#ffffff",
+    "helmet": "#b31212",
+    "pants": "#151a24"
+   },
+   "away": {
+    "primary": "#f4f6fa",
+    "secondary": "#d9dee7",
+    "stripe": "#b31212",
+    "number": "#133470",
+    "helmet": "#e8ebf0",
+    "pants": "#510808"
+   },
+   "name": "Edmonton Oil Kings"
+  },
+  "416": {
+   "home": {
+    "primary": "#171615",
+    "secondary": "#0e0e0d",
+    "stripe": "#c26027",
+    "number": "#ffffff",
+    "helmet": "#171615",
+    "pants": "#151a24"
+   },
+   "away": {
+    "primary": "#f4f6fa",
+    "secondary": "#d9dee7",
+    "stripe": "#171615",
+    "number": "#c26027",
+    "helmet": "#e8ebf0",
+    "pants": "#171615"
+   },
+   "name": "Medicine Hat Tigers"
+  },
+  "419": {
+   "home": {
+    "primary": "#091643",
+    "secondary": "#060e2a",
+    "stripe": "#f4f6fa",
+    "number": "#ffffff",
+    "helmet": "#091643",
+    "pants": "#151a24"
+   },
+   "away": {
+    "primary": "#f4f6fa",
+    "secondary": "#d9dee7",
+    "stripe": "#091643",
+    "number": "#091643",
+    "helmet": "#e8ebf0",
+    "pants": "#091643"
+   },
+   "name": "Victoria Royals"
+  },
+  "420": {
+   "home": {
+    "primary": "#c8162a",
+    "secondary": "#7c0e1a",
+    "stripe": "#0e1f65",
+    "number": "#ffffff",
+    "helmet": "#c8162a",
+    "pants": "#151a24"
+   },
+   "away": {
+    "primary": "#f4f6fa",
+    "secondary": "#d9dee7",
+    "stripe": "#c8162a",
+    "number": "#0e1f65",
+    "helmet": "#e8ebf0",
+    "pants": "#5a0a13"
+   },
+   "name": "Spokane Chiefs"
+  },
+  "422": {
+   "home": {
+    "primary": "#151414",
+    "secondary": "#0d0c0c",
+    "stripe": "#9d0c0c",
+    "number": "#ffffff",
+    "helmet": "#151414",
+    "pants": "#151a24"
+   },
+   "away": {
+    "primary": "#f4f6fa",
+    "secondary": "#d9dee7",
+    "stripe": "#151414",
+    "number": "#9d0c0c",
+    "helmet": "#e8ebf0",
+    "pants": "#151414"
+   },
+   "name": "Prince George Cougars"
+  },
+  "444": {
+   "home": {
+    "primary": "#151514",
+    "secondary": "#0d0d0c",
+    "stripe": "#e6ad34",
+    "number": "#ffffff",
+    "helmet": "#151514",
+    "pants": "#151a24"
+   },
+   "away": {
+    "primary": "#f4f6fa",
+    "secondary": "#d9dee7",
+    "stripe": "#151514",
+    "number": "#151514",
+    "helmet": "#e8ebf0",
+    "pants": "#151514"
+   },
+   "name": "Kingston Frontenacs"
+  },
+  "447": {
+   "home": {
+    "primary": "#0d1b43",
+    "secondary": "#08112a",
+    "stripe": "#f4f6fa",
+    "number": "#ffffff",
+    "helmet": "#0d1b43",
+    "pants": "#151a24"
+   },
+   "away": {
+    "primary": "#f4f6fa",
+    "secondary": "#d9dee7",
+    "stripe": "#0d1b43",
+    "number": "#0d1b43",
+    "helmet": "#e8ebf0",
+    "pants": "#0d1b43"
+   },
+   "name": "Sudbury Wolves"
+  },
+  "448": {
+   "home": {
+    "primary": "#685d35",
+    "secondary": "#403a21",
+    "stripe": "#282317",
+    "number": "#ffffff",
+    "helmet": "#685d35",
+    "pants": "#151a24"
+   },
+   "away": {
+    "primary": "#f4f6fa",
+    "secondary": "#d9dee7",
+    "stripe": "#685d35",
+    "number": "#282317",
+    "helmet": "#e8ebf0",
+    "pants": "#2f2a18"
+   },
+   "name": "North Bay Battalion"
+  },
+  "449": {
+   "home": {
+    "primary": "#171626",
+    "secondary": "#0e0e18",
+    "stripe": "#c99f4a",
+    "number": "#ffffff",
+    "helmet": "#171626",
+    "pants": "#151a24"
+   },
+   "away": {
+    "primary": "#f4f6fa",
+    "secondary": "#d9dee7",
+    "stripe": "#171626",
+    "number": "#171626",
+    "helmet": "#e8ebf0",
+    "pants": "#171626"
+   },
+   "name": "Barrie Colts"
+  },
+  "450": {
+   "home": {
+    "primary": "#e33425",
+    "secondary": "#8d2017",
+    "stripe": "#f4f6fa",
+    "number": "#ffffff",
+    "helmet": "#e33425",
+    "pants": "#151a24"
+   },
+   "away": {
+    "primary": "#f4f6fa",
+    "secondary": "#d9dee7",
+    "stripe": "#e33425",
+    "number": "#e33425",
+    "helmet": "#e8ebf0",
+    "pants": "#661711"
+   },
+   "name": "Sault Ste. Marie Greyhounds"
+  },
+  "451": {
+   "home": {
+    "primary": "#f09d07",
+    "secondary": "#956104",
+    "stripe": "#0c0a0b",
+    "number": "#111318",
+    "helmet": "#f09d07",
+    "pants": "#151a24"
+   },
+   "away": {
+    "primary": "#f4f6fa",
+    "secondary": "#d9dee7",
+    "stripe": "#f09d07",
+    "number": "#0c0a0b",
+    "helmet": "#e8ebf0",
+    "pants": "#6c4703"
+   },
+   "name": "Sarnia Sting"
+  },
+  "452": {
+   "home": {
+    "primary": "#791824",
+    "secondary": "#4b0f16",
+    "stripe": "#171315",
+    "number": "#ffffff",
+    "helmet": "#791824",
+    "pants": "#151a24"
+   },
+   "away": {
+    "primary": "#f4f6fa",
+    "secondary": "#d9dee7",
+    "stripe": "#791824",
+    "number": "#171315",
+    "helmet": "#e8ebf0",
+    "pants": "#791824"
+   },
+   "name": "Guelph Storm"
+  },
+  "455": {
+   "home": {
+    "primary": "#1a1a19",
+    "secondary": "#101010",
+    "stripe": "#a67c36",
+    "number": "#ffffff",
+    "helmet": "#1a1a19",
+    "pants": "#151a24"
+   },
+   "away": {
+    "primary": "#f4f6fa",
+    "secondary": "#d9dee7",
+    "stripe": "#1a1a19",
+    "number": "#1a1a19",
+    "helmet": "#e8ebf0",
+    "pants": "#1a1a19"
+   },
+   "name": "Cape Breton Eagles"
+  },
+  "457": {
+   "home": {
+    "primary": "#1b2331",
+    "secondary": "#11161e",
+    "stripe": "#f4f6fa",
+    "number": "#ffffff",
+    "helmet": "#1b2331",
+    "pants": "#151a24"
+   },
+   "away": {
+    "primary": "#f4f6fa",
+    "secondary": "#d9dee7",
+    "stripe": "#1b2331",
+    "number": "#1b2331",
+    "helmet": "#e8ebf0",
+    "pants": "#1b2331"
+   },
+   "name": "Charlottetown Islanders"
+  },
+  "458": {
+   "home": {
+    "primary": "#222222",
+    "secondary": "#151515",
+    "stripe": "#f4f6fa",
+    "number": "#ffffff",
+    "helmet": "#222222",
+    "pants": "#151a24"
+   },
+   "away": {
+    "primary": "#f4f6fa",
+    "secondary": "#d9dee7",
+    "stripe": "#222222",
+    "number": "#222222",
+    "helmet": "#e8ebf0",
+    "pants": "#222222"
+   },
+   "name": "Blainville-Boisbriand Armada"
+  },
+  "459": {
+   "home": {
+    "primary": "#d31c16",
+    "secondary": "#83110e",
+    "stripe": "#330d0d",
+    "number": "#ffffff",
+    "helmet": "#d31c16",
+    "pants": "#151a24"
+   },
+   "away": {
+    "primary": "#f4f6fa",
+    "secondary": "#d9dee7",
+    "stripe": "#d31c16",
+    "number": "#330d0d",
+    "helmet": "#e8ebf0",
+    "pants": "#5f0d0a"
+   },
+   "name": "Drummondville Voltigeurs"
+  },
+  "460": {
+   "home": {
+    "primary": "#145e36",
+    "secondary": "#0c3a21",
+    "stripe": "#cdab2e",
+    "number": "#ffffff",
+    "helmet": "#145e36",
+    "pants": "#151a24"
+   },
+   "away": {
+    "primary": "#f4f6fa",
+    "secondary": "#d9dee7",
+    "stripe": "#145e36",
+    "number": "#145e36",
+    "helmet": "#e8ebf0",
+    "pants": "#092a18"
+   },
+   "name": "Val-d'Or Foreurs"
+  },
+  "463": {
+   "home": {
+    "primary": "#272e45",
+    "secondary": "#181d2b",
+    "stripe": "#f4f6fa",
+    "number": "#ffffff",
+    "helmet": "#272e45",
+    "pants": "#151a24"
+   },
+   "away": {
+    "primary": "#f4f6fa",
+    "secondary": "#d9dee7",
+    "stripe": "#272e45",
+    "number": "#272e45",
+    "helmet": "#e8ebf0",
+    "pants": "#272e45"
+   },
+   "name": "Sherbrooke Phoenix"
+  },
+  "466": {
+   "home": {
+    "primary": "#181414",
+    "secondary": "#0f0c0c",
+    "stripe": "#8d7554",
+    "number": "#ffffff",
+    "helmet": "#181414",
+    "pants": "#151a24"
+   },
+   "away": {
+    "primary": "#f4f6fa",
+    "secondary": "#d9dee7",
+    "stripe": "#181414",
+    "number": "#181414",
+    "helmet": "#e8ebf0",
+    "pants": "#181414"
+   },
+   "name": "Victoriaville Tigres"
+  },
+  "467": {
+   "home": {
+    "primary": "#1c1c1c",
+    "secondary": "#111111",
+    "stripe": "#9d1f27",
+    "number": "#ffffff",
+    "helmet": "#1c1c1c",
+    "pants": "#151a24"
+   },
+   "away": {
+    "primary": "#f4f6fa",
+    "secondary": "#d9dee7",
+    "stripe": "#1c1c1c",
+    "number": "#9d1f27",
+    "helmet": "#e8ebf0",
+    "pants": "#1c1c1c"
+   },
+   "name": "Quebec Remparts"
+  },
+  "468": {
+   "home": {
+    "primary": "#090c1a",
+    "secondary": "#060710",
+    "stripe": "#577288",
+    "number": "#ffffff",
+    "helmet": "#090c1a",
+    "pants": "#151a24"
+   },
+   "away": {
+    "primary": "#f4f6fa",
+    "secondary": "#d9dee7",
+    "stripe": "#090c1a",
+    "number": "#577288",
+    "helmet": "#e8ebf0",
+    "pants": "#090c1a"
+   },
+   "name": "Chicoutimi Sagueneens"
+  },
+  "514": {
+   "home": {
+    "primary": "#171c2f",
+    "secondary": "#0e111d",
+    "stripe": "#e3581f",
+    "number": "#ffffff",
+    "helmet": "#171c2f",
+    "pants": "#151a24"
+   },
+   "away": {
+    "primary": "#f4f6fa",
+    "secondary": "#d9dee7",
+    "stripe": "#171c2f",
+    "number": "#e3581f",
+    "helmet": "#e8ebf0",
+    "pants": "#171c2f"
+   },
+   "name": "Flint Firebirds"
+  },
+  "2981": {
+   "home": {
+    "primary": "#2e3048",
+    "secondary": "#1d1e2d",
+    "stripe": "#f4f6fa",
+    "number": "#ffffff",
+    "helmet": "#2e3048",
+    "pants": "#151a24"
+   },
+   "away": {
+    "primary": "#f4f6fa",
+    "secondary": "#d9dee7",
+    "stripe": "#2e3048",
+    "number": "#2e3048",
+    "helmet": "#e8ebf0",
+    "pants": "#2e3048"
+   },
+   "name": "Penticton Vees"
+  },
+  "2983": {
+   "home": {
+    "primary": "#050505",
+    "secondary": "#030303",
+    "stripe": "#6f664e",
+    "number": "#ffffff",
+    "helmet": "#050505",
+    "pants": "#151a24"
+   },
+   "away": {
+    "primary": "#f4f6fa",
+    "secondary": "#d9dee7",
+    "stripe": "#050505",
+    "number": "#6f664e",
+    "helmet": "#e8ebf0",
+    "pants": "#050505"
+   },
+   "name": "Chilliwack Bruins"
+  }
+ }
+}
