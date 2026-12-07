@@ -359,7 +359,7 @@ async function showCard(sideKey, index, flip = true) {
 }
 
 /* Tonight's posted lineups (LGCHL playoffs + World Juniors) with stats, from /api/live-lineups. */
-const L = {games: [], choice: null, date: '', label: ''};
+const L = {games: [], choice: null, manual: false, date: '', label: ''};
 const cardsPick = $('elhCardsGame');
 const cardsNote = $('elhCardsNote');
 const asCardPlayer = p => ({position: p.position, name: p.gamertag, jersey: p.jersey, stats: p.stats, lgUserId: p.lgUserId});
@@ -395,13 +395,13 @@ async function loadLineupFeed() {
     if (d?.schema !== 'ecm-live-lineups-v1' || !Array.isArray(d.games)) throw new Error('lineups');
     L.games = d.games;
     L.date = d.date || '';
-    if (L.choice && !feedGame(L.choice)) L.choice = null;
+    if (L.choice && !feedGame(L.choice)) { L.choice = null; L.manual = false; }
     if (!L.choice && !(A.data?.games || []).length) L.choice = (d.games.find(g => g.posted) || d.games[0])?.id ?? null;
     renderCardsPicker();
     renderCards();
   } catch { /* keep the last lineups we had */ }
 }
-cardsPick?.addEventListener('change', () => { L.choice = cardsPick.value || null; C.sig = ''; renderCards(); });
+cardsPick?.addEventListener('change', () => { L.choice = cardsPick.value || null; L.manual = !!L.choice; C.sig = ''; renderCards(); });
 
 function renderCards() {
   const picked = !A.demo && L.choice && feedGame(L.choice);
@@ -503,8 +503,11 @@ function select(key, byViewer) {
   if (byViewer) {
     remember(A.demo ? 'demo' : A.key);
     // The cards follow the game picked in the strip.
-    if (L.choice) { L.choice = null; C.sig = ''; }
+    L.manual = false;
   }
+  // An early live-lineup response may auto-pick another game before the arena schedule arrives.
+  // Only an intentional card-picker override may survive automatic arena selection.
+  if (L.choice && (byViewer || (!A.demo && A.key && !L.manual))) { L.choice = null; C.sig = ''; }
   renderCardsPicker();
   renderPicker(); renderSide(); updateCams(); renderHint();
   mount();
@@ -513,6 +516,8 @@ function select(key, byViewer) {
 window.addEventListener('elh:arena-data', e => {
   const first = !A.data;
   const previous = game();
+  // A temporary empty response is not evidence that a pinned matchup was removed.
+  if (previous && e.detail.feed !== 'ok' && !e.detail.games.length) return;
   A.data = e.detail;
   renderPicker();
   if (A.demo) { renderSide(); return; }
