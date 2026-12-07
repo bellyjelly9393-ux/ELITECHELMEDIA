@@ -36,8 +36,18 @@ window.ECM_DATED_PAGES=["lgchl-media.html","lgchl-regular-season.html","lg3s-med
   if (story) note(top(), 'Dated coverage: this story is from ' + long(story[1]) + '. It is not a live report.');
   else if (window.ECM_DATED_PAGES.includes(page)) note(top(), 'Dated coverage: stories and results here are as of their own dates. This is not a live report.');
   if (page === 'elite-live-hub.html') {
-    note(document.querySelector('#arena .elh-strip-note') || document.getElementById('arena')?.firstElementChild,
-      'The 3D Carbon Arena is not available. The standard pregame rink and hockey cards are shown instead.');
+    const arena = document.getElementById('arena');
+    const anchor = document.querySelector('#arena .elh-strip-note') || arena?.firstElementChild;
+    if (arena && anchor) {
+      const warning = document.createElement('p');
+      warning.className = 'ecm-note';
+      warning.setAttribute('role', 'note');
+      warning.textContent = 'The 3D Carbon Arena is not available. The standard pregame rink and hockey cards are shown instead.';
+      anchor.before(warning);
+      const syncWarning = () => { warning.hidden = arena.dataset.arenaMode !== 'public'; };
+      syncWarning();
+      new MutationObserver(syncWarning).observe(arena, {attributes:true, attributeFilter:['data-arena-mode']});
+    }
     document.getElementById('elhTicker')?.addEventListener('focusin', event => {
       if (event.target.matches(':focus-visible')) event.target.scrollIntoView({ block: 'nearest', inline: 'nearest' });
     });
