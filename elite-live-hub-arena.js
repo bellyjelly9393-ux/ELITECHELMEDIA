@@ -142,7 +142,7 @@ strip.addEventListener('click', e => {
   if (b && b.getAttribute('aria-pressed') !== 'true') select(b.dataset.game, true);
 });
 // Shareable link: ?game=lg-923960 opens the hub on that game.
-const linkedGame = new URLSearchParams(location.search).get('game');
+let linkedGame = new URLSearchParams(location.search).get('game');
 function remember(key) {
   try {
     const u = new URL(location.href);
@@ -322,13 +322,16 @@ function plainFace(team, p) {
   return `<div class="elh-pcard-plain">${jersey ? `<img src="${esc(jersey)}" alt="">` : ''}<small>${esc(team)}${p ? ' · ' + esc(p.position) : ''}</small><b>${esc(p ? p.name : 'Lineup pending')}</b></div>`;
 }
 
+const faceRequests = new WeakMap();
 async function dealFace(face, team, p, meta = {}) {
+  const request = {};
+  faceRequests.set(face, request);
   const who = team + '|' + (p ? p.position + '|' + p.name : 'pending');
   face.dataset.who = who;
   face.innerHTML = plainFace(team, p);
   if (!p) return;
   const img = await Promise.race([cardImage(team, p, meta), new Promise(ok => setTimeout(() => ok(null), 2500))]);
-  if (!img || face.dataset.who !== who) return;
+  if (!img || !face.isConnected || faceRequests.get(face) !== request) return;
   const v = document.createElement('canvas');
   v.width = 700; v.height = 1000;
   v.getContext('2d').drawImage(img, 0, 0, v.width, v.height);
@@ -343,7 +346,8 @@ async function showCard(sideKey, index, flip = true) {
   const p = side.players.length ? side.players[(index + side.players.length) % side.players.length] : null;
   side.index = p ? side.players.indexOf(p) : 0;
   const target = flip && !reduceMotion ? side.faces[1 - side.front] : side.faces[side.front];
-  await dealFace(target, side.team, p, {league: side.league, teamId: side.teamId, season: side.season});
+  // Commit the plain face, flip and caption together; only the canvas enhancement is async.
+  const pending = dealFace(target, side.team, p, {league: side.league, teamId: side.teamId, season: side.season});
   if (flip && !reduceMotion) {
     side.front = 1 - side.front;
     side.flip += 180;
@@ -351,6 +355,7 @@ async function showCard(sideKey, index, flip = true) {
   }
   side.slot.querySelector('figcaption').innerHTML = p ? `${esc(p.name)}<small>${esc(side.team)} · ${esc(p.position)}</small>` : `Lineup pending<small>${esc(side.team)}</small>`;
   side.slot.querySelectorAll('.elh-pcard-pips button').forEach((b, i) => b.setAttribute('aria-current', String(i === side.index)));
+  return pending;
 }
 
 /* Tonight's posted lineups (LGCHL playoffs + World Juniors) with stats, from /api/live-lineups. */
@@ -482,6 +487,7 @@ function mount() {
   if (A.demo) return mountDemo();
   const g = game();
   if (g) return mountCarbon(g);
+  ++A.token; // Invalidate pending viewer sessions when the schedule becomes empty.
   teardown();
   setMode('empty');
   showMsg(A.data?.feed === 'down' ? 'The World Juniors schedule is unavailable right now. Refresh to try again.'
@@ -497,22 +503,40 @@ function select(key, byViewer) {
   if (byViewer) {
     remember(A.demo ? 'demo' : A.key);
     // The cards follow the game picked in the strip.
-    if (L.choice) { L.choice = null; C.sig = ''; renderCardsPicker(); }
+    if (L.choice) { L.choice = null; C.sig = ''; }
   }
+  renderCardsPicker();
   renderPicker(); renderSide(); updateCams(); renderHint();
   mount();
 }
 
 window.addEventListener('elh:arena-data', e => {
   const first = !A.data;
+  const previous = game();
   A.data = e.detail;
   renderPicker();
   if (A.demo) { renderSide(); return; }
   if (!A.picked && linkedGame && A.data.games.some(g => g.key === linkedGame)) { A.picked = true; A.key = null; return select(linkedGame, false); }
   const keep = A.picked && A.data.games.some(g => g.key === A.key);
   const key = keep ? A.key : A.data.nextKey;
+  // Preserve an unresolved deep link during loading or temporary feed failure.
+  if (A.data.feed === 'ok' && !keep) {
+    if (linkedGame && !A.data.games.some(g => g.key === linkedGame)) linkedGame = null;
+    if (A.picked || new URLSearchParams(location.search).has('game')) remember(key);
+  }
   if (key !== A.key || first || (!key && A.mode !== 'empty')) select(key, false);
-  else renderSide();
+  else {
+    const current = game();
+    const lineup = g => g && JSON.stringify([g.opponent, g.czech, g.away]);
+    if (current && lineup(previous) !== lineup(current)) {
+      const s = A.spotlight;
+      if (s && !(s.side === 'czech' ? current.czech : current.away).some(p => p.position === s.position && p.name === s.name)) {
+        A.spotlight = null; A.camera = 'ice';
+      }
+      renderSide();
+      mount(); // The embedded rink reads its lineup on initialization.
+    } else renderSide();
+  }
 });
 
 window.addEventListener('elh:arena-select', e => {
