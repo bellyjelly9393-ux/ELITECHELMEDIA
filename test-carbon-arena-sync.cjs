@@ -52,6 +52,9 @@ async function run(source) {
   await test("Empty schedule invalidates pending rink request and clears URL",()=>{const h=selection(hub+"?game=lg-2");h.feed([a,b],a.key);const t=h.A.token;h.feed([],null);check(h.A.token>t&&h.A.key===null&&!h.location.search.includes("game"),"stale session/URL")});
   await test("Changed same-game lineup remounts rink and clears stale spotlight",()=>{const h=selection(hub+"?game=lg-1");h.feed([a,b],a.key);const count=h.calls.mount;h.A.spotlight={side:"czech",position:"C",name:"A"};h.feed([{...a,czech:[{name:"Changed",position:"C"}]},b],a.key);check(h.calls.mount===count+1&&h.A.spotlight===null,"stale rink/spotlight")});
   await test("Unchanged lineup refresh does not remount rink",()=>{const h=selection(hub+"?game=lg-1");h.feed([a,b],a.key);const count=h.calls.mount;h.feed([JSON.parse(JSON.stringify(a)),b],a.key);check(h.calls.mount===count,"unnecessary remount")});
+  await test("Early automatic player-card feed cannot override restored game",()=>{const h=selection(hub+"?game=lg-2");h.L.choice="unrelated";h.L.manual=false;h.feed([a,b],a.key);check(h.A.key===b.key&&h.L.choice===null,"automatic card override survived")});
+  await test("Intentional card override survives automatic arena selection",()=>{const h=selection(hub);h.L.choice="unrelated";h.L.manual=true;h.feed([a,b],a.key);check(h.L.choice==="unrelated","manual choice lost");h.select(b.key,true);check(h.L.choice===null,"explicit rink selection failed to clear manual choice")});
+  await test("Pinned game remains selected across empty temporary outage",()=>{const h=selection(hub+"?game=lg-2");h.feed([a,b],a.key);h.feed([],null,"down");check(h.A.key===b.key&&h.location.search.includes("lg-2"),"pinned game lost");h.feed([a,b],a.key);check(h.A.key===b.key,"wrong recovery game")});
   return results;
 }
 
