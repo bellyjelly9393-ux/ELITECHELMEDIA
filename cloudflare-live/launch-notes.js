@@ -36,8 +36,6 @@ window.ECM_DATED_PAGES=["lgchl-media.html","lgchl-regular-season.html","lg3s-med
   if (story) note(top(), 'Dated coverage: this story is from ' + long(story[1]) + '. It is not a live report.');
   else if (window.ECM_DATED_PAGES.includes(page)) note(top(), 'Dated coverage: stories and results here are as of their own dates. This is not a live report.');
   if (page === 'elite-live-hub.html') {
-    note(document.querySelector('#arena .elh-strip-note') || document.getElementById('arena')?.firstElementChild,
-      'The 3D Carbon Arena is not available. The standard pregame rink and hockey cards are shown instead.');
     document.getElementById('elhTicker')?.addEventListener('focusin', event => {
       if (event.target.matches(':focus-visible')) event.target.scrollIntoView({ block: 'nearest', inline: 'nearest' });
     });
