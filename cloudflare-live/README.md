@@ -1,14 +1,27 @@
 # Live Cloudflare site files (elitechelmedia.app)
 
 These are copies of files as deployed to the Cloudflare Worker `elitechel-media`
-(version `85dbb7fd-8f60-4062-ae73-0df51cd1e810`, deployed Dec 4, 2026).
+(version `2e2878c1-251d-4b9b-9354-3bff44332714`, deployed Dec 6, 2026).
 
 The live Cloudflare site is NOT built from this repo's `main` branch. Its homepage
 (`index.html`) and `lgchl-media.html` differ from `main`, and `launch-notes.js` only
 exists on the live site. They are kept here so GitHub tracks what is actually live.
 Do not copy them over the `main` versions without checking the differences.
 
-## Current live version (`85dbb7fd-8f60-4062-ae73-0df51cd1e810`)
+## Current live version (`2e2878c1-251d-4b9b-9354-3bff44332714`)
+
+Features the approved Hitmen Radio episode "LGCHL League Finals Preview" (Dec 6, old-look Graham/David cut) on the homepage and LGCHL Media players.
+
+- `index.html`: Hitmen Radio player (`#hitmanNightly`) still at the top of the homepage. The episodes manifest cache-bust is `?v=20261206-finals`. The dated-coverage note now points at the Finals Preview as the latest episode and keeps links to the Dec 2 recaps.
+- `lgchl-media.html`: same manifest cache-bust (`?v=20261206-finals`) so the media desk loads the new featured episode.
+- `assets/hitman-radio/nightly/episodes.json` (repo root, identical to live): new featured episode `2026-12-06-season55-league-finals-preview`, with the 720p video and poster on R2 (`https://pub-0a291dbedfd641e39b1b65bafc8d4991.r2.dev/`). The two Dec 2 recaps stay listed immediately after it. The 24 older episodes whose MP4s are not on this site remain `"unavailable": true` and greyed out.
+- Worker script is unchanged from `85dbb7fd` (homepage CSP already allows R2 media). Only the three files above were uploaded in this deploy.
+
+The poster copy here is for the record; the live player uses the R2 poster URL.
+
+Rollback: redeploy Worker version `85dbb7fd-8f60-4062-ae73-0df51cd1e810` to undo this Finals Preview feature and restore the Dec 2 double feature as the featured pair.
+
+## Previous version (`85dbb7fd-8f60-4062-ae73-0df51cd1e810`)
 
 Fixes the homepage so the Dec 2 recaps can be clicked and watched there.
 
