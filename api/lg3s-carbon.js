@@ -20,6 +20,7 @@ const TYPES = {
   '.webp': 'image/webp', '.jpg': 'image/jpeg', '.txt': 'text/plain; charset=utf-8',
 };
 let pack;
+let packKey;
 
 // A channel link opens any Czechia matchup the Studio selects. It is signed with its own
 // context, so it can never be confused with a single-matchup or GBR token.
@@ -78,17 +79,18 @@ async function checkStaff(authorization) {
 }
 
 function files(key) {
-  if (!pack) {
+  if (!pack || packKey !== key.toString('hex')) {
     const bytes = Buffer.from(encryptedPack, 'base64');
     const decipher = createDecipheriv('aes-256-gcm', key, bytes.subarray(0, 12));
     decipher.setAuthTag(bytes.subarray(12, 28));
     decipher.setAAD(Buffer.from('icevision-carbon-broadcast-v1'));
     pack = JSON.parse(gunzipSync(Buffer.concat([decipher.update(bytes.subarray(28)), decipher.final()])));
+    packKey = key.toString('hex');
   }
   return pack;
 }
 
-module.exports = async function handler(req, res) {
+async function handler(req, res, secret) {
   res.setHeader('Cache-Control', 'private, no-store');
   res.setHeader('X-Content-Type-Options', 'nosniff');
   res.setHeader('Referrer-Policy', 'no-referrer');
@@ -103,8 +105,7 @@ module.exports = async function handler(req, res) {
     res.setHeader('Allow', exchange ? 'POST' : 'GET, HEAD');
     return res.status(405).end();
   }
-  const secret = process.env.ICEVISION_CARBON_KEY || '';
-  if (!/^[a-f0-9]{64}$/i.test(secret)) return res.status(503).end('Carbon Arena is unavailable.');
+  if (typeof secret !== 'string' || !/^[a-f0-9]{64}$/i.test(secret)) return res.status(503).end('Carbon Arena is unavailable.');
   const key = Buffer.from(secret, 'hex');
 
   try {
@@ -158,4 +159,8 @@ module.exports = async function handler(req, res) {
     console.error('Carbon Arena access failed:', error.name);
     return res.status(503).end('Carbon Arena is unavailable.');
   }
-};
+}
+
+module.exports = (req, res) => handler(req, res, process.env.ICEVISION_CARBON_KEY);
+// Cloudflare passes its explicit secret binding; never mutate process.env per request.
+module.exports.withSecret = handler;
