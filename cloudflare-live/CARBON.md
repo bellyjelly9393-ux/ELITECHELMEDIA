@@ -1,36 +1,67 @@
-# Carbon Arena on the Cloudflare Worker
+# Carbon Arena on the live Cloudflare Worker
 
-The live Worker (`elitechel-media`) does not serve Carbon yet. This branch has everything it needs.
+The live Worker `elitechel-media` is built from a local `wt-launch` folder (not from GitHub). It needs two small
+source changes, a few files from this branch, and one secret. Verified Dec 7, 2026 by running the live bundle
+(downloaded from Cloudflare) locally with exactly these changes.
 
-## What to add to the live Worker
+## 1. Source changes in `wt-launch`
 
-1. **Routes.** Before the static-assets hand-off, send these paths to `carbonRoute()` from `worker/index.mjs`
-   (it wraps `api/lg3s-carbon.js` with `worker/adapter.mjs`):
-   - `/lg3s-gb/arena/*`: GB Carbon (OBS program links, staff preview)
-   - `/czechia/arena/<fixture>/*`: Czechia World Juniors fixtures
-   - `/carbon/match/<wjhc|lgchl>-<id>/*`: public Live Hub matchup mode (viewer passes only)
+**`migration/lean-elite-public/pages.mjs`**: add the arena lineup layer to the hub pages. Carbon frames it and
+only reports "ready" once it loads; without it the Live Hub times out and falls back to the plain rink.
 
-   Add all three to `assets.run_worker_first` so the Worker runs before static assets.
-2. **Secret.** `ICEVISION_CARBON_KEY` (64 hex characters) as a Worker secret. The pack in
-   `api/_lg3s-carbon-pack.cjs` was rebuilt on Dec 7, 2026 with a **new** key, so the old Vercel key no longer opens it.
-3. **Content-Security-Policy.** Carbon responses set their own CSP (`frame-ancestors 'self'`, scripts and
-   WebGL from the same origin). Do not overwrite it with the strict "core page" policy. `elite-live-hub.html`
-   must allow `frame-src 'self'` and `connect-src 'self'` so the Live Hub can request a viewer pass and frame
-   `/carbon/match/<game>/broadcast.html`.
-4. **Launch note.** Deploy `cloudflare-live/launch-notes.js` from this branch: the "3D Carbon Arena is not
-   available" note is removed. `cloudflare-live/index.html` has the matching text change.
+```js
+var hubPages = ["elite-live-hub.html", "czechia-obs.html", "public-broadcast-stage.html", "obs-overlay.html", "obs-stage.html", "arena-graphics.html"];
+```
 
-## OBS
+**`migration/lean-elite-public/worker.mjs`**: route Carbon first, before the GET/HEAD-only check (the viewer pass
+is a POST). Carbon sets its own Content-Security-Policy; `secured()` only adds nosniff and referrer headers.
 
-Program and channel links signed with the old key stop working, and they pointed at the old Vercel domain anyway.
-Reissue the Czechia and GBR links from the OBS Desk on elitechelmedia.app and paste them into the OBS browser sources.
+```js
+import { carbonRoute } from '<path to this branch>/worker/index.mjs';
 
-## Checked locally (wrangler 4.x, `nodejs_compat`)
+  async fetch(request, env) {
+    const carbon = carbonRoute(request);
+    if (carbon) return secured(await carbon);
+    const url = new URL(request.url);
+    if (!["GET", "HEAD"].includes(request.method)) return missing(request.method, 405, { Allow: "GET, HEAD" });
+    ...
+```
 
-- Matchup viewer pass, `broadcast.html`, three.js, skater models: 200. Wrong game or bad match ID: 404.
-- The arena renders in headless Chrome with the real pack: WHL East Final G1 with both lineups and team kits.
-- Czechia and GB routes unchanged.
+`carbonRoute` handles `/lg3s-gb/arena/*`, `/czechia/arena/<fixture>/*` and `/carbon/match/<wjhc|lgchl>-<id>/*`
+and needs `api/lg3s-carbon.js`, `api/_lg3s-carbon-pack.cjs` and `worker/adapter.mjs` from this branch.
+The Worker must keep the `nodejs_compat` flag (Carbon uses `node:crypto` and `node:zlib`).
+
+## 2. Files to deploy from this branch
+
+- `api/_lg3s-carbon-pack.cjs`: rebuilt Dec 7 with a **new** key (from elite-labs `feat/carbon-matchups` b4f8f39).
+- `api/lg3s-carbon.js`, `worker/adapter.mjs`, `worker/index.mjs`
+- Live Hub matchup mode: `elite-live-hub.html`, `elite-live-hub-arena.js`, `arena-graphics.html`, `arena-graphics.js`,
+  `data/live/team-kits.json`
+- `cloudflare-live/launch-notes.js` → `/launch-notes.js`: the "Carbon Arena is not available" note is removed.
+- `cloudflare-live/index.html` → `/index.html`: matching text change.
+
+## 3. Secret
+
+```
+npx wrangler secret put ICEVISION_CARBON_KEY --name elitechel-media
+```
+
+Paste the 64-character key from `ICEVISION_CARBON_KEY.txt` (sent in chat Dec 7). Never commit it.
+
+## 4. After deploy
+
+- Live Hub → pick a game → the 3D rink, lineups and player cards switch to it.
+- OBS: program and channel links signed with the old key no longer work, and they pointed at the old Vercel domain
+  anyway. Reissue the Czechia and GBR links from the OBS Desk on elitechelmedia.app.
+- Rollback: redeploy version `85dbb7fd-8f60-4062-ae73-0df51cd1e810`.
+
+## Checked locally
+
+- Live bundle plus these changes: hub page 200 with its existing policy, other POSTs still 405, unknown APIs 404,
+  live lineups unchanged.
+- Matchup viewer pass 204; arena 200 with its own CSP; no pass 403; Czechia pass 204.
+- Headless Chrome: Live Hub → Broncos @ Raiders opens Carbon mode with lineups, kits and skaters; no CSP violations.
 - Test suite: same 20 failures as current `main`, none new.
 
-CPU note: decrypting the pack takes about 11–14 ms the first time each Worker instance runs. The Workers free plan
-allows 10 ms per request, with some flexibility for occasional overruns. Watch for "exceeded CPU" errors after launch.
+CPU: the first request on each Worker instance decrypts the pack (about 11–14 ms of CPU). The free plan allows
+10 ms per request, with some flexibility for occasional overruns. Watch for "exceeded CPU" errors after launch.
