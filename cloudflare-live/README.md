@@ -8,6 +8,45 @@ The live Cloudflare site is NOT built from this repo's `main` branch. Its homepa
 exists on the live site. They are kept here so GitHub tracks what is actually live.
 Do not copy them over the `main` versions without checking the differences.
 
+## Pending: Hitmen Radio video restore (branch `fix/hitmen-radio-media-r2`)
+
+### Why the player broke on Dec 9
+Worker `elitechel-media` was redeployed Dec 9, 2026 at 00:05 UTC from
+`carbon-live/migration/lean-elite-public` (a local folder, not in this repo). That build lists
+`index.html` in `corePages`, so the homepage gets the `strict` policy again:
+`default-src 'none'` with no `media-src` and `img-src 'self' data:`. That blocks every video and
+every outside poster on the homepage. The Dec 4 relaxed homepage policy (above) was lost.
+
+### Why older episodes were greyed out
+Workers static assets can't hold any single file over 25 MiB. Episode MP4s are 30-97 MB.
+
+### The fix
+1. **R2 custom domain:** Cloudflare dashboard > R2 > `ecm-media` > Settings > Custom Domains >
+   Connect Domain > `media.elitechelmedia.app`.
+2. **Upload:** add repo secrets `CLOUDFLARE_API_TOKEN` (Workers R2 Storage: Edit) and
+   `CLOUDFLARE_ACCOUNT_ID`, then run Actions > "Hitmen Radio media to R2". It copies everything
+   in `assets/hitman-radio/nightly/` to `ecm-media/hitman-radio/nightly/`.
+   The two Dec 2 files (`lgchl_r3_recap_720p.mp4`, `wjc_week2_review_720p.mp4` and their
+   `_poster.jpg`) are not in this repo; they must already be at the bucket root.
+3. **Homepage policy:** in `lean-elite-public/worker.mjs`, give the homepage the media-page policy
+   while leaderboards stay strict. Change the line that builds `core`:
+   ```js
+   // before
+   const core = new Set(corePages.map((page) => "/" + page));
+   // after: the homepage carries the Hitmen Radio player
+   const core = new Set(corePages.filter((page) => page !== "index.html").map((page) => "/" + page));
+   ```
+4. **Deploy** with the updated `assets/hitman-radio/nightly/episodes.json` from this branch
+   (videos now point at `https://media.elitechelmedia.app/...`; no `unavailable` flags).
+   `pageCsp` already allows `media-src https:` and `img-src https:`, so no other policy change is needed.
+
+### Check after deploy
+- `https://media.elitechelmedia.app/hitman-radio/nightly/2026-11-29-season55-round3-preview.mp4` plays in a browser.
+- Homepage: both Dec 2 cards show posters and play; archive cards are clickable.
+- Response headers on `/` show `media-src 'self' blob: https:`.
+
+Rollback: redeploy the previous Worker version; the R2 uploads and custom domain are harmless to leave.
+
 ## Current live version (`85dbb7fd-8f60-4062-ae73-0df51cd1e810`)
 
 Fixes the homepage so the Dec 2 recaps can be clicked and watched there.

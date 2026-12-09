@@ -11,7 +11,10 @@ Never delete entries: the archive is permanent.
    (2-pass recommended: `-pass 1 -an -f mp4 /dev/null`, then `-pass 2`.)
 2. Poster: `ffmpeg -i thumbnail.png -vf scale=1280:-2 -q:v 80 YYYY-MM-DD-poster.webp`
 3. Drop both files here and add one entry to `episodes.json`:
-   `{ "date": "YYYY-MM-DD", "label": "Oct 20 games", "headline": "One line", "video": "assets/hitman-radio/nightly/YYYY-MM-DD.mp4", "poster": "assets/hitman-radio/nightly/YYYY-MM-DD-poster.webp", "credits": "optional, plain text; twitch.tv/x becomes a link" }`
+   `{ "date": "YYYY-MM-DD", "label": "Oct 20 games", "headline": "One line", "video": "https://media.elitechelmedia.app/hitman-radio/nightly/YYYY-MM-DD.mp4", "poster": "assets/hitman-radio/nightly/YYYY-MM-DD-poster.webp", "credits": "optional, plain text; twitch.tv/x becomes a link" }`
+4. Upload the video to R2: GitHub > Actions > "Hitmen Radio media to R2" > Run workflow,
+   with the pattern `YYYY-MM-DD*`. Videos are served from R2 (`media.elitechelmedia.app`)
+   because the Cloudflare site can't host any single file over 25 MiB. Posters are small and stay on the site.
 
 Shareable link to an episode: `/#ep-YYYY-MM-DD`.
 

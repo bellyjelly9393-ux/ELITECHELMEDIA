@@ -1,0 +1,71 @@
+name: Hitmen Radio media to R2
+# Copies Hitmen Radio episode videos and posters from assets/hitman-radio/nightly/
+# into the R2 bucket "ecm-media" under hitman-radio/nightly/, where the site
+# plays them from https://media.elitechelmedia.app/hitman-radio/nightly/...
+# Workers can't serve any single site file over 25 MiB, so episode MP4s must live in R2.
+#
+# Needs two repository secrets:
+#   CLOUDFLARE_API_TOKEN  - token with "Workers R2 Storage: Edit" on this account
+#   CLOUDFLARE_ACCOUNT_ID - the Cloudflare account ID
+# Run it from the Actions tab. "match" limits the upload, e.g. 2026-12-06* for one new episode.
+on:
+  workflow_dispatch:
+    inputs:
+      match:
+        description: 'File name pattern to upload (default: every file)'
+        required: false
+        default: '*'
+permissions:
+  contents: read
+concurrency:
+  group: hitmen-radio-media-sync
+  cancel-in-progress: false
+jobs:
+  upload:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      BUCKET: ecm-media
+      PREFIX: hitman-radio/nightly
+      MATCH: ${{ inputs.match }}
+    steps:
+      - name: Check secrets
+        run: |
+          [ -n "$CLOUDFLARE_API_TOKEN" ] || { echo "::error::Add the CLOUDFLARE_API_TOKEN repository secret"; exit 1; }
+          [ -n "$CLOUDFLARE_ACCOUNT_ID" ] || { echo "::error::Add the CLOUDFLARE_ACCOUNT_ID repository secret"; exit 1; }
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: assets/hitman-radio/nightly
+          sparse-checkout-cone-mode: true
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install Wrangler
+        run: npm install --prefix "$RUNNER_TEMP/wrangler" wrangler@4
+      - name: Upload episode files
+        working-directory: assets/hitman-radio/nightly
+        run: |
+          W="$RUNNER_TEMP/wrangler/node_modules/.bin/wrangler"
+          shopt -s nullglob
+          count=0
+          for f in $MATCH; do
+            case "$f" in
+              *.mp4)  type=video/mp4 ;;
+              *.jpg)  type=image/jpeg ;;
+              *.png)  type=image/png ;;
+              *.webp) type=image/webp ;;
+              *) continue ;;
+            esac
+            echo "Uploading $f ($(du -h "$f" | cut -f1))"
+            for attempt in 1 2 3; do
+              "$W" r2 object put "$BUCKET/$PREFIX/$f" --file "$f" --remote \
+                --content-type "$type" --cache-control "public, max-age=604800" && break
+              [ "$attempt" = 3 ] && { echo "::error::Upload failed: $f"; exit 1; }
+              sleep 10
+            done
+            count=$((count+1))
+          done
+          [ "$count" -gt 0 ] || { echo "::error::No files matched '$MATCH'"; exit 1; }
+          echo "Uploaded $count files to $BUCKET/$PREFIX/" >> "$GITHUB_STEP_SUMMARY"
