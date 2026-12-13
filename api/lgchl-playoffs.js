@@ -91,26 +91,37 @@ async function loadScores(ids) {
 // later rounds take their games from the same rows once both teams are known.
 async function loadRoundTwoIndex() {
   return rest('lgchl_games?select=lg_game_id,away_lg_team_id,home_lg_team_id,away_score,home_score,status,game_at,decided_in' +
-    '&lg_league_id=eq.39&season=eq.55&game_at=gte.2026-11-21T00:00:00Z&order=game_at.asc,lg_game_id.asc');
+    '&lg_league_id=eq.39&season=eq.55&game_at=gte.2026-11-15T00:00:00Z&order=game_at.asc,lg_game_id.asc');
 }
 
 export async function loadPlayoffs(now = Date.now()) {
   const { refreshFromSources } = await playoffModule();
   if (memory && now - memoryAt < (memory.stale ? STALE_MS : FRESH_MS)) return memory;
   if (!inflight) {
-    inflight = refreshFromSources({ snapshot, fetchHtml: fetchLg, loadTeams, loadScores, now })
-      .then(async (board) => {
-        try {
-          const { mergeRoundTwoGames, advanceRounds } = await playoffModule();
-          const rows = await loadRoundTwoIndex();
-          // A missing index is not a fresh bracket: don't silently display 0–0.
-          if (!rows?.length) return { ...board, stale: true, stale_reason: 'round2_index_empty' };
-          // Round 3 onward: winners move up, and their games come from the same index.
-          return advanceRounds(mergeRoundTwoGames(board, rows), rows);
-        } catch {
-          return { ...board, stale: true, stale_reason: 'round2_index_unavailable' };
-        }
-      })
+    inflight = (async () => {
+      const { mergeRoundTwoGames, advanceRounds, coversFinals: covers } = await playoffModule();
+      let rows;
+      try { rows = await loadRoundTwoIndex(); } catch { rows = null; }
+      const merge = board => rows?.length ? advanceRounds(mergeRoundTwoGames(board, rows), rows) : board;
+      const coversFinals = board => covers(board, rows);
+      // The independent game index is already populated with official scores.
+      // Rebuild from the saved draw first; avoid a slow fan-out to dozens of HTML pages
+      // on every cold request when the indexed results can account for the postseason.
+      if (snapshot?.bracket && snapshot?.matchups && rows?.length) {
+        const indexed = new Map(rows.map(r => [Number(r.lg_game_id), r]));
+        const base = await refreshFromSources({ snapshot, now,
+          fetchHtml: async () => { throw new Error('use_index'); },
+          loadScores: async ids => new Map(ids.filter(id => indexed.has(Number(id))).map(id => [id, indexed.get(Number(id))])),
+        });
+        const board = merge(base);
+        // Never claim a fresh bracket if any indexed final is missing from it.
+        if (!board.stale && coversFinals(board)) return board;
+      }
+      const official = await refreshFromSources({ snapshot, fetchHtml: fetchLg, loadTeams, loadScores, now });
+      const board = merge(official);
+      if (!rows?.length) return { ...board, stale: true, stale_reason: 'round2_index_unavailable' };
+      return coversFinals(board) ? board : { ...board, stale: true, stale_reason: 'postseason_index_incomplete' };
+    })()
       .catch(() => ({ ...snapshot, ok: true, stale: true, stale_reason: 'lg_unavailable', refresh_seconds: 30 }))
       .finally(() => { inflight = null; });
   }
@@ -137,8 +148,8 @@ export default async function handler(req, res) {
     const full = await loadPlayoffs();
     const body = toPublic(full);
     if (!body.leagues?.length) throw new Error('empty');
-    const seconds = body.stale ? 30 : 120;
-    res.setHeader('Cache-Control', `public, max-age=60, s-maxage=${seconds}, stale-while-revalidate=600`);
+    const seconds = body.stale ? 15 : 60;
+    res.setHeader('Cache-Control', `public, max-age=0, s-maxage=${seconds}, must-revalidate`);
     return res.status(200).json(body);
   } catch {
     res.setHeader('Cache-Control', 'no-store');

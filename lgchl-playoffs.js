@@ -183,14 +183,23 @@
     if (live) {
       const stale = !!(data.stale || down);
       live.classList.toggle('is-stale', stale);
-      live.querySelector('b').textContent = stale ? 'Saved' : 'Live';
+      live.querySelector('b').textContent = data.stale_reason === 'postseason_index_incomplete' && !down ? 'Partial' : stale ? 'Saved' : data.records_only ? 'Records' : 'Live';
     }
     if (NOTE) {
-      if (data.stale || down) {
+      if (data.stale_reason === 'postseason_index_incomplete' && !down) {
+        NOTE.hidden = false;
+        NOTE.textContent = 'Incomplete: some finished games are not placed in this bracket yet.';
+      } else if (data.records_only && !data.stale && !down) {
+        NOTE.hidden = false;
+        NOTE.textContent = 'Scores and advancement come from league game records, not LeagueGaming’s bracket page.';
+      } else if (data.stale || down) {
         NOTE.hidden = false;
         NOTE.textContent = when
           ? 'Live update is unavailable. Showing the last saved bracket from ' + when + '.'
           : 'Live update is unavailable. Showing the last saved bracket.';
+      } else if (data.draw_at) {
+        NOTE.hidden = false;
+        NOTE.textContent = 'Scores refreshed from the official game index using the saved draw.';
       } else {
         NOTE.hidden = true;
         NOTE.textContent = '';
@@ -204,8 +213,8 @@
 
   function consider(data) {
     if (!usable(data)) return;
+    if (shown && Date.parse(shown.fetched_at || 0) > Date.parse(data.fetched_at || 0)) { render(shown, { liveDown }); return; }
     if (shown && !data.stale && shown.stale) { render(data); return; }
-    if (shown && Date.parse(shown.fetched_at || 0) > Date.parse(data.fetched_at || 0)) return;
     render(data);
   }
 

@@ -15,7 +15,7 @@
 <link rel="stylesheet" href="live-hub-home-nav.css?v=20261024-leaders">
 <link rel="stylesheet" href="broadcast-tokens.css">
 <link rel="stylesheet" href="public-navigation.css?v=20261025">
-<link rel="stylesheet" href="elite-live-hub.css?v=20261201-1">
+<link rel="stylesheet" href="elite-live-hub.css?v=20261204-cleanup1">
 <link rel="stylesheet" href="elite-live-hub-environments.css?v=2">
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
 <script defer src="public-navigation.js?v=20261127-livehub"></script>
@@ -39,6 +39,13 @@
 </header>
 
 <div class="elh" id="top">
+  <nav class="elh-tabs" aria-label="Live Hub sections">
+    <div class="elh-tabs-in">
+      <a href="#arena">Carbon Arena</a><a href="#stage">Stage</a><a href="#week">This Week</a><a href="playoff-hq.html#playoffs">Live Bracket</a><a href="#rundown">Rundown</a><a href="#channels">Channels</a><a href="#multiview">Multiview <span class="elh-count" id="elhMvCount">0</span></a>
+      <a class="elh-tabs-cta" href="multiview.html?hub=1" id="elhFullMv">Full Multiview ↗</a>
+    </div>
+  </nav>
+
   <div class="elh-backdrop" aria-hidden="true"><i class="elh-bd-photo"></i><i class="elh-bd-lights"></i><i class="elh-bd-embers"></i></div>
 
   <h1 id="elhTitle" class="sr-only">Elite Live Hub</h1>
@@ -96,12 +103,6 @@
     </div>
   </section>
 
-  <nav class="elh-tabs" aria-label="Live Hub sections">
-    <div class="elh-tabs-in">
-      <a href="#arena">Carbon Arena</a><a href="#stage">Stage</a><a href="#week">This Week</a><a href="#rundown">Rundown</a><a href="#channels">Channels</a><a href="#multiview">Multiview <span class="elh-count" id="elhMvCount">0</span></a>
-      <a class="elh-tabs-cta" href="multiview.html?hub=1" id="elhFullMv">Full Multiview ↗</a>
-    </div>
-  </nav>
 
   <div class="elh-ticker" aria-label="Score ticker">
     <div class="elh-ticker-tag"><b>SCORES</b><span id="elhTickerSrc">Loading</span></div>
@@ -205,7 +206,7 @@
     </section>
 
     <section class="elh-legend" aria-label="About this data">
-      <p><span class="elh-chip elh-chip-real">Live data</span> Scores, the Memorial Cup bracket, World Juniors and LG Threes games and public channel listings come from the same feeds as the rest of the site. Listed channels are public broadcasts; their live status is not independently checked.</p>
+      <p><span class="elh-chip">Data feeds</span> Scores, the Memorial Cup bracket, World Juniors and LG Threes games and public channel listings come from the same feeds as the rest of the site. Check each feed for freshness. Listed channels are public broadcasts; their live status is not independently checked.</p>
       <p><span class="elh-chip elh-chip-demo">Demo</span> Anything marked demo (sample matchups, stats, momentum, goal alerts) shows how the hub behaves on a full game night. It is not a real game.</p>
     </section>
   </main>
@@ -228,7 +229,7 @@
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.min.js"></script>
 <script src="czechia-pregame-feed.js?v=2"></script>
 <script src="elite-live-hub.js?v=20261128-1"></script>
-<script src="elite-live-hub-week.js?v=20261130-lineups3"></script>
+<script src="elite-live-hub-week.js?v=20261204-cleanup2"></script>
 <script src="player-card-renderer.js?v=20261128-1" defer></script>
 <script src="elite-live-hub-environments.js?v=2"></script>
 <script type="module" src="elite-live-hub-arena.js?v=20261201-1environments"></script>

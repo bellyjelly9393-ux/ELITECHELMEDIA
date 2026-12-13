@@ -50,7 +50,7 @@
     logoBug.style.borderRadius=Math.round(size*.2)+'px';
   }
   window.addEventListener('resize',function(){if(lastRow)placeLogo(lastRow.payload||{});});
-  function isPlaceholderName(name){var n=String(name||'').trim().toUpperCase();return !n||n==='OPPONENT';}
+  function isPlaceholderName(name){var n=String(name||'').trim().toUpperCase();return !n||/^(OPPONENT|TEAM|TBD|TBA|[?]+|-+|—)$/.test(n);}
   function etTime(iso){
     try{return new Date(iso).toLocaleTimeString('en-US',{timeZone:'America/Toronto',hour:'numeric',minute:'2-digit'})+' ET';}
     catch(e){return '';}
@@ -97,10 +97,6 @@
     setNode('obbAwayName',parts.nick||String(awayName||'TEAM').toUpperCase());
     setNode('obbAwayRecord',oppRecord);
     var breakHomeScore=payload.homeScore,breakAwayScore=payload.awayScore;
-    if(scene==='final'&&Number(breakHomeScore||0)===0&&Number(breakAwayScore||0)===0&&tickerData&&tickerData.recent&&tickerData.recent[0]){
-      breakHomeScore=tickerData.recent[0].gf;
-      breakAwayScore=tickerData.recent[0].ga;
-    }
     setNode('obbHomeScore',breakHomeScore,0);
     setNode('obbAwayScore',breakAwayScore,0);
     setImg('obbAwayLogo',oppLogo);
@@ -255,14 +251,11 @@
     document.body.dataset.scoreboard=allowSmallScorebar&&payload.showScoreboard===true?'on':'off';
     document.body.dataset.layout=payload.feedLayout==='panel'?'panel':'full';
     placeLogo(payload);
-    var autoOpponent='';
-    if(brand==='hitmen'){
-      if(scene==='final'&&tickerData&&tickerData.recent&&tickerData.recent[0]&&tickerData.recent[0].opponent){
-        autoOpponent=tickerData.recent[0].opponent.name||'';
-      }else{
-        autoOpponent=tickerOpponent;
-      }
-    }
+    // A Final names only the opponent that was sent with it. Without one, nothing is drawn:
+    // the league feed's opponent may belong to another game.
+    var held=scene==='final'&&isPlaceholderName(payload.awayName);
+    document.body.dataset.held=held?'final':'';
+    var autoOpponent=brand==='hitmen'&&scene!=='final'?tickerOpponent:'';
     var awayName=isPlaceholderName(payload.awayName)?autoOpponent:payload.awayName;
 
     var isHitmen=brand==='hitmen';
@@ -302,14 +295,19 @@
     text('obsStatus','LIVE · '+channel.toUpperCase());
   }
 
+  // Counts what has been drawn, so a reply that was overtaken is dropped.
+  var drawn=0;
   async function refresh(){
+    var asked=drawn;
     try{
       var result=await db.from('obs_broadcast_state').select(STATE_COLUMNS).eq('channel',channel).maybeSingle();
+      if(asked!==drawn)return;
       if(result.error) throw result.error;
       if(!result.data){text('obsStatus','CHANNEL NOT FOUND');return;}
       var key=String(result.data.updated_at||'')+'|'+String(result.data.scene||'');
       if(key===lastRowKey){text('obsStatus','LIVE · '+channel.toUpperCase());return;}
       lastRowKey=key;
+      drawn++;
       render(result.data);
     }catch(err){
       text('obsStatus','RETRYING');
@@ -323,7 +321,7 @@
 
   var realtime=db.channel('obs-state-'+channel)
     .on('postgres_changes',{event:'*',schema:'public',table:'obs_broadcast_state',filter:'channel=eq.'+channel},function(payload){
-      if(payload&&payload.new&&payload.new.payload){lastRowKey=String(payload.new.updated_at||'')+'|'+String(payload.new.scene||'');render(payload.new);}
+      if(payload&&payload.new&&payload.new.payload){lastRowKey=String(payload.new.updated_at||'')+'|'+String(payload.new.scene||'');drawn++;render(payload.new);}
       else refresh();
     })
     .subscribe(function(status){

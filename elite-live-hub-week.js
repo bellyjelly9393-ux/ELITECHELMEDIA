@@ -20,8 +20,7 @@
   const SB_URL = 'https://lrgllzvwgvqagcpiyvfd.supabase.co';
   const SB_KEY = 'sb_publishable_9GD6JhLzUGgoPNtahx7eQQ_JDARGIaP';
   const ET = 'America/Toronto';
-  const GAME_WINDOW = 35 * 60e3;
-  const WEEK = 7 * 864e5;
+    const WEEK = 7 * 864e5;
   const esc = v => String(v ?? '').replace(/[&<>'"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', "'": '&#39;', '"': '&quot;'})[c]);
   const store = {
     get(k, d) { try { return JSON.parse(localStorage.getItem('elh:' + k)) ?? d; } catch { return d; } },
@@ -61,10 +60,19 @@
   }
   async function loadCup() {
     try {
-      const d = await json('/api/lgchl-playoffs');
-      if (!d?.ok || !Array.isArray(d.leagues)) throw new Error('playoffs');
-      W.cup = d; W.feeds.cup = 'ok';
-    } catch { W.feeds.cup = W.cup ? 'ok' : 'down'; }
+      const d = await json('/api/lgchl-playoffs', {cache: 'no-store'}, 35000);
+      if (!d?.ok || !d.leagues?.length || !d.teams || !Number.isFinite(Date.parse(d.fetched_at))) throw new Error('playoffs');
+      if (!W.cup || Date.parse(d.fetched_at) >= Date.parse(W.cup.fetched_at)) W.cup = d;
+      W.feeds.cup = d.stale || W.cup !== d ? 'stale' : 'ok';
+    } catch {
+      W.feeds.cup = W.cup ? 'stale' : 'down';
+      if (!W.cup) {
+        try {
+          const d = await json('/assets/lgchl/playoffs/s55.json', {cache: 'no-cache'});
+          if (d?.leagues?.length && d.teams) { W.cup = {...d, stale: true}; W.feeds.cup = 'stale'; }
+        } catch { /* show unavailable */ }
+      }
+    }
   }
   async function loadWj() {
     try {
@@ -196,7 +204,7 @@
     const score = s.score || [0, 0];
     const need = s.wins_needed || 4;
     const games = (s.games || []).filter(g => g.at);
-    const next = games.find(g => g.status !== 'final');
+    const next = !s.clinched && games.find(g => ['scheduled','live','in_progress'].includes(g.status) && Date.parse(g.at) >= Date.now());
     const lead = score[0] === score[1] ? (score[0] ? `Series tied ${score[0]}–${score[1]}` : 'Series starts 0–0')
       : `${(score[0] > score[1] ? a : b)?.nick || 'Leader'} lead ${Math.max(...score)}–${Math.min(...score)}`;
     const status = s.clinched ? `${team(s.winner_id)?.nick || 'Winner'} win ${Math.max(...score)}–${Math.min(...score)}` : lead;
@@ -207,13 +215,13 @@
       : `<div class="elh-wk-team is-tbd"><span class="elh-wk-tbd-crest">?</span><span><b>To be decided</b><small>${esc(s.from?.[i] || 'Previous round winner')}</small></span></div>`;
     const label = `${a?.name || 'TBD'} vs ${b?.name || 'TBD'}`;
     const sched = games.length
-      ? `<ol class="elh-wk-games">${games.map(g => `<li class="${g.status === 'final' ? 'is-final' : ''}"><span>G${esc(g.n)}</span><span>${esc(shortDay.format(new Date(g.at)))} · ${esc(etTime(new Date(g.at)))}</span><span>${g.status === 'final' ? `${esc(team(g.away)?.abbr)} ${esc(g.away_score)} – ${esc(g.home_score)} ${esc(team(g.home)?.abbr)}${g.decided_in && g.decided_in !== 'REG' ? ' ' + esc(g.decided_in) : ''}` : 'Scheduled'}</span></li>`).join('')}</ol>`
+      ? `<ol class="elh-wk-games">${games.map(g => `<li class="${g.status === 'final' ? 'is-final' : ''}"><span>G${esc(g.n)}</span><span>${esc(shortDay.format(new Date(g.at)))} · ${esc(etTime(new Date(g.at)))}</span><span>${g.status === 'final' ? `${esc(team(g.away)?.abbr)} ${esc(g.away_score)} – ${esc(g.home_score)} ${esc(team(g.home)?.abbr)}${g.decided_in && g.decided_in !== 'REG' ? ' ' + esc(g.decided_in) : ''}` : s.clinched && g.status === 'scheduled' ? 'Not needed' : g.status === 'scheduled' && Date.parse(g.at) < Date.now() ? 'Result pending' : esc(({scheduled:'Scheduled',live:'In progress',in_progress:'In progress',postponed:'Postponed',cancelled:'Cancelled'})[g.status] || 'Unconfirmed')}</span></li>`).join('')}</ol>`
       : '<p class="elh-wk-tba">Game times TBA · posted before game night</p>';
     return `<article class="elh-wk-box elh-wk-series" data-event="cup" data-key="cup-${esc(s.sides.join('-'))}">
       <header class="elh-wk-head"><span class="elh-wk-tag">${esc(seriesTitle(s))}</span><span class="elh-wk-bo">Best of ${esc(s.best_of || 7)}</span></header>
       <div class="elh-wk-matchup">${side(a, 0)}<span class="elh-wk-vs" aria-hidden="true">VS</span>${side(b, 1)}</div>
       <p class="elh-wk-status">${esc(status)}${next ? ` · Next: G${esc(next.n)} ${esc(shortDay.format(new Date(next.at)))}` : ''}</p>
-      ${sched}
+      <details class="elh-wk-history"><summary>Game history · ${games.length} listed</summary>${sched}</details>
       ${(() => {
         const lu = seriesLineup([next?.id, ...games.map(g => g.id)].filter(Boolean), s.sides);
         return lu ? lineups([], [team(lu.away.id)?.nick, team(lu.home.id)?.nick], lu) : '';
@@ -225,22 +233,26 @@
     if (!W.cup) return group('cup', 'Road to the Memorial Cup', 'LGCHL playoffs', W.feeds.cup === 'down'
       ? '<p class="elh-empty">The playoff bracket is unavailable right now. Refresh to try again.</p>' : '<p class="elh-empty">Loading the bracket…</p>');
     const {current, team} = cupStages(W.cup);
+    const stale = W.feeds.cup !== 'ok' || W.cup.stale;
+    const stamp = Number.isFinite(Date.parse(W.cup.fetched_at)) ? dayFmt.format(new Date(W.cup.fetched_at)) + ' · ' + etTime(new Date(W.cup.fetched_at)) : 'Unknown date';
+    const status = `<div class="elh-wk-feed"><span>${stale ? 'Saved / unverified bracket' : 'Bracket feed refreshed'} · ${esc(stamp)}${!stale && W.cup.draw_at ? ' · Scores synced from saved draw' : ''}</span><a href="playoff-hq.html#playoffs">Full playoff bracket ↗</a></div>`;
+
     const sub = current[0] ? (current[0].cup ? 'Memorial Cup' : current[0].leagueFinal ? 'League finals' : current[0].round === current[0].rounds ? 'Conference finals' : 'Round ' + current[0].round) : '';
     const order = ['WHL', 'OHL', 'QMJHL'];
     const list = [...current].sort((x, y) => order.indexOf(x.league) - order.indexOf(y.league) || String(x.conf).localeCompare(String(y.conf)));
     return group('cup', 'Road to the Memorial Cup', `LGCHL playoffs · ${sub}`,
-      list.length ? `<div class="elh-wk-grid">${list.map(s => seriesBox(s, team)).join('')}</div>` : '<p class="elh-empty">No series this week.</p>');
+      status + (list.length ? `<div class="elh-wk-grid">${list.map(s => seriesBox(s, team)).join('')}</div>` : '<p class="elh-empty">No series available.</p>'));
   }
 
   /* ---------- Game boxes (World Juniors, LG Threes) ---------- */
   function gameState(start, status) {
     const now = Date.now();
     if (status === 'final') return 'final';
-    if (status === 'live' || (now >= start && now < start + GAME_WINDOW)) return 'live';
-    if (now >= start + GAME_WINDOW) return 'played';
+    if (status === 'live') return 'live';
+    if (now >= start) return 'played';
     return 'upcoming';
   }
-  const STATE = {upcoming: 'Upcoming', live: 'On now', played: 'Played', final: 'Final'};
+  const STATE = {upcoming: 'Upcoming', live: 'On now', played: 'Result pending', final: 'Final'};
   function nationRow(name, score, won) {
     const f = flag(name);
     return `<div class="elh-wk-nation${won ? ' is-win' : ''}">${f ? `<img src="${esc(f)}" width="30" height="20" alt="" loading="lazy">` : '<span class="elh-wk-noflag"></span>'}<b>${esc(name)}</b>${score == null ? '' : `<strong>${esc(score)}</strong>`}</div>`;
@@ -273,9 +285,10 @@
   function wjGroup() {
     if (!W.wj) return group('wj', 'World Juniors', 'LG World Junior Championships', W.feeds.wj === 'down'
       ? '<p class="elh-empty">The World Juniors schedule is unavailable right now.</p>' : '<p class="elh-empty">Loading games…</p>');
-    const from = startOfToday() - 864e5;
+    const from = startOfToday();
+    const to = from + WEEK;
     const games = W.wj.games.map(g => ({id: g.id, start: estStart(g.date, g.time), away: g.away.name, home: g.home.name}))
-      .filter(g => g.start >= from).sort((a, b) => a.start - b.start || a.id - b.id);
+      .filter(g => g.start >= from && g.start < to).sort((a, b) => a.start - b.start || a.id - b.id);
     return group('wj', 'World Juniors', 'LG World Junior Championships · 8 nations',
       games.length ? nights('wj', games) : '<p class="elh-empty">The next World Juniors games appear here when the schedule is posted.</p>');
   }
@@ -301,6 +314,7 @@
     const html = cupGroup() + wjGroup() + lg3sGroup();
     if (html === sig) return;
     // Keep the viewer's open/closed nights across refreshes.
+    const openHistory = new Set([...root.querySelectorAll('details.elh-wk-history[open]')].map(d => d.closest('.elh-wk-box')?.dataset.key));
     const openLu = new Set([...root.querySelectorAll('details.elh-wk-lineups[open]')].map(d => d.closest('.elh-wk-box')?.dataset.key));
     const open = new Map([...root.querySelectorAll('details.elh-wk-night')].map(d => [d.closest('[data-group]').dataset.group + ':' + d.querySelector('summary b').textContent, d.open]));
     sig = html;
@@ -309,6 +323,7 @@
       const k = d.closest('[data-group]').dataset.group + ':' + d.querySelector('summary b').textContent;
       if (open.has(k)) d.open = open.get(k);
     });
+    root.querySelectorAll('details.elh-wk-history').forEach(d => { if (openHistory.has(d.closest('.elh-wk-box')?.dataset.key)) d.open = true; });
     root.querySelectorAll('details.elh-wk-lineups').forEach(d => { if (openLu.has(d.closest('.elh-wk-box')?.dataset.key)) d.open = true; });
     const t0 = startOfToday();
     range.textContent = shortDay.format(new Date(t0)) + ' – ' + shortDay.format(new Date(t0 + WEEK - 864e5));
@@ -327,6 +342,7 @@
 
   render();
   Promise.allSettled([loadCup(), loadWj(), loadLg3s(), loadLineups()]).then(render);
-  setInterval(() => { if (!document.hidden) Promise.allSettled([loadCup(), loadLg3s(), loadLineups()]).then(render); }, 120e3);
+  setInterval(() => { if (!document.hidden) Promise.allSettled([loadCup(), loadWj(), loadLg3s(), loadLineups()]).then(render); }, 120e3);
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) Promise.allSettled([loadCup(), loadWj(), loadLg3s(), loadLineups()]).then(render); });
   setInterval(() => { if (!document.hidden) render(); }, 60e3);
 })();

@@ -1,0 +1,17 @@
+/* Phone widths only: the original Live Hub grids grew wider than the screen. */
+@media (max-width: 700px) {
+  main.elh-main, .elh-split { grid-template-columns: minmax(0, 1fr); }
+  main.elh-main > *, .elh-split > *, .elh-stage, .elh-companion, .elh-rundown, .elh-sec-head, .elh-sec-head > *, .elh-filters, .elh-cards-pick { min-width: 0; max-width: 100%; }
+  .elh-sec-head, .elh-filters { flex-wrap: wrap; }
+  .elh-seg { max-width: 100%; overflow-x: auto; }
+  .elh-cards-pick select { min-width: 0; max-width: 100%; flex: 1; }
+}
+.ecm-preview-note { margin-bottom: 14px; }
+/* Live Hub score ticker: a keyboard-focused score could sit off screen. Hold the crawl and let the strip
+   scroll while one has focus. "clip", not "hidden", drops that scroll position when focus leaves. */
+@media (prefers-reduced-motion: no-preference) {
+  .elh-ticker-view { overflow: clip; }
+  .elh-ticker-view:has(.elh-tk:focus-visible) { overflow-x: auto; mask-image: none; }
+  .elh-ticker-view:has(.elh-tk:focus-visible) .elh-ticker-track { animation: none; }
+}
+@media (max-width: 700px) { .room-hero { flex-wrap: wrap; } #roomUpgrade { flex: 1 1 100%; min-width: 0; box-sizing: border-box; } }
