@@ -1566,6 +1566,78 @@
         }
       ],
       "lineupDate": "2026-12-08"
+    },
+    {
+      "id": 20401,
+      "date": "2026-12-13",
+      "time": "21:00",
+      "opponent": "Finland",
+      "opponentId": 344,
+      "source": "https://www.leaguegaming.com/forums/index.php?leaguegaming/league&action=league&page=game&gameid=20401",
+      "czech": [],
+      "away": [],
+      "lineupDate": "2026-12-13"
+    },
+    {
+      "id": 20402,
+      "date": "2026-12-13",
+      "time": "21:35",
+      "opponent": "Finland",
+      "opponentId": 344,
+      "source": "https://www.leaguegaming.com/forums/index.php?leaguegaming/league&action=league&page=game&gameid=20402",
+      "czech": [],
+      "away": [],
+      "lineupDate": "2026-12-13"
+    },
+    {
+      "id": 20403,
+      "date": "2026-12-14",
+      "time": "21:35",
+      "opponent": "Finland",
+      "opponentId": 344,
+      "source": "https://www.leaguegaming.com/forums/index.php?leaguegaming/league&action=league&page=game&gameid=20403",
+      "czech": [],
+      "away": []
+    },
+    {
+      "id": 20404,
+      "date": "2026-12-14",
+      "time": "22:10",
+      "opponent": "Finland",
+      "opponentId": 344,
+      "source": "https://www.leaguegaming.com/forums/index.php?leaguegaming/league&action=league&page=game&gameid=20404",
+      "czech": [],
+      "away": []
+    },
+    {
+      "id": 20405,
+      "date": "2026-12-15",
+      "time": "21:00",
+      "opponent": "Finland",
+      "opponentId": 344,
+      "source": "https://www.leaguegaming.com/forums/index.php?leaguegaming/league&action=league&page=game&gameid=20405",
+      "czech": [],
+      "away": []
+    },
+    {
+      "id": 20406,
+      "date": "2026-12-15",
+      "time": "21:35",
+      "opponent": "Finland",
+      "opponentId": 344,
+      "source": "https://www.leaguegaming.com/forums/index.php?leaguegaming/league&action=league&page=game&gameid=20406",
+      "czech": [],
+      "away": []
+    },
+    {
+      "id": 20407,
+      "date": "2026-12-15",
+      "time": "22:10",
+      "opponent": "Finland",
+      "opponentId": 344,
+      "source": "https://www.leaguegaming.com/forums/index.php?leaguegaming/league&action=league&page=game&gameid=20407",
+      "czech": [],
+      "away": []
     }
   ]
 }
