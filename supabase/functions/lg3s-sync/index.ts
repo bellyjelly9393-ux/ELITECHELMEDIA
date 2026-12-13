@@ -43,7 +43,9 @@ Deno.serve(async (req) => {
   const fetcher = makeFetcher({ minIntervalMs: 2000, maxRequests: 45 });
   const out = await run(supabaseStore(db), fetcher, mode, { ids, reparse: body.reparse === true });
   const st = fetcher.stats();
+  // One structured line per run for the function logs (no tokens, no page content).
+  console.log(JSON.stringify({ lg3s_run: runRow?.id, mode, status: out.status, ...out.counts, requests: st.requests, tripped: st.tripped }));
   await db.from("lg3s_sync_runs").update({ status: out.status, finished_at: new Date().toISOString(), requests: st.requests, games_checked: out.results.length,
-    changes: out.results.filter((r: any) => !["unchanged"].includes(r.action)), errors: out.errors }).eq("id", runRow?.id);
+    changes: out.results.filter((r: any) => !["unchanged", "skipped"].includes(r.action)), errors: out.errors }).eq("id", runRow?.id);
   return json({ run: runRow?.id, ...out, fetch: st });
 });

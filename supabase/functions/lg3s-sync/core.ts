@@ -1,4 +1,4 @@
-import { parseGame, parseSchedule, parseStandings, ParseError } from "./parse.ts";
+import { parseGame, parseSchedule, parseStandings, ParseError, pageMarkers } from "./parse.ts";
 import { verifyGame, sha256, PLACEHOLDER_USER_IDS } from "./verify.ts";
 import { urls, SourceOutage } from "./fetcher.ts";
 
@@ -38,7 +38,7 @@ export async function syncGame(store: Store, f: Fetcher, id: number, roster?: Se
     return { id, ...res, passed: verification.passed, flags: verification.flags };
   } catch (e) {
     if (!(e instanceof ParseError)) throw e;
-    await store.snapshot({ kind: "game", source_id: String(id), url, http_status: r.status, sha256: raw, bytes: r.body.length, parse_error: `${e.code}: ${e.message}` });
+    await store.snapshot({ kind: "game", source_id: String(id), url, http_status: r.status, sha256: raw, bytes: r.body.length, parse_error: `${e.code}: ${e.message} [${pageMarkers(r.body)}]` });
     return { id, action: "parse_error", error: e.code }; // no write to lg3s_games: invalid pages never touch stored data
   }
 }
@@ -67,6 +67,8 @@ export async function syncStandings(store: Store, f: Fetcher) {
   return { rows: rows.length, hash };
 }
 
+export const STOP_AFTER_MISSING = 2;
+
 /** mode: schedule | gamenight | sweep | backfill */
 export async function run(store: Store, f: Fetcher, mode: string, opts: { ids?: number[]; now?: string; reparse?: boolean } = {}) {
   const out: any = { mode, results: [], errors: [] };
@@ -77,11 +79,36 @@ export async function run(store: Store, f: Fetcher, mode: string, opts: { ids?: 
     if (mode === "backfill") ids = opts.ids ?? [];
     if (mode === "gamenight" || mode === "sweep") ids = await store.pendingGameIds(opts.now ?? new Date().toISOString(), 15, 7);
     if (mode === "sweep") ids = [...new Set([...ids, ...(await store.recentVerifiedIds(7))])];
-    for (const id of ids) out.results.push(await syncGame(store, f, id, roster, opts.now, opts.reparse === true && mode === "backfill"));
+    // If LG serves signed-out (box-score-less) pages, every later game page will be the same.
+    // Stop after STOP_AFTER_MISSING in a row instead of spending ~40 LG requests per run on pages
+    // we cannot read; the rest are listed as skipped so nothing is silently dropped.
+    let missingInRow = 0;
+    for (const id of ids) {
+      if (missingInRow >= STOP_AFTER_MISSING) { out.results.push({ id, action: "skipped", error: "no_box_score_upstream" }); continue; }
+      const r = await syncGame(store, f, id, roster, opts.now, opts.reparse === true && mode === "backfill");
+      missingInRow = r.action === "parse_error" && r.error === "no_box_score" ? missingInRow + 1 : 0;
+      out.results.push(r);
+    }
     if (mode !== "backfill" || ids.length) out.standings = await syncStandings(store, f);
   } catch (e) {
     if (e instanceof SourceOutage) out.errors.push({ outage: e.message, status: e.status }); else out.errors.push({ error: String(e) });
   }
-  out.status = out.errors.length ? (out.results.length ? "partial" : "failed") : "ok";
+  // Per-run accounting. A game page LG served but we could not read is rejected, not "ok":
+  // since 2026-12-03 every LG3S game page failed the header parse while runs still reported ok.
+  const rejected = out.results.filter((r: any) => r.action === "parse_error");
+  const skipped = out.results.filter((r: any) => r.action === "skipped");
+  const failedChecks = out.results.filter((r: any) => r.passed === false && r.action !== "parse_error");
+  out.counts = { checked: out.results.length - skipped.length, accepted: out.results.length - rejected.length - failedChecks.length - skipped.length,
+    rejected: rejected.length, failed_checks: failedChecks.length, skipped: skipped.length };
+  if (rejected.length) {
+    const byCode: Record<string, number[]> = {};
+    for (const r of rejected) (byCode[r.error] ??= []).push(r.id);
+    for (const [code, ids] of Object.entries(byCode)) out.errors.push({ source_layout: code, games: ids.length, ids: ids.slice(0, 40) });
+  }
+  if (skipped.length) out.errors.push({ action_needed: "browser_sync", reason: "LG shows LG3S box scores only to signed-in members; run LG3S Browser Sync from a signed-in LG tab",
+    skipped: skipped.length, ids: skipped.map((r: any) => r.id).slice(0, 40) });
+  const read = out.counts.accepted + out.counts.failed_checks; // game pages that parsed
+  const noGameRead = out.counts.checked > 0 && read === 0;
+  out.status = !out.errors.length ? "ok" : !noGameRead && (read > 0 || out.schedule || out.standings) ? "partial" : "failed";
   return out;
 }

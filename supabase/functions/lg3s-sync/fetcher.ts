@@ -7,7 +7,7 @@ export const urls = {
   standings: () => `${LG_BASE}&action=league&page=standing&leagueid=154&seasonid=1`,
 };
 export type FetchResult = { url: string; status: number; body: string; fromCache: boolean };
-export class SourceOutage extends Error { constructor(public status: number, msg: string) { super(msg); } }
+export class SourceOutage extends Error { status: number; constructor(status: number, msg: string) { super(msg); this.status = status; } }
 
 export function makeFetcher(opts: { minIntervalMs?: number; maxRetries?: number; fetchImpl?: typeof fetch; sleep?: (ms: number) => Promise<void>; maxRequests?: number } = {}) {
   const min = opts.minIntervalMs ?? 2000, maxRetries = opts.maxRetries ?? 3, f = opts.fetchImpl ?? fetch;

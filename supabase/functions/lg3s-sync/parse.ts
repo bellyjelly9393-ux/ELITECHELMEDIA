@@ -54,7 +54,33 @@ const to24 = (h: number, ap: string) => (ap.toLowerCase() === "pm" ? (h % 12) + 
 /** Season 1 starts Oct 2026; Jan–Aug dates belong to 2027. */
 export const seasonYear = (month: number, startYear = 2026) => (month >= 9 ? startYear : startYear + 1);
 
-export class ParseError extends Error { constructor(public code: string, msg: string) { super(msg); } }
+export class ParseError extends Error { code: string; constructor(code: string, msg: string) { super(msg); this.code = code; } }
+
+/** Structural fingerprint of a page the parser rejected: which known landmarks are present.
+ * Lets an operator see what LG served (layout change, sign-in wall, empty game) without storing
+ * the page. Returns only the public <title> text, the size and yes/no flags; never page content. */
+export function pageMarkers(html: string): string {
+  const s = String(html ?? "");
+  const title = clean(/<title[^>]*>([\s\S]*?)<\/title>/i.exec(s)?.[1] ?? "").slice(0, 80);
+  const has = (re: RegExp) => (re.test(s) ? 1 : 0);
+  const flags: Record<string, number> = {
+    header_row: has(/lg_main_header_total_row/), game_header: has(/class="lg_game_header"/),
+    player_stats: has(/>\s*Player Stats/i), goalie_stats: has(/>\s*Goalie Stats/i), period_stats: has(/>\s*Period Stats/i),
+    team_bar: has(/team_bar\d+/), ea_results: has(/EA Sports API Results/i),
+    login_form: has(/name=["']password/i), login_text: has(/must be logged[- ]in|log in or sign up/i),
+    no_permission: has(/do not have permission/i), challenge: has(/_cf_chl_opt|cf-mitigated|Just a moment/i),
+    tables: (s.match(/<table\b/gi) || []).length,
+  };
+  return `title=${JSON.stringify(title)} bytes=${s.length} ` + Object.entries(flags).map(([k, v]) => `${k}=${v}`).join(" ");
+}
+
+/** Since 2026-12-03 LG answers signed-out requests for a game page with its site shell: a normal
+ * 200 page (~78 KB, title "Leaguegaming - Your Virtual Career") that has no box score at all,
+ * no header row and not one <table>. A signed-in browser still gets the full box score in the
+ * old layout, which this parser reads. This is a missing page, not a layout change. */
+export function isBoxScoreMissing(html: string): boolean {
+  return !/<table\b/i.test(html) && !/lg_main_header_total_row/.test(html);
+}
 
 export function assertRealPage(html: string) {
   if (!html || html.length < 2000) throw new ParseError("empty", "Empty or truncated page");
@@ -117,6 +143,7 @@ export type ParsedGame = {
 export function parseGame(html: string, expectedId: number): ParsedGame {
   assertRealPage(html);
   const W: string[] = [];
+  if (isBoxScoreMissing(html)) throw new ParseError("no_box_score", "LG served the game page without its box score (signed-out view)");
   const ids = new Set([...html.matchAll(/gameid=(\d+)/g)].map((m) => +m[1]));
   if (!ids.has(expectedId)) throw new ParseError("identity", `Page does not reference game ${expectedId}`);
   if (!/leagueid=154/.test(html)) throw new ParseError("wrong_league", "Not an LG3S page");

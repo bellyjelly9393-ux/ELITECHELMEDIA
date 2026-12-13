@@ -4,7 +4,10 @@
 import { createClient } from "npm:@supabase/supabase-js@2.57.4";
 import { buildPayload, sha256, urls, ParseError } from "./lib.ts";
 
+// elitechelmedia.app is the production site (Cloudflare) since 2026-12-04; the Vercel hosts below are retired.
+// (Matches the deployed function, version 5, which was edited outside git on 2026-12-07.)
 const ALLOWED_ORIGINS = new Set([
+  "https://elitechelmedia.app",
   "https://wildmanhockey-elitechelmedia.app",
   "https://wildmanhockey-esportshub-eliteserieschelmedia.vercel.app",
   "https://wildmanhockey-esportshub-git-main-eliteserieschelmedia.vercel.app"
@@ -54,7 +57,7 @@ Deno.serve(async (req: Request) => {
   try { input = JSON.parse(rawBody); } catch { return fail(req, 400, "Malformed capture JSON."); }
   if ((input as {action?:string}).action === "pending") {
     const now = Date.now();
-    const from = new Date(now - 14 * 86400000).toISOString();
+    const from = new Date(now - 30 * 86400000).toISOString(); // 30 days: the Dec 2-11 catch-up must stay listed
     const to = new Date(now + 15 * 60000).toISOString();
     const rows = await db.from("lg3s_games")
       .select("lg_game_id,scheduled_at,last_fetched_at,status,verification_status")
