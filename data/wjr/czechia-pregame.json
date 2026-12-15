@@ -1617,7 +1617,8 @@
       "opponentId": 344,
       "source": "https://www.leaguegaming.com/forums/index.php?leaguegaming/league&action=league&page=game&gameid=20405",
       "czech": [],
-      "away": []
+      "away": [],
+      "lineupDate": "2026-12-15"
     },
     {
       "id": 20406,
@@ -1626,8 +1627,9 @@
       "opponent": "Finland",
       "opponentId": 344,
       "source": "https://www.leaguegaming.com/forums/index.php?leaguegaming/league&action=league&page=game&gameid=20406",
+      "away": [],
       "czech": [],
-      "away": []
+      "lineupDate": "2026-12-15"
     },
     {
       "id": 20407,
@@ -1637,7 +1639,8 @@
       "opponentId": 344,
       "source": "https://www.leaguegaming.com/forums/index.php?leaguegaming/league&action=league&page=game&gameid=20407",
       "czech": [],
-      "away": []
+      "away": [],
+      "lineupDate": "2026-12-15"
     }
   ]
 }
