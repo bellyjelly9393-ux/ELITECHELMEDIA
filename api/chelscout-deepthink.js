@@ -313,7 +313,7 @@ async function openRouter(text,mode,provider='claude'){
   headers:{
    'Authorization':'Bearer '+key,
    'Content-Type':'application/json',
-   'HTTP-Referer':'https://wildmanhockey-elitechelmedia.app',
+   'HTTP-Referer':'https://elitechelmedia.app',
    'X-Title':'Elitechel Media · Calgary Hitmen Hockey Ops'
   },
   body:JSON.stringify({

@@ -1,6 +1,6 @@
 (function(){
   'use strict';
-  var PRODUCTION_ORIGIN='https://wildmanhockey-elitechelmedia.app';
+  var PRODUCTION_ORIGIN='https://elitechelmedia.app';
   var CARBON_PATH='/lg3s-gb/arena/';
   var CARBON_PREVIEW=CARBON_PATH+'broadcast.html?preview=desk';
   var carbonTimeout=0;

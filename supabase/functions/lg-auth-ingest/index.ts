@@ -10,11 +10,12 @@ const MAX_BODY_CHARS = 2_000_000;
 
 function cors(req: Request) {
   const origin = req.headers.get("Origin") || "";
-  const allowed = origin === "https://wildmanhockey-elitechelmedia.app" ||
+  const allowed = origin === "https://elitechelmedia.app" ||
+    origin === "https://wildmanhockey-elitechelmedia.app" ||
     /^https:\/\/[a-z0-9-]+\.vercel\.app$/i.test(origin) ||
     /^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/i.test(origin);
   return {
-    "Access-Control-Allow-Origin": allowed ? origin : "https://wildmanhockey-elitechelmedia.app",
+    "Access-Control-Allow-Origin": allowed ? origin : "https://elitechelmedia.app",
     "Access-Control-Allow-Headers": "authorization, x-client-info, apikey, content-type",
     "Access-Control-Allow-Methods": "POST, OPTIONS",
     "Vary": "Origin",

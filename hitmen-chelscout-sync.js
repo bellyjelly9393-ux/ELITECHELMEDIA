@@ -131,7 +131,7 @@
         var w=window.open('about:blank','_blank');
         if(!w){alert('Allow popups once, then tap Send to Elitechel again.');return;}
         w.name='WILDMAN_CHELSCOUT:'+JSON.stringify(payload);
-        w.location='https://wildmanhockey-esportshub.vercel.app/hitmen-workspace.html#chelscout-sync';
+        w.location='https://elitechelmedia.app/hitmen-workspace.html#chelscout-sync';
       }catch(e){
         alert('ChelScout sync could not read this report.');
       }

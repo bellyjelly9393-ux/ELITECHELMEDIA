@@ -41,7 +41,9 @@ const entries = await Promise.all(Object.entries(paths).map(async ([route, relat
     bytes = Buffer.from(bytes.toString().replaceAll("'/assets/", "'./assets/"));
   }
   if (route === 'src/broadcast.js') {
-    bytes = Buffer.from(bytes.toString().replace("const site = 'https://wildmanhockey-elitechelmedia.app';", 'const site = location.origin;'));
+    bytes = Buffer.from(bytes.toString()
+      .replace("const site = 'https://wildmanhockey-elitechelmedia.app';", 'const site = location.origin;')
+      .replace("const site = 'https://elitechelmedia.app';", 'const site = location.origin;'));
   }
   if (route === 'src/arenaBuilder.js') {
     bytes = Buffer.from(bytes.toString().replaceAll("'../../src/", "'./"));

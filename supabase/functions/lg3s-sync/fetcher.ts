@@ -22,7 +22,7 @@ export function makeFetcher(opts: { minIntervalMs?: number; maxRetries?: number;
       last = Date.now(); requests++;
       let status = 0, body = "";
       try {
-        const r = await f(url, { headers: { "user-agent": "ECM-LG3S-sync/1.0 (+https://wildmanhockey-elitechelmedia.app; polite <=1 req/2s)", accept: "text/html" }, signal: AbortSignal.timeout(20000) });
+        const r = await f(url, { headers: { "user-agent": "ECM-LG3S-sync/1.0 (+https://elitechelmedia.app; polite <=1 req/2s)", accept: "text/html" }, signal: AbortSignal.timeout(20000) });
         status = r.status; body = await r.text();
       } catch (e) { status = 0; body = String(e); }
       const challenge = /<title>\s*(Just a moment|Attention Required)|cf-mitigated|_cf_chl_opt/i.test(body) && !/leaguepage|Regular Season/.test(body);

@@ -119,7 +119,7 @@
     function runner(){
       if(!/(^|\.)chelscout\.net$/i.test(location.hostname)){alert('Open the market source tab first.');return;}
       if(window.__wildmanLiveTimer){alert('Elitechel live sync is already running in this tab.');return;}
-      var TARGET='https://wildmanhockey-elitechelmedia.app';
+      var TARGET='https://elitechelmedia.app';
       function n(v){v=Number(v);return v===null||v===undefined||v===''||!isFinite(v)?null:v;}
       function clean(r){
         var contracted=r&&r.contracted&&typeof r.contracted==='object'?{M:n(r.contracted.M),league_id:n(r.contracted.league_id),season:n(r.contracted.season),seasons:n(r.contracted.seasons),team:r.contracted.team?String(r.contracted.team):null,type:r.contracted.type?String(r.contracted.type):null}:null;

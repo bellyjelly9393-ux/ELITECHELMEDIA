@@ -19,7 +19,7 @@ This is the permanent **EliteChel Media** deployment target for the Great Britai
 - VOD Center saves references only. The existing management VOD Lab can still be opened by authorized management. The new Todd/Elite Labs Stage 2 processor **is not connected** here until the owner's real-footage accuracy/cost tests pass.
 
 ## Deployment and tests
-- All static changes in this feature branch; Vercel Git project `wildmanhockey-esportshub` serves the custom domain.
+- All static changes in this feature branch. Production is now `https://elitechelmedia.app` (Cloudflare). The previous Vercel Git project `wildmanhockey-esportshub` / `wildmanhockey-elitechelmedia.app` should stay in allowlists until that host is fully retired.
 - Validate: unauthenticated cannot query private tables, owner can read/write, unknown authenticated user cannot read/write, a player cannot edit another player's stall, and owner-only approval is blocked to non-owners.
 - Test Discord sign-in on the **permanent main domain**, because `backend.js` intentionally redirects OAuth back to the permanent domain.
 - Do not merge/publish until the preview is inspected, the main-site link's login gate is tested, and there are no private footage/data exposures.

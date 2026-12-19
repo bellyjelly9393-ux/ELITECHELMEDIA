@@ -5,6 +5,7 @@ import { createClient } from "npm:@supabase/supabase-js@2.57.4";
 import { buildPayload, sha256, urls, ParseError } from "./lib.ts";
 
 const ALLOWED_ORIGINS = new Set([
+  "https://elitechelmedia.app",
   "https://wildmanhockey-elitechelmedia.app",
   "https://wildmanhockey-esportshub-eliteserieschelmedia.vercel.app",
   "https://wildmanhockey-esportshub-git-main-eliteserieschelmedia.vercel.app"
