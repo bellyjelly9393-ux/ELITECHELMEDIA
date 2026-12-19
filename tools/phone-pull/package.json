@@ -1,0 +1,14 @@
+{
+  "name": "ecm-phone-pull",
+  "private": true,
+  "type": "module",
+  "description": "ECM Pull bookmarklet: run the LG stats pull from any browser, phone included",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node build.mjs && node test/run.mjs normal && node test/run.mjs block"
+  },
+  "devDependencies": {
+    "jsdom": "^31.3.0",
+    "terser": "^5.51.4"
+  }
+}
