@@ -4,8 +4,13 @@ from datetime import datetime, timezone
 
 RAW, OUT = sys.argv[1], sys.argv[2]
 SP = os.path.dirname(os.path.abspath(__file__)) + '/'
-teams = {int(r['id']): r for r in csv.DictReader(open(SP + 'teams.csv'))}
-sched = {int(r['gid']): (int(r['away']), int(r['home'])) for r in csv.DictReader(open(os.environ['SCHED']))}
+# League-agnostic: defaults are the LGCHL night pull; WJ and other leagues pass LEAGUE/LEAGUE_ID/SEASON/TEAMS.
+LEAGUE = os.environ.get('LEAGUE', 'LGCHL')
+LEAGUE_ID = int(os.environ.get('LEAGUE_ID', '39'))
+SEASON = int(os.environ.get('SEASON', '55'))
+teams = {int(r['id']): r for r in csv.DictReader(open(os.environ.get('TEAMS') or SP + 'teams.csv'))}
+# SCHED (gid,away,home) is optional: without it the away/home order read off the game page is used.
+sched = {int(r['gid']): (int(r['away']), int(r['home'])) for r in csv.DictReader(open(os.environ['SCHED']))} if os.environ.get('SCHED') else {}
 URL = 'https://www.leaguegaming.com/forums/index.php?leaguegaming/league&action=league&page=game&gameid={}'
 NOTES = [
     "LG game page is the official record; EA parts here list only the segments shown on the LG page (periods, submitter, time).",
@@ -35,8 +40,8 @@ def num(s):
 
 def convert(raw):
     gid = raw['gid']
-    away_id, home_id = sched[gid]
     tids = [int(x) for x in raw['tids'][:2]]
+    away_id, home_id = sched.get(gid, tuple(tids))
     assert tids == [away_id, home_id], (gid, tids, away_id, home_id)
     h = [t for _, t in raw['header']]
     status = next(x for x in h if re.fullmatch(r'FINAL|F/OT|F/SO', x))
@@ -113,7 +118,7 @@ def convert(raw):
     if raw.get('edit'):
         m = re.search(r'Edited (\d+) time\(s\) The Last edit was by (.*) on (.*)$', raw['edit'])
         if m: edits = dict(count=int(m.group(1)), last_by=m.group(2), last_at=m.group(3))
-    return dict(schema='lg-game-capture-v1', league='LGCHL', league_id=39, season=55, lg_game_id=gid, status=status,
+    return dict(schema='lg-game-capture-v1', league=LEAGUE, league_id=LEAGUE_ID, season=SEASON, lg_game_id=gid, status=status,
                 played_at_text=played, source_url=URL.format(gid), captured_at=raw['captured_at'],
                 away=side['away'], home=side['home'], team_stats=ts, possession_seconds_by_position=poss,
                 skaters=skaters, goalies=goalies, ea_parts=ea, lag_out=len(ea) > 1, edits=edits, notes=NOTES)
@@ -149,9 +154,10 @@ def main():
         for g in games:
             for x in g['goalies']:
                 w.writerow([g['lg_game_id']] + [x[k] for k in gl_cols])
-    cap = dict(league='LGCHL', league_id=39, season=55, game_night=os.environ.get('NIGHT','2026-10-27'), games_scheduled=93, games_included=len(games),
-               complete=len(games) == 93, converted_at=datetime.now(timezone.utc).isoformat(),
-               source="Public LG game pages, read one at a time with 20-25 second gaps in the user's own Chrome; LG game-page data only (no EA part detail)")
+    scheduled = int(os.environ.get('GAMES_SCHEDULED', '93'))
+    cap = dict(league=LEAGUE, league_id=LEAGUE_ID, season=SEASON, game_night=os.environ.get('NIGHT','2026-10-27'), games_scheduled=scheduled, games_included=len(games),
+               complete=len(games) == scheduled, converted_at=datetime.now(timezone.utc).isoformat(),
+               source=os.environ.get('SOURCE', "Public LG game pages, read one at a time with 20-25 second gaps in the user's own Chrome; LG game-page data only (no EA part detail)"))
     json.dump(cap, open(OUT + '/capture.json', 'w'), indent=1)
     for f in FLAGS: print('FLAG', f)
     cap['flags'] = [dict(lg_game_id=f[0], side=f[1], note=f[2]) for f in FLAGS]
