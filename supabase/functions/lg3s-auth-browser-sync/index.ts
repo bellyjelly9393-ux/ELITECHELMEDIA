@@ -57,7 +57,7 @@ Deno.serve(async (req: Request) => {
   try { input = JSON.parse(rawBody); } catch { return fail(req, 400, "Malformed capture JSON."); }
   if ((input as {action?:string}).action === "pending") {
     const now = Date.now();
-    const from = new Date(now - 30 * 86400000).toISOString(); // 30 days: the Dec 2-11 catch-up must stay listed
+    const from = new Date(now - 45 * 86400000).toISOString(); // 45 days: the Dec 2-18 catch-up must stay listed until mid-January
     const to = new Date(now + 15 * 60000).toISOString();
     const rows = await db.from("lg3s_games")
       .select("lg_game_id,scheduled_at,last_fetched_at,status,verification_status")
