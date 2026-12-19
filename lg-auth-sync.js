@@ -8,7 +8,7 @@
   // never leave that tab: only sanitized page content is posted to the Elitechel bridge.
   function collector(target) {
     try {
-      const TARGET = String(target || 'https://wildmanhockey-elitechelmedia.app').replace(/\/+$/,'');
+      const TARGET = String(target || 'https://elitechelmedia.app').replace(/\/+$/,'');
       if (!/(^|\.)leaguegaming\.com$/i.test(location.hostname)) {
         alert('Open the LeagueGaming page you want to sync first.');
         return;
