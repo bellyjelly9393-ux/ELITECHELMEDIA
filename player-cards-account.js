@@ -21,6 +21,29 @@
     'sb_publishable_9GD6JhLzUGgoPNtahx7eQQ_JDARGIaP',
     {auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true,flowType:'pkce'}}
   );
+  // Keep the OAuth return address exact. Restore only the selected card in this tab.
+  var cardReturnKey='ecm-card-return-v1';
+  var cardCallback=new URLSearchParams(location.search).has('code');
+  function selectedCard(query){
+    var q=new URLSearchParams(query), kept=new URLSearchParams();
+    ['league','id','kind'].forEach(function(key){
+      var value=q.get(key);
+      if(value && /^[a-z0-9_-]{1,64}$/i.test(value))kept.set(key,value);
+    });
+    return kept.toString();
+  }
+  function returnToCard(){
+    if(!cardCallback)return false;
+    try{
+      var pending=JSON.parse(sessionStorage.getItem(cardReturnKey)||'null');
+      sessionStorage.removeItem(cardReturnKey);
+      if(!pending || !(pending.until>Date.now()))return false;
+      var selection=selectedCard(pending.query);
+      if(!selection)return false;
+      location.replace('/player-cards.html?'+selection);
+      return true;
+    }catch(e){return false;}
+  }
   var me=null, saved=[];
   window.ecmCardAccount={getClient:()=>db,getUser:()=>me};
   var activeRequest=0;
@@ -70,7 +93,17 @@
   }
   byId('discordSignin').addEventListener('click',async function(){
     notice('Connecting to Discord…');
-    var target=location.origin+location.pathname+location.search;
+    var local=location.hostname==='localhost'||location.hostname==='127.0.0.1';
+    if(!local && location.origin!=='https://elitechelmedia.app'){
+      notice('Open Card Studio at elitechelmedia.app to sign in.');
+      return;
+    }
+    var target=location.origin+'/player-cards.html';
+    try{
+      sessionStorage.setItem(cardReturnKey,JSON.stringify({
+        query:selectedCard(location.search),until:Date.now()+600000
+      }));
+    }catch(e){notice('Enable browser storage to sign in.');return;}
     var res=await db.auth.signInWithOAuth({provider:'discord',options:{redirectTo:target,scopes:'identify'}});
     if(res.error) notice('Discord sign-in could not start: '+res.error.message);
   });
@@ -107,6 +140,7 @@
   });
   db.auth.getUser().then(function(result){
     if(result.error&&result.error.name!=='AuthSessionMissingError'){notice('Sign-in check failed: '+result.error.message);}
+    if(!result.error && result.data && result.data.user && returnToCard())return;
     setUser(result.data&&result.data.user||null);
   }).catch(function(){setUser(null);});
 })();
