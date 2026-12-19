@@ -1,9 +1,20 @@
 {
   "featured": [
-    "2026-12-02-season55-round3-recap",
-    "2026-12-02-lg-world-juniors-week2-review"
+    "2026-12-06-season55-league-finals-preview"
   ],
   "episodes": [
+    {
+      "id": "2026-12-06-season55-league-finals-preview",
+      "date": "2026-12-06",
+      "type": "preview",
+      "label": "League Finals Preview · Dec 6",
+      "title": "Hitmen Radio: LGCHL League Finals Preview",
+      "headline": "Six Teams, Three Finals, and One Asterisk",
+      "description": "Three finals, one correction, and the picks we promised you. Game 1s tonight at 9.",
+      "duration": "9:34",
+      "video": "https://pub-0a291dbedfd641e39b1b65bafc8d4991.r2.dev/lgchl_finals_preview_720p.mp4",
+      "poster": "https://pub-0a291dbedfd641e39b1b65bafc8d4991.r2.dev/lgchl_finals_preview_poster.jpg"
+    },
     {
       "id": "2026-12-02-season55-round3-recap",
       "date": "2026-12-02",
