@@ -7,7 +7,7 @@ const vvhlDb = window.supabase.createClient(
 
 // Never let auth emails point at disposable Vercel preview deployments.
 // Production auth should always return to the permanent Elitechel domain.
-const VVHL_AUTH_ORIGIN = "https://wildmanhockey-elitechelmedia.app";
+const VVHL_AUTH_ORIGIN = "https://elitechelmedia.app";
 function vvhlAuthRedirectUrl() {
   const host = String(location.hostname || "").toLowerCase();
   const isLocal = host === "localhost" || host === "127.0.0.1";
